@@ -488,7 +488,7 @@ function buildAnswer(q) {
     <p>整套约 <strong>${esc(formatCny(ev.totalCny))}</strong>（含显示器、键盘、鼠标与耳机；2026-12 中国含税估算参考，不含装机服务与系统）。${over ? '当前略超预算，但已是该预算附近性能最合适的完整方案之一；可按建议降档。' : budget ? `预算内还剩约 ${esc(formatCny(ev.budget.remaining))}。` : ''}</p>
     <ul>
       <li><strong>核心：</strong>${esc(ev.metrics.cpuLabel || '—')} + ${esc(ev.metrics.gpuLabel || '—')} + ${esc(ev.metrics.ramLabel || '—')} + ${esc(ev.metrics.ssdLabel || '—')}</li>
-      <li><strong>性能估算：</strong>游戏指数 ${ev.gamingIndex}/100，创作指数 ${ev.creationIndex}/100；${esc(fps)}（非实测）</li>
+      <li><strong>性能估算：</strong>游戏指数 ${ev.gamingIndex}（RTX 5070 Ti≈100 基准，可超过 100），创作指数 ${ev.creationIndex}/100；${esc(fps)}（非实测）</li>
       <li><strong>功耗与兼容：</strong>峰值约 ${ev.peakW}W，电源 ${ev.parts.psu?.specs?.wattage || '—'}W；${ev.errors.length ? `有 ${ev.errors.length} 项冲突，建议在模拟器里调整` : `通过 ${ev.checks.filter((c) => c.status === 'pass').length} 项兼容校验`}${ev.warnings.length ? `，另有 ${ev.warnings.length} 项提醒` : ''}</li>
       <li><strong>适合：</strong>${esc(preset.useCase)}；目标分辨率：${esc(preset.targetResolution)}</li>
     </ul>

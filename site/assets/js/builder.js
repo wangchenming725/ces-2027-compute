@@ -13,7 +13,7 @@ import {
 const PICK_KEY = 'cf27:picked';
 const BUILDER_KEY = 'cf27:builder';
 const DEFAULT_BUDGET = 15000;
-const BUDGET_OPTIONS = [0, 8000, 10000, 15000, 20000, 30000, 40000];
+const BUDGET_OPTIONS = [0, 8000, 10000, 15000, 20000, 30000, 40000, 50000];
 const QUICK_BUNDLES = [
   { id: 'mobile', label: '移动创作', ids: ['hp-elitebook-x-g3i', 'lg-gram-pro-ai-2027', 'show-rog-pg27aqwpr-w'] },
   { id: 'gaming', label: '游戏旗舰', ids: ['asus-rog-zephyrus-2027', 'gigabyte-aorus-master-2027', 'show-rog-pg32ucdmg'] },
@@ -234,7 +234,11 @@ function buildGroupsHTML(state) {
     let options = (partsData.parts[group] || []).map((p) => partOptionCard(group, p, selectedId === p.id, state)).join('');
     if (group === 'gpu') {
       const cpu = map.cpu?.get(sel.cpu);
-      options = igpuOptionCard(cpu, selectedId === IGPU) + options;
+      // Only offer the iGPU mode when the selected CPU actually has integrated graphics.
+      // F-suffix CPUs (7500F / 9500F) require a discrete card.
+      if (cpu && !/无核显/i.test(cpu.specs.integratedGraphics || '')) {
+        options = igpuOptionCard(cpu, selectedId === IGPU) + options;
+      }
     }
     return `<section class="build-group" id="group-${group}" aria-labelledby="bg-title-${group}">
       <div class="bg-head">
@@ -321,13 +325,13 @@ function summaryDiyHTML(state, ev) {
     <div class="summary-budget"><label for="budget-none">预算</label><div class="budget-chips" role="group" aria-label="预算筛选">${BUDGET_OPTIONS.map((b) => `<button type="button" class="chip ${state.budget === b ? 'is-active' : ''}" data-budget="${b}" aria-pressed="${state.budget === b}">${b === 0 ? '不限' : formatCny(b)}</button>`).join('')}</div></div>
     <div style="margin-top:7px;display:flex;justify-content:flex-end">${budgetState}</div>
     <div class="summary-metrics">
-      <div class="sm-cell"><div class="k">游戏指数</div><div class="v">${ev.gamingIndex}<small>/100</small></div></div>
+      <div class="sm-cell"><div class="k">游戏指数</div><div class="v">${ev.gamingIndex}<small>分</small></div></div>
       <div class="sm-cell"><div class="k">创作指数</div><div class="v">${ev.creationIndex}<small>/100</small></div></div>
       <div class="sm-cell"><div class="k">峰值功耗</div><div class="v">${ev.peakW ?? '—'}<small>W</small></div></div>
     </div>
     <div class="summary-sub">FPS 估算 · 3A 高画质 · 原生分辨率</div>
     <div class="fps-grid">${fpsCell('1080P', ev.fps.fhd)}${fpsCell('1440P', ev.fps.qhd)}${fpsCell('4K', ev.fps.uhd)}</div>
-    <div class="fps-note">${ev.igpu ? '当前为核显模式，FPS 仅作亮机/轻度网游参考。' : '非实测；按 GPU / CPU 相对指数缩放，误差可能较大。'} 游戏指数 0–100 为站内相对值。</div>
+    <div class="fps-note">${ev.igpu ? '当前为核显模式，FPS 仅作亮机/轻度网游参考。' : '非实测；按 GPU / CPU 相对指数缩放，误差可能较大。'} 游戏指数以 RTX 5070 Ti≈100 为基准（可超过 100）；创作指数 0–100。</div>
     <div class="build-ai-tags"><span class="spec-pill"><b>CPU NPU</b> ${ev.npuTops || 0} TOPS</span><span class="spec-pill"><b>显存</b> ${ev.vramGb != null ? ev.vramGb + ' GB' : '核显共享'}</span><span class="spec-pill"><b>内存</b> ${esc(ev.metrics.ramLabel || '—')}</span></div>
     ${compatHTML}
     ${checksDetail}

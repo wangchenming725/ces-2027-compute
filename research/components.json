@@ -12,17 +12,17 @@
    "showcase": "CES 2027 展出/发布或可靠前瞻的新品，价格通常未公布，仅作展示，不进入一键预算与兼容校验。"
   },
   "counts": {
-   "cpu": 9,
+   "cpu": 13,
    "motherboard": 4,
    "memory": 3,
    "ssd": 4,
-   "gpu": 4,
+   "gpu": 9,
    "case": 2,
-   "psu": 3,
-   "cooler": 2,
-   "monitor": 7,
+   "psu": 4,
+   "cooler": 3,
+   "monitor": 8,
    "peripheral": 3,
-   "currentTotal": 36,
+   "currentTotal": 48,
    "showcaseTotal": 18
   },
   "compatibilityRules": [
@@ -234,6 +234,29 @@
     "psuHeadroomRatio": 1.72,
     "targetResolution": "2560×1440 480Hz OLED / 4K 创作",
     "notes": "9950X3D2（200W）+ 5070 Ti（300W）+ 80W = 580W 峰值，1000W 余量 1.72×。AMD 官方建议 360 水冷；本预设用 AK620 G2 仅作为价格/兼容占位，正式装机强烈建议换 360 水冷（需确认机箱支持）。"
+   },
+   {
+    "id": "build-rtx-5090-flagship",
+    "name": "RTX 5090 旗舰 · 9950X3D + 360 水冷",
+    "useCase": "4K/2K 高帧游戏、本地大模型、3D 渲染与 8K 剪辑；预算不设限",
+    "items": {
+     "cpu": "cpu-amd-ryzen9-9950x3d",
+     "gpu": "gpu-nvidia-rtx-5090",
+     "motherboard": "mb-msi-mag-b850-tomahawk-max-wifi",
+     "memory": "ram-lexar-thor-64gb-6000",
+     "ssd": "ssd-zhitai-tipro9000-2tb",
+     "case": "case-lianli-lancool-216",
+     "psu": "psu-superflower-leadex8-pro-1200",
+     "cooler": "cooler-deepcool-bingbao-360pro",
+     "monitor": "monitor-lg-27gx790a",
+     "keyboard": "periph-asus-rog-scope-ii-98-wireless",
+     "mouse": "periph-logitech-mx-master-3s",
+     "headset": "periph-hyperx-cloud-iii"
+    },
+    "estimatedPeakWatts": 825,
+    "psuHeadroomRatio": 1.45,
+    "targetResolution": "2560×1440 480Hz OLED / 4K 高帧 / 本地 AI",
+    "notes": "9950X3D 170W + RTX 5090 575W + 80W = 825W；1200W 电源余量 1.45×。RTX 5090 公版 304mm 可进 L216；360 水冷需要顶部/前部 360 冷排（L216 支持）。价格按 2026-12 渠道参考，显卡溢价明显。"
    }
   ]
  },
@@ -701,86 +724,6 @@
     }
    },
    {
-    "id": "cpu-intel-ultra5-250k-plus",
-    "name": "Intel Core Ultra 5 250K Plus",
-    "brand": "Intel",
-    "type": "cpu",
-    "category": "CPU",
-    "priceCny": 1599,
-    "priceRangeCny": [
-     1450,
-     1750
-    ],
-    "priceConfidence": "low",
-    "priceNote": "estimate：无核显的 250KF Plus 在 ZOL 装机单显示京东价 ¥1449（2026-11-25）；250K Plus 带核显，按 +¥150 估 ¥1599。Intel RCP 为 $219–229（官方建议客户价，非中国零售价）。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
-    "status": "current",
-    "specs": {
-     "cores": "18C（6P+12E）",
-     "threads": 18,
-     "boostClockGhz": 5.3,
-     "l3CacheMb": 30,
-     "basePowerW": 125,
-     "maxTurboPowerW": 250,
-     "socket": "LGA1851",
-     "memorySupport": "DDR5-7200（最高 256GB）",
-     "pcie": "PCIe 5.0",
-     "integratedGraphics": "Intel Graphics（有核显）",
-     "npuTops": 13,
-     "coolerIncluded": false,
-     "launch": "2026 Q1（Arrow Lake Refresh / 200S Plus）"
-    },
-    "compatibility": {
-     "socket": "LGA1851",
-     "memoryType": "DDR5",
-     "motherboardChipsets": [
-      "Z890",
-      "B860",
-      "H810"
-     ],
-     "tdp": 250,
-     "coolerRequired": true,
-     "recommendedCoolerTdpW": 250,
-     "recommendedPsuWatts": 650,
-     "pcieGen": 5,
-     "note": "18 核但满载 MTP 仍达 250W，不能按“i5 功耗”配散热；建议 AK620 级双塔。"
-    },
-    "performance": {
-     "score": 82,
-     "metrics": {
-      "gaming1080p": 82,
-      "gaming1440p": 83,
-      "productivity": 80,
-      "npuTops": 13
-     },
-     "note": "比 270K Plus 少 2P+4E，游戏差距小于多核差距；适合 1080p/2K 主流游戏与轻度创作。"
-    },
-    "why": "Intel 平台把 2K 游戏主机压到 ¥13k–15k 档的关键 CPU：比 270K Plus 便宜约 ¥540，同时保留核显与 NPU；短板是 125W 基频功耗不算低、且 LGA1851 无后续升级。",
-    "sources": [
-     {
-      "title": "Intel Core Ultra 5 250K Plus 规格（FCLGA1851、125W）",
-      "url": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html",
-      "publishedAt": "n.d.",
-      "accessedAt": "2026-12-26"
-     },
-     {
-      "title": "ZOL 装机单：Intel 酷睿 Ultra 5 250KF Plus 京东价 ¥1449（250K Plus 无核显对照）",
-      "url": "https://zj.zol.com.cn/diy/detail/9925318.html",
-      "publishedAt": "2026-11-25"
-     },
-     {
-      "title": "Intel Core Ultra 5 250K Plus 订购信息（RCP $219–$229）",
-      "url": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/ordering.html",
-      "publishedAt": "n.d.",
-      "accessedAt": "2026-12-26"
-     }
-    ],
-    "imageHint": {
-     "icon": "cpu",
-     "accent": "#6f8cff",
-     "alt": "Intel Core Ultra 5 250K Plus 芯片图标"
-    }
-   },
-   {
     "id": "cpu-amd-ryzen7-9800x3d",
     "name": "AMD Ryzen 7 9800X3D",
     "brand": "AMD",
@@ -867,6 +810,156 @@
     }
    },
    {
+    "id": "cpu-amd-ryzen7-9700x",
+    "name": "AMD Ryzen 7 9700X",
+    "brand": "AMD",
+    "type": "cpu",
+    "category": "CPU",
+    "priceCny": 1599,
+    "priceRangeCny": [
+     1399,
+     1799
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "IT168 2026-12-14：9700X 各渠道价格分散（第三方券后约 ¥1,399，自营/ZOL 参考更高）；本站取 ¥1,599 作为 2026-12 估算参考，下单前核对店铺。",
+    "status": "current",
+    "specs": {
+     "cores": "8C/16T",
+     "threads": 16,
+     "baseClockGhz": 3.8,
+     "boostClockGhz": 5.5,
+     "cacheTotalMb": 32,
+     "tdpW": 65,
+     "socket": "AM5",
+     "memorySupport": "DDR5-5600 官方 / 6000 甜点",
+     "pcie": "PCIe 5.0",
+     "integratedGraphics": "Radeon Graphics（2CU，可点亮/硬解）",
+     "npuTops": 0,
+     "coolerIncluded": false,
+     "launch": "2024-08"
+    },
+    "compatibility": {
+     "socket": "AM5",
+     "memoryType": "DDR5",
+     "motherboardChipsets": [
+      "X870E",
+      "X870",
+      "B850",
+      "B650",
+      "A620"
+     ],
+     "tdp": 65,
+     "coolerRequired": true,
+     "recommendedCoolerTdpW": 120,
+     "recommendedPsuWatts": 550,
+     "pcieGen": 5,
+     "note": "与现有 AM5 B850 / X860 等主板匹配；AM5 支持周期据 IT168 引述延长至 2029 年。"
+    },
+    "performance": {
+     "score": 81,
+     "metrics": {
+      "gaming1080p": 88,
+      "gaming1440p": 87,
+      "productivity": 68,
+      "npuTops": 0
+     },
+     "note": "8 核 65W，游戏接近 9800X3D、生产力弱于 16 核；适合不想为 X3D 溢价的中端游戏/办公。"
+    },
+    "why": "65W 的 8 核 AM5 中端选择：游戏帧数接近 9800X3D，价格低一档，适合 2K 游戏与日常多任务。若主要做 4K 渲染，直接加钱上 9950X。",
+    "sources": [
+     {
+      "title": "IT168：2026 年 12 月桌面 CPU 价格参考（9700X 价格分散，¥1,399 起）",
+      "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml",
+      "publishedAt": "2026-12-14"
+     }
+    ],
+    "imageHint": {
+     "icon": "cpu",
+     "accent": "#ffd166",
+     "alt": "AMD Ryzen 7 9700X 芯片图标"
+    }
+   },
+   {
+    "id": "cpu-intel-ultra5-250k-plus",
+    "name": "Intel Core Ultra 5 250K Plus",
+    "brand": "Intel",
+    "type": "cpu",
+    "category": "CPU",
+    "priceCny": 1599,
+    "priceRangeCny": [
+     1450,
+     1750
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：无核显的 250KF Plus 在 ZOL 装机单显示京东价 ¥1449（2026-11-25）；250K Plus 带核显，按 +¥150 估 ¥1599。Intel RCP 为 $219–229（官方建议客户价，非中国零售价）。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "status": "current",
+    "specs": {
+     "cores": "18C（6P+12E）",
+     "threads": 18,
+     "boostClockGhz": 5.3,
+     "l3CacheMb": 30,
+     "basePowerW": 125,
+     "maxTurboPowerW": 250,
+     "socket": "LGA1851",
+     "memorySupport": "DDR5-7200（最高 256GB）",
+     "pcie": "PCIe 5.0",
+     "integratedGraphics": "Intel Graphics（有核显）",
+     "npuTops": 13,
+     "coolerIncluded": false,
+     "launch": "2026 Q1（Arrow Lake Refresh / 200S Plus）"
+    },
+    "compatibility": {
+     "socket": "LGA1851",
+     "memoryType": "DDR5",
+     "motherboardChipsets": [
+      "Z890",
+      "B860",
+      "H810"
+     ],
+     "tdp": 250,
+     "coolerRequired": true,
+     "recommendedCoolerTdpW": 250,
+     "recommendedPsuWatts": 650,
+     "pcieGen": 5,
+     "note": "18 核但满载 MTP 仍达 250W，不能按“i5 功耗”配散热；建议 AK620 级双塔。"
+    },
+    "performance": {
+     "score": 82,
+     "metrics": {
+      "gaming1080p": 82,
+      "gaming1440p": 83,
+      "productivity": 80,
+      "npuTops": 13
+     },
+     "note": "比 270K Plus 少 2P+4E，游戏差距小于多核差距；适合 1080p/2K 主流游戏与轻度创作。"
+    },
+    "why": "Intel 平台把 2K 游戏主机压到 ¥13k–15k 档的关键 CPU：比 270K Plus 便宜约 ¥540，同时保留核显与 NPU；短板是 125W 基频功耗不算低、且 LGA1851 无后续升级。",
+    "sources": [
+     {
+      "title": "Intel Core Ultra 5 250K Plus 规格（FCLGA1851、125W）",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+      "publishedAt": "n.d.",
+      "accessedAt": "2026-12-26"
+     },
+     {
+      "title": "ZOL 装机单：Intel 酷睿 Ultra 5 250KF Plus 京东价 ¥1449（250K Plus 无核显对照）",
+      "url": "https://zj.zol.com.cn/diy/detail/9925318.html",
+      "publishedAt": "2026-11-25"
+     },
+     {
+      "title": "Intel Core Ultra 5 250K Plus 订购信息（RCP $219–$229）",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/ordering.html",
+      "publishedAt": "n.d.",
+      "accessedAt": "2026-12-26"
+     }
+    ],
+    "imageHint": {
+     "icon": "cpu",
+     "accent": "#6f8cff",
+     "alt": "Intel Core Ultra 5 250K Plus 芯片图标"
+    }
+   },
+   {
     "id": "cpu-amd-ryzen5-9600x",
     "name": "AMD Ryzen 5 9600X",
     "brand": "AMD",
@@ -945,6 +1038,214 @@
      "icon": "cpu",
      "accent": "#ff7a59",
      "alt": "AMD Ryzen 5 9600X 芯片图标"
+    }
+   },
+   {
+    "id": "cpu-intel-ultra5-245k",
+    "name": "Intel Core Ultra 5 245K",
+    "brand": "Intel",
+    "type": "cpu",
+    "category": "CPU",
+    "priceCny": 1119,
+    "priceRangeCny": [
+     1119,
+     1469
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "IT168 2026-12-14：Ultra 5 245K 京东自营 ¥1,119（ZOL 参考 ¥1,469）；取京东自营参考，价格会随活动波动。",
+    "status": "current",
+    "specs": {
+     "cores": "14C（6P+8E）",
+     "threads": 14,
+     "boostClockGhz": 5.2,
+     "cacheTotalMb": 24,
+     "basePowerW": 125,
+     "maxTurboPowerW": 250,
+     "socket": "LGA1851",
+     "memorySupport": "DDR5-6400",
+     "pcie": "PCIe 5.0",
+     "integratedGraphics": "Intel Graphics（Xe-LPG，可点亮/硬解）",
+     "npuTops": 13,
+     "coolerIncluded": false,
+     "launch": "2024-10"
+    },
+    "compatibility": {
+     "socket": "LGA1851",
+     "memoryType": "DDR5",
+     "motherboardChipsets": [
+      "Z890",
+      "B860",
+      "H810"
+     ],
+     "tdp": 250,
+     "coolerRequired": true,
+     "recommendedCoolerTdpW": 250,
+     "recommendedPsuWatts": 650,
+     "pcieGen": 5,
+     "note": "需搭配 Z890 / B860 / H810；LGA1851 无后续 CPU 升级路线，部分 200S Plus 需更新 BIOS。"
+    },
+    "performance": {
+     "score": 78,
+     "metrics": {
+      "gaming1080p": 80,
+      "gaming1440p": 79,
+      "productivity": 74,
+      "npuTops": 13
+     },
+     "note": "14 核（6P+8E）、带核显与 13 TOPS NPU；游戏弱于 X3D，生产力低于 265K。"
+    },
+    "why": "Intel 平台入门：14 核、带核显与 NPU，京东自营 ¥1,119；适合想用 Z890 / B860 平台做办公与轻度游戏的预算用户，但平台没有后续升级余地。",
+    "sources": [
+     {
+      "title": "IT168：2026 年 12 月桌面 CPU 价格参考（245K 京东自营 ¥1,119）",
+      "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml",
+      "publishedAt": "2026-12-14"
+     }
+    ],
+    "imageHint": {
+     "icon": "cpu",
+     "accent": "#7f9dff",
+     "alt": "Intel Core Ultra 5 245K 芯片图标"
+    }
+   },
+   {
+    "id": "cpu-amd-ryzen5-9500f",
+    "name": "AMD Ryzen 5 9500F",
+    "brand": "AMD",
+    "type": "cpu",
+    "category": "CPU",
+    "priceCny": 1299,
+    "priceRangeCny": [
+     1299,
+     1399
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "IT168 2026-12-14：9500F 盒装 ¥1,299，附 Wraith Stealth 散热器；F 后缀无核显，需独立显卡。",
+    "status": "current",
+    "specs": {
+     "cores": "6C/12T",
+     "threads": 12,
+     "baseClockGhz": 3.8,
+     "boostClockGhz": 5.0,
+     "cacheTotalMb": 32,
+     "tdpW": 65,
+     "socket": "AM5",
+     "memorySupport": "DDR5-5600 官方 / 6000 甜点",
+     "pcie": "PCIe 5.0",
+     "integratedGraphics": "无核显（需独立显卡）",
+     "npuTops": 0,
+     "coolerIncluded": true,
+     "launch": "2026"
+    },
+    "compatibility": {
+     "socket": "AM5",
+     "memoryType": "DDR5",
+     "motherboardChipsets": [
+      "X870E",
+      "X870",
+      "B850",
+      "B650",
+      "A620"
+     ],
+     "tdp": 65,
+     "coolerRequired": true,
+     "recommendedCoolerTdpW": 100,
+     "recommendedPsuWatts": 550,
+     "pcieGen": 5,
+     "note": "与现有 AM5 B850 / X860 等主板匹配；AM5 支持周期据 IT168 引述延长至 2029 年。"
+    },
+    "performance": {
+     "score": 65,
+     "metrics": {
+      "gaming1080p": 73,
+      "gaming1440p": 73,
+      "productivity": 45,
+      "npuTops": 0
+     },
+     "note": "盒装 6 核 AM5，附原装散热；无核显。"
+    },
+    "why": "要盒装质保与原装散热器的 AM5 入门选择：6 核 12 线程、65W；性能与 7500F 接近，但无核显，仍需独立显卡。",
+    "sources": [
+     {
+      "title": "IT168：2026 年 12 月桌面 CPU 价格参考（9500F 盒装 ¥1,299）",
+      "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml",
+      "publishedAt": "2026-12-14"
+     }
+    ],
+    "imageHint": {
+     "icon": "cpu",
+     "accent": "#ffc266",
+     "alt": "AMD Ryzen 5 9500F 芯片图标"
+    }
+   },
+   {
+    "id": "cpu-amd-ryzen5-7500f",
+    "name": "AMD Ryzen 5 7500F",
+    "brand": "AMD",
+    "type": "cpu",
+    "category": "CPU",
+    "priceCny": 769,
+    "priceRangeCny": [
+     769,
+     899
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "IT168 2026-12-14：7500F 散片 ¥769，AMD 最便宜的 AM5 入口；散片无原厂质保、无核显，需自备独立显卡与散热器。",
+    "status": "current",
+    "specs": {
+     "cores": "6C/12T",
+     "threads": 12,
+     "baseClockGhz": 3.7,
+     "boostClockGhz": 5.0,
+     "cacheTotalMb": 32,
+     "tdpW": 65,
+     "socket": "AM5",
+     "memorySupport": "DDR5-5200 官方 / 6000 甜点",
+     "pcie": "PCIe 5.0",
+     "integratedGraphics": "无核显（需独立显卡）",
+     "npuTops": 0,
+     "coolerIncluded": false,
+     "launch": "2023-07"
+    },
+    "compatibility": {
+     "socket": "AM5",
+     "memoryType": "DDR5",
+     "motherboardChipsets": [
+      "X870E",
+      "X870",
+      "B850",
+      "B650",
+      "A620"
+     ],
+     "tdp": 65,
+     "coolerRequired": true,
+     "recommendedCoolerTdpW": 100,
+     "recommendedPsuWatts": 550,
+     "pcieGen": 5,
+     "note": "与现有 AM5 B850 / X860 等主板匹配；AM5 支持周期据 IT168 引述延长至 2029 年。"
+    },
+    "performance": {
+     "score": 64,
+     "metrics": {
+      "gaming1080p": 72,
+      "gaming1440p": 72,
+      "productivity": 44,
+      "npuTops": 0
+     },
+     "note": "入门 AM5 6 核；需独立显卡；不含散热器与核显。"
+    },
+    "why": "预算极限的 AM5 入口：6 核 12 线程、65W、32MB 缓存，散片 ¥769。必须搭配独立显卡与散热器，适合后续升级 AM5 的入门游戏机。",
+    "sources": [
+     {
+      "title": "IT168：2026 年 12 月桌面 CPU 价格参考（7500F 散片 ¥769）",
+      "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml",
+      "publishedAt": "2026-12-14"
+     }
+    ],
+    "imageHint": {
+     "icon": "cpu",
+     "accent": "#ffb14d",
+     "alt": "AMD Ryzen 5 7500F 芯片图标"
     }
    }
   ],
@@ -1696,144 +1997,214 @@
   ],
   "gpu": [
    {
-    "id": "gpu-intel-arc-b580",
-    "name": "Intel Arc B580 12GB（公版参考）",
-    "brand": "Intel",
+    "id": "gpu-nvidia-rtx-5090",
+    "name": "NVIDIA GeForce RTX 5090 32GB（公版参考）",
+    "brand": "NVIDIA",
     "type": "gpu",
     "category": "显卡",
-    "priceCny": 3199,
+    "shortName": "RTX 5090 32GB",
+    "summary": "32GB GDDR7 · 575W · 公版参考 304mm",
+    "perfTag": "游戏 165 · 创作 150",
+    "priceCny": 24399,
     "priceRangeCny": [
-     2999,
-     3499
+     23999,
+     26999
     ],
     "priceConfidence": "medium",
-    "priceNote": "快科技/17173 2026-11-03：京东售价已到约 ¥3200（首发国内定价 ¥2049）；AI 卡挤占产能导致涨价。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "priceNote": "ZOL 在线装机 2026-12-01 记录 RTX 5090 参考价 ¥24,399；旗舰卡渠道溢价与缺货明显，以商品页为准，非官方建议零售价。",
     "status": "current",
     "specs": {
-     "architecture": "Xe2（Battlemage）",
-     "vramGb": 12,
-     "vramType": "GDDR6",
-     "busWidthBit": 192,
-     "xeCores": 20,
-     "boostClockMhz": 2670,
-     "tdpW": 190,
-     "aiTops": 233,
-     "lengthMm": 272,
-     "widthMm": 115,
+     "architecture": "Blackwell",
+     "vramGb": 32,
+     "vramType": "GDDR7",
+     "busWidthBit": 512,
+     "memorySpeedGbps": 28,
+     "cudaCores": 21760,
+     "boostClockMhz": 2407,
+     "tdpW": 575,
+     "aiTops": 3352,
+     "lengthMm": 304,
      "slots": 2,
-     "powerConnector": "1× 8-pin",
-     "outputs": "DP 2.1 / HDMI 2.1（以具体 AIB 为准）"
+     "powerConnector": "1× 12V-2x6",
+     "recommendedPsuWatts": 1000,
+     "outputs": "DP 2.1b ×3 / HDMI 2.1b ×1"
     },
     "compatibility": {
-     "lengthMm": 272,
-     "tdp": 190,
-     "recommendedPsuWatts": 600,
-     "powerConnector": "1× 8-pin",
-     "pcieSlot": "PCIe 4.0 x8（可插 PCIe 5.0 x16 主板）",
-     "requiresCaseGpuLengthMm": 272,
-     "note": "Intel 官方参考卡尺寸 272×115mm、2 槽、最低 600W 电源；需主板开启 Resizable BAR / Above 4G 以获得最佳性能。"
+     "lengthMm": 304,
+     "tdp": 575,
+     "recommendedPsuWatts": 1000,
+     "powerConnector": "1× 12V-2x6",
+     "pcieSlot": "PCIe 5.0 x16",
+     "requiresCaseGpuLengthMm": 304,
+     "note": "公版参考长度 304mm；非公版可能更长更厚。功耗 575W，建议 1200W ATX 3.1 电源并搭配高风量机箱。"
     },
     "performance": {
-     "score": 43,
+     "score": 160,
      "metrics": {
-      "gaming1080p": 48,
-      "gaming1440p": 42,
-      "productivity": 45,
-      "aiTops": 233
+      "gaming1080p": 165,
+      "gaming1440p": 165,
+      "productivity": 150,
+      "aiTops": 3352
      },
-     "note": "12GB 显存是 1080p/入门 2K 的甜点，光栅接近 RTX 4060 级；光追与驱动成熟度弱于 NVIDIA，生产力软件兼容性一般。"
+     "note": "GPU 1440p 游戏指数以 RTX 5070 Ti=100 为基准，可超过 100；AI TOPS 为厂商标称，不可跨厂商直接横比。"
     },
-    "why": "¥3199 买到 12GB 显存，是同价位显存最大的入门卡；适合 1080p 高画质、轻度 2K 与非 CUDA 依赖的创作。若只玩游戏且预算接近，RTX 5060 的驱动/光追更稳，但只有 8GB。",
+    "why": "目前最强的消费级显卡：32GB 显存、575W、公版 304mm。面向 4K 高刷、本地大模型与 3D 渲染；需要 1200W 电源与高风量机箱，价格处于 2.4 万元级。",
     "sources": [
      {
-      "title": "Intel Arc B580 官方规格（20 Xe 核、233 INT8 TOPS、190W、272mm、最低 600W）",
-      "url": "https://www.intel.cn/content/www/cn/zh/products/sku/241598/intel-arc-b580-graphics/specifications.html",
-      "publishedAt": "n.d.",
-      "accessedAt": "2026-12-26"
-     },
-     {
-      "title": "快科技/17173：B580 京东售价来到 3200 元左右（首发 2049 元）",
-      "url": "https://news.17173.com/content/11032026/163916258.shtml",
-      "publishedAt": "2026-11-03"
+      "title": "ZOL：在线装机配置单（RTX 5090 参考价 ¥24,399，2026-12-01）",
+      "url": "https://zj.zol.com.cn/diy/detail/9925450.html",
+      "publishedAt": "2026-12-01"
      }
     ],
     "imageHint": {
      "icon": "gpu",
-     "accent": "#00a8e8",
-     "alt": "Intel Arc B580 显卡图标"
+     "accent": "#b6ff3d",
+     "alt": "NVIDIA GeForce RTX 5090 32GB（公版参考） 显卡图标"
     }
    },
    {
-    "id": "gpu-nvidia-rtx-5060",
-    "name": "NVIDIA GeForce RTX 5060 8GB（双风扇 AIB 参考）",
+    "id": "gpu-nvidia-rtx-5080",
+    "name": "技嘉 AORUS GeForce RTX 5080 INFINITY 16G（40 周年限定）",
     "brand": "NVIDIA",
     "type": "gpu",
     "category": "显卡",
-    "priceCny": 3399,
+    "shortName": "RTX 5080 16GB",
+    "summary": "16GB GDDR7 · 360W · 340mm · 限定版",
+    "perfTag": "游戏 128 · 创作 118",
+    "priceCny": 21270,
     "priceRangeCny": [
-     2999,
-     4099
+     21270,
+     23999
     ],
     "priceConfidence": "low",
-    "priceNote": "estimate：SMZDM 2026-12-23 称国内 RTX 5060 已回到“3000 元价位”；ZOL 七彩虹 iGame RTX 5060 活动到手 ¥4999、参考报价 ¥4099，说明 AIB 溢价跨度大。本站取 ¥3399 作双风扇入门款估算。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "priceNote": "ZOL 2026-12：技嘉 AORUS RTX 5080 16G 活动实付 ¥21,270（原价 ¥23,799）；太平洋电脑网记录 40 周年限定版到手 ¥21,599。高端 RTX 5080 溢价显著，这不是官方建议零售价。",
     "status": "current",
     "specs": {
      "architecture": "Blackwell",
-     "vramGb": 8,
+     "vramGb": 16,
      "vramType": "GDDR7",
-     "busWidthBit": 128,
-     "memorySpeedGbps": 28,
-     "cudaCores": 3840,
-     "boostClockMhz": 2550,
-     "tdpW": 145,
-     "aiTops": 614,
-     "lengthMm": 240,
-     "slots": 2,
-     "powerConnector": "1× 8-pin",
-     "outputs": "DP 2.1b / HDMI 2.1b（以具体 AIB 为准）"
+     "busWidthBit": 256,
+     "memorySpeedGbps": 30,
+     "cudaCores": 10752,
+     "boostClockMhz": 2617,
+     "tdpW": 360,
+     "aiTops": 1801,
+     "lengthMm": 340,
+     "slots": 3.5,
+     "powerConnector": "1× 12V-2x6",
+     "recommendedPsuWatts": 850,
+     "outputs": "DP 2.1b ×3 / HDMI 2.1b ×1"
     },
     "compatibility": {
-     "lengthMm": 240,
-     "tdp": 145,
-     "recommendedPsuWatts": 550,
-     "powerConnector": "1× 8-pin",
-     "pcieSlot": "PCIe 5.0 x8（可插 PCIe 5.0 x16）",
-     "requiresCaseGpuLengthMm": 240,
-     "note": "长度按双风扇 AIB 参考（约 240mm），具体型号可能 200–280mm；8GB 显存在 2K 高材质/光追游戏中会成为瓶颈。"
+     "lengthMm": 340,
+     "tdp": 360,
+     "recommendedPsuWatts": 850,
+     "powerConnector": "1× 12V-2x6",
+     "pcieSlot": "PCIe 5.0 x16",
+     "requiresCaseGpuLengthMm": 340,
+     "note": "AORUS INFINITY 长 340mm，仅 L216 可装（M2 330mm 限长不可）。需要 12V-2x6 与 1000W 级电源。"
     },
     "performance": {
-     "score": 52,
+     "score": 125,
      "metrics": {
-      "gaming1080p": 58,
-      "gaming1440p": 50,
-      "productivity": 55,
-      "aiTops": 614
+      "gaming1080p": 128,
+      "gaming1440p": 128,
+      "productivity": 118,
+      "aiTops": 1801
      },
-     "note": "1080p 高画质稳定，2K 中画质可玩；DLSS 4 帧生成可提升体验但依赖游戏支持。生产力（NVENC/CUDA）明显强于同价 Arc。"
+     "note": "GPU 1440p 游戏指数以 RTX 5070 Ti=100 为基准，可超过 100；AI TOPS 为厂商标称，不可跨厂商直接横比。"
     },
-    "why": "最便宜的 NVIDIA 现行世代入门卡：驱动、光追、DLSS 与视频编码生态完整；短板是 8GB 显存和 128-bit 位宽，2K 3A 需降材质。适合 1080p/2K 主流网游与轻度 3A。",
+    "why": "RTX 5080 的性能位于 5070 Ti 与 5090 之间，但 2026-12 国内限定版价格被炒到 2.1 万元级，性价比明显偏低；除非必须此刻买到，建议等价格回落或考虑 5070 Ti。",
     "sources": [
      {
-      "title": "万丽 RTX 5060 OC 8GB 规格（3840 CUDA、614 AI TOPS、145W、GDDR7 128-bit）",
-      "url": "https://www.manli.com.cn/cn/product-detail-%e4%b8%87%e4%b8%bd_UF_GeForce_RTX_5060_OC_8GB_GDDR7-479.html",
+      "title": "ZOL：技嘉 AORUS RTX 5080 16G 显卡钜惠（实付 ¥21,270）",
+      "url": "https://diy.zol.com.cn/1282/12828661.html",
+      "publishedAt": "2026-12"
+     },
+     {
+      "title": "太平洋电脑网：AORUS RTX 5080 40 周年限定版到手 ¥21,599",
+      "url": "https://diy.pconline.com.cn/2187/21870188.html",
+      "publishedAt": "2026-12-07"
+     }
+    ],
+    "imageHint": {
+     "icon": "gpu",
+     "accent": "#b6ff3d",
+     "alt": "技嘉 AORUS GeForce RTX 5080 INFINITY 16G（40 周年限定） 显卡图标"
+    }
+   },
+   {
+    "id": "gpu-nvidia-rtx-5070-ti",
+    "name": "技嘉 GeForce RTX 5070 Ti GAMING OC 16G 魔鹰",
+    "brand": "GIGABYTE / NVIDIA",
+    "type": "gpu",
+    "category": "显卡",
+    "priceCny": 7999,
+    "priceRangeCny": [
+     7499,
+     8399
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 装机单：技嘉 RTX 5070 Ti Gaming OC 16G 魔鹰 ¥7999 / 京东价 ¥8399（2026-12-08）；部分店铺参考 ¥6299 为异常低价/引流，谨慎对待。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "status": "current",
+    "specs": {
+     "architecture": "Blackwell",
+     "vramGb": 16,
+     "vramType": "GDDR7",
+     "busWidthBit": 256,
+     "cudaCores": 8960,
+     "boostClockMhz": 2452,
+     "tdpW": 300,
+     "aiTops": 1406,
+     "lengthMm": 342,
+     "slots": 3.5,
+     "powerConnector": "1× 12V-2x6（附转接线）",
+     "recommendedPsuWatts": 750,
+     "outputs": "DP 2.1b ×3 / HDMI 2.1b ×1"
+    },
+    "compatibility": {
+     "lengthMm": 342,
+     "tdp": 300,
+     "recommendedPsuWatts": 750,
+     "powerConnector": "1× 12V-2x6",
+     "pcieSlot": "PCIe 5.0 x16",
+     "requiresCaseGpuLengthMm": 342,
+     "note": "技嘉 GAMING OC 16G 官方尺寸 L=342 / W=142 / H=70mm（另有 L=340 批次）；只能进 L216（392mm），不能进 M2（330mm 保守限值）。需 12V-2x6 供电，850W 及以上电源。"
+    },
+    "performance": {
+     "score": 100,
+     "metrics": {
+      "gaming1080p": 100,
+      "gaming1440p": 100,
+      "productivity": 100,
+      "aiTops": 1406
+     },
+     "note": "本表 2K 游戏与 CUDA 生产力基准（100）。16GB GDDR7 对 2K/4K 游戏与本地 AI 都充裕；比 5080 便宜约 ¥13k（2026-12 行情）。"
+    },
+    "why": "2K 高刷与创作双修的高端甜点：16GB 显存、DLSS 4/光追、CUDA 生态齐全；比 9070 XT 贵约 ¥500 换光追/创作优势。缺点是 342mm 长卡 + 300W，机箱与电源必须留足。",
+    "sources": [
+     {
+      "title": "技嘉 RTX 5070 Ti GAMING OC 16G 官方规格（L=342 W=142 H=70mm）",
+      "url": "https://www.gigabyte.com/hk/Graphics-Card/GV-N507TGAMING-OC-16GD/sp",
       "publishedAt": "n.d.",
       "accessedAt": "2026-12-26"
      },
      {
-      "title": "什么值得买：RTX 5060 已回到 3000 元价位（2026-12-23）",
-      "url": "https://post.smzdm.com/p/aggopqom/",
-      "publishedAt": "2026-12-23"
+      "title": "ZOL 装机单：技嘉 RTX 5070 Ti Gaming OC 16G 魔鹰 ¥7999 / 京东价 ¥8399",
+      "url": "https://zj.zol.com.cn/diy/detail/9925922.html",
+      "publishedAt": "2026-12-08"
      },
      {
-      "title": "ZOL：七彩虹 iGame RTX 5060 到手 ¥4999、参考报价 ¥4099",
-      "url": "https://diy.zol.com.cn/1288/12880088.html",
-      "publishedAt": "2026-12"
+      "title": "NVIDIA GeForce RTX 5070 Ti 官方产品页",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/",
+      "publishedAt": "n.d.",
+      "accessedAt": "2026-12-26"
      }
     ],
     "imageHint": {
      "icon": "gpu",
      "accent": "#76b900",
-     "alt": "NVIDIA GeForce RTX 5060 显卡图标"
+     "alt": "技嘉 RTX 5070 Ti 魔鹰显卡图标"
     }
    },
    {
@@ -1916,77 +2287,345 @@
     }
    },
    {
-    "id": "gpu-nvidia-rtx-5070-ti",
-    "name": "技嘉 GeForce RTX 5070 Ti GAMING OC 16G 魔鹰",
-    "brand": "GIGABYTE / NVIDIA",
+    "id": "gpu-amd-rx-9070",
+    "name": "PowerColor RX 9070 游荡者 16GB",
+    "brand": "AMD",
     "type": "gpu",
     "category": "显卡",
-    "priceCny": 7999,
+    "shortName": "RX 9070 16GB",
+    "summary": "16GB GDDR6 · 220W · 2K 甜点",
+    "perfTag": "游戏 85 · 创作 79",
+    "priceCny": 6316,
     "priceRangeCny": [
-     7499,
-     8399
+     5999,
+     6999
     ],
     "priceConfidence": "medium",
-    "priceNote": "ZOL 装机单：技嘉 RTX 5070 Ti Gaming OC 16G 魔鹰 ¥7999 / 京东价 ¥8399（2026-12-08）；部分店铺参考 ¥6299 为异常低价/引流，谨慎对待。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "priceNote": "ZOL 2026-12-18：京东活动售价 ¥6,999，叠加补贴到手约 ¥6,316.6；取 ¥6,316 作为 2026-12 估算参考，非官方定价。",
+    "status": "current",
+    "specs": {
+     "architecture": "RDNA 4",
+     "vramGb": 16,
+     "vramType": "GDDR6",
+     "busWidthBit": 256,
+     "streamProcessors": 3584,
+     "boostClockMhz": 2520,
+     "tdpW": 220,
+     "aiTops": 1165,
+     "lengthMm": 300,
+     "slots": 2.5,
+     "powerConnector": "2× 8-pin",
+     "recommendedPsuWatts": 650,
+     "outputs": "DP 2.1a / HDMI 2.1b（以具体型号为准）"
+    },
+    "compatibility": {
+     "lengthMm": 300,
+     "tdp": 220,
+     "recommendedPsuWatts": 650,
+     "powerConnector": "2× 8-pin",
+     "pcieSlot": "PCIe 5.0 x16",
+     "requiresCaseGpuLengthMm": 300,
+     "note": "游荡者 300mm 级三风扇，可进 M2 330mm 限长；需 2×8-pin 供电。"
+    },
+    "performance": {
+     "score": 83,
+     "metrics": {
+      "gaming1080p": 86,
+      "gaming1440p": 85,
+      "productivity": 79,
+      "aiTops": 1165
+     },
+     "note": "GPU 1440p 游戏指数以 RTX 5070 Ti=100 为基准，可超过 100；AI TOPS 为厂商标称，不可跨厂商直接横比。"
+    },
+    "why": "比 9070 XT 低一档的 2K 甜点：16GB 显存、220W、价格约 ¥6,300，适合不追 4K 极限、想要 2K 高刷与生产力的用户。",
+    "sources": [
+     {
+      "title": "ZOL：POWERCOLOR RX 9070 游荡者显卡 6316 元",
+      "url": "https://diy.zol.com.cn/1285/12853204.html",
+      "publishedAt": "2026-12-18"
+     }
+    ],
+    "imageHint": {
+     "icon": "gpu",
+     "accent": "#ff6b3d",
+     "alt": "PowerColor RX 9070 游荡者 16GB 显卡图标"
+    }
+   },
+   {
+    "id": "gpu-nvidia-rtx-5060-ti-16g",
+    "name": "技嘉 GeForce RTX 5060 Ti GAMING OC 16G",
+    "brand": "NVIDIA",
+    "type": "gpu",
+    "category": "显卡",
+    "shortName": "RTX 5060 Ti 16GB",
+    "summary": "16GB GDDR7 · 180W · 2K 入门",
+    "perfTag": "游戏 65 · 创作 60",
+    "priceCny": 4099,
+    "priceRangeCny": [
+     3899,
+     4599
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 在线装机配置单 2026-12-14 记录技嘉 RTX 5060 Ti GAMING OC 16G 参考价 ¥4,099（其他渠道 ¥4,599–4,799）；取 ¥4,099 估算。",
     "status": "current",
     "specs": {
      "architecture": "Blackwell",
      "vramGb": 16,
      "vramType": "GDDR7",
-     "busWidthBit": 256,
-     "cudaCores": 8960,
-     "boostClockMhz": 2452,
-     "tdpW": 300,
-     "aiTops": 1406,
-     "lengthMm": 342,
-     "slots": 3.5,
-     "powerConnector": "1× 12V-2x6（附转接线）",
-     "recommendedPsuWatts": 750,
-     "outputs": "DP 2.1b ×3 / HDMI 2.1b ×1"
+     "busWidthBit": 128,
+     "memorySpeedGbps": 28,
+     "cudaCores": 4608,
+     "boostClockMhz": 2572,
+     "tdpW": 180,
+     "aiTops": 759,
+     "lengthMm": 281,
+     "slots": 2.5,
+     "powerConnector": "1× 8-pin",
+     "recommendedPsuWatts": 600,
+     "outputs": "DP 2.1b / HDMI 2.1b（以具体型号为准）"
     },
     "compatibility": {
-     "lengthMm": 342,
-     "tdp": 300,
-     "recommendedPsuWatts": 750,
-     "powerConnector": "1× 12V-2x6",
-     "pcieSlot": "PCIe 5.0 x16",
-     "requiresCaseGpuLengthMm": 342,
-     "note": "技嘉 GAMING OC 16G 官方尺寸 L=342 / W=142 / H=70mm（另有 L=340 批次）；只能进 L216（392mm），不能进 M2（330mm 保守限值）。需 12V-2x6 供电，850W 及以上电源。"
+     "lengthMm": 281,
+     "tdp": 180,
+     "recommendedPsuWatts": 600,
+     "powerConnector": "1× 8-pin",
+     "pcieSlot": "PCIe 5.0 x8",
+     "requiresCaseGpuLengthMm": 281,
+     "note": "双/三风扇 281mm 级，可进 M2 330mm；1×8-pin。"
     },
     "performance": {
-     "score": 100,
+     "score": 64,
      "metrics": {
-      "gaming1080p": 100,
-      "gaming1440p": 100,
-      "productivity": 100,
-      "aiTops": 1406
+      "gaming1080p": 72,
+      "gaming1440p": 65,
+      "productivity": 60,
+      "aiTops": 759
      },
-     "note": "本表 2K 游戏与 CUDA 生产力基准（100）。16GB GDDR7 对 2K/4K 游戏与本地 AI 都充裕；比 5080 便宜约 ¥13k（2026-12 行情）。"
+     "note": "GPU 1440p 游戏指数以 RTX 5070 Ti=100 为基准，可超过 100；AI TOPS 为厂商标称，不可跨厂商直接横比。"
     },
-    "why": "2K 高刷与创作双修的高端甜点：16GB 显存、DLSS 4/光追、CUDA 生态齐全；比 9070 XT 贵约 ¥500 换光追/创作优势。缺点是 342mm 长卡 + 300W，机箱与电源必须留足。",
+    "why": "比 RTX 5060 8GB 更均衡的 2K 入门：16GB 显存、180W、720p/1080p 高帧与 2K 中高画质都能打；DLSS 4 生态完整。",
     "sources": [
      {
-      "title": "技嘉 RTX 5070 Ti GAMING OC 16G 官方规格（L=342 W=142 H=70mm）",
-      "url": "https://www.gigabyte.com/hk/Graphics-Card/GV-N507TGAMING-OC-16GD/sp",
+      "title": "ZOL：经济实惠型在线装机（RTX 5060 Ti 16G ¥4,099，2026-12-14）",
+      "url": "https://zj.zol.com.cn/diy/detail/9926037.html",
+      "publishedAt": "2026-12-14"
+     },
+     {
+      "title": "ZOL：在线装机配置（RTX 5060 Ti 16GB ¥4,599 京东价）",
+      "url": "https://zj.zol.com.cn/diy/detail/9926066.html",
+      "publishedAt": "2026-12-15"
+     }
+    ],
+    "imageHint": {
+     "icon": "gpu",
+     "accent": "#b6ff3d",
+     "alt": "技嘉 GeForce RTX 5060 Ti GAMING OC 16G 显卡图标"
+    }
+   },
+   {
+    "id": "gpu-nvidia-rtx-5060",
+    "name": "NVIDIA GeForce RTX 5060 8GB（双风扇 AIB 参考）",
+    "brand": "NVIDIA",
+    "type": "gpu",
+    "category": "显卡",
+    "priceCny": 3399,
+    "priceRangeCny": [
+     2999,
+     4099
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：SMZDM 2026-12-23 称国内 RTX 5060 已回到“3000 元价位”；ZOL 七彩虹 iGame RTX 5060 活动到手 ¥4999、参考报价 ¥4099，说明 AIB 溢价跨度大。本站取 ¥3399 作双风扇入门款估算。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "status": "current",
+    "specs": {
+     "architecture": "Blackwell",
+     "vramGb": 8,
+     "vramType": "GDDR7",
+     "busWidthBit": 128,
+     "memorySpeedGbps": 28,
+     "cudaCores": 3840,
+     "boostClockMhz": 2550,
+     "tdpW": 145,
+     "aiTops": 614,
+     "lengthMm": 240,
+     "slots": 2,
+     "powerConnector": "1× 8-pin",
+     "outputs": "DP 2.1b / HDMI 2.1b（以具体 AIB 为准）"
+    },
+    "compatibility": {
+     "lengthMm": 240,
+     "tdp": 145,
+     "recommendedPsuWatts": 550,
+     "powerConnector": "1× 8-pin",
+     "pcieSlot": "PCIe 5.0 x8（可插 PCIe 5.0 x16）",
+     "requiresCaseGpuLengthMm": 240,
+     "note": "长度按双风扇 AIB 参考（约 240mm），具体型号可能 200–280mm；8GB 显存在 2K 高材质/光追游戏中会成为瓶颈。"
+    },
+    "performance": {
+     "score": 52,
+     "metrics": {
+      "gaming1080p": 58,
+      "gaming1440p": 50,
+      "productivity": 55,
+      "aiTops": 614
+     },
+     "note": "1080p 高画质稳定，2K 中画质可玩；DLSS 4 帧生成可提升体验但依赖游戏支持。生产力（NVENC/CUDA）明显强于同价 Arc。"
+    },
+    "why": "最便宜的 NVIDIA 现行世代入门卡：驱动、光追、DLSS 与视频编码生态完整；短板是 8GB 显存和 128-bit 位宽，2K 3A 需降材质。适合 1080p/2K 主流网游与轻度 3A。",
+    "sources": [
+     {
+      "title": "万丽 RTX 5060 OC 8GB 规格（3840 CUDA、614 AI TOPS、145W、GDDR7 128-bit）",
+      "url": "https://www.manli.com.cn/cn/product-detail-%e4%b8%87%e4%b8%bd_UF_GeForce_RTX_5060_OC_8GB_GDDR7-479.html",
       "publishedAt": "n.d.",
       "accessedAt": "2026-12-26"
      },
      {
-      "title": "ZOL 装机单：技嘉 RTX 5070 Ti Gaming OC 16G 魔鹰 ¥7999 / 京东价 ¥8399",
-      "url": "https://zj.zol.com.cn/diy/detail/9925922.html",
-      "publishedAt": "2026-12-08"
+      "title": "什么值得买：RTX 5060 已回到 3000 元价位（2026-12-23）",
+      "url": "https://post.smzdm.com/p/aggopqom/",
+      "publishedAt": "2026-12-23"
      },
      {
-      "title": "NVIDIA GeForce RTX 5070 Ti 官方产品页",
-      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/",
-      "publishedAt": "n.d.",
-      "accessedAt": "2026-12-26"
+      "title": "ZOL：七彩虹 iGame RTX 5060 到手 ¥4999、参考报价 ¥4099",
+      "url": "https://diy.zol.com.cn/1288/12880088.html",
+      "publishedAt": "2026-12"
      }
     ],
     "imageHint": {
      "icon": "gpu",
      "accent": "#76b900",
-     "alt": "技嘉 RTX 5070 Ti 魔鹰显卡图标"
+     "alt": "NVIDIA GeForce RTX 5060 显卡图标"
+    }
+   },
+   {
+    "id": "gpu-amd-rx-9060-xt-16g",
+    "name": "瀚铠 Radeon RX 9060 XT 16GB OC 白色合金",
+    "brand": "AMD",
+    "type": "gpu",
+    "category": "显卡",
+    "shortName": "RX 9060 XT 16GB",
+    "summary": "16GB GDDR6 · 160W · 260mm",
+    "perfTag": "游戏 58 · 创作 52",
+    "priceCny": 3299,
+    "priceRangeCny": [
+     3299,
+     3599
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 2026-12-14：瀚铠 RX 9060 XT 16GB OC 白色合金报价 ¥3,299，蓝宝石 NITRO+ 为 ¥3,599；取 ¥3,299 作为入门 16GB 参考价。",
+    "status": "current",
+    "specs": {
+     "architecture": "RDNA 4",
+     "vramGb": 16,
+     "vramType": "GDDR6",
+     "busWidthBit": 128,
+     "streamProcessors": 2048,
+     "boostClockMhz": 3130,
+     "tdpW": 160,
+     "aiTops": 821,
+     "lengthMm": 260,
+     "slots": 2,
+     "powerConnector": "1× 8-pin",
+     "recommendedPsuWatts": 550,
+     "outputs": "DP 2.1a / HDMI 2.1b（以具体型号为准）"
+    },
+    "compatibility": {
+     "lengthMm": 260,
+     "tdp": 160,
+     "recommendedPsuWatts": 550,
+     "powerConnector": "1× 8-pin",
+     "pcieSlot": "PCIe 5.0 x16",
+     "requiresCaseGpuLengthMm": 260,
+     "note": "双风扇 260mm 级，可进 M2；1×8-pin 供电。"
+    },
+    "performance": {
+     "score": 56,
+     "metrics": {
+      "gaming1080p": 60,
+      "gaming1440p": 58,
+      "productivity": 52,
+      "aiTops": 821
+     },
+     "note": "GPU 1440p 游戏指数以 RTX 5070 Ti=100 为基准，可超过 100；AI TOPS 为厂商标称，不可跨厂商直接横比。"
+    },
+    "why": "3,300 元档的 16GB 显存入门卡：1080p 高画质与轻度 2K 可用，显存比 RTX 5060 8GB 更宽裕；适合预算有限的 1080p 游戏机。",
+    "sources": [
+     {
+      "title": "ZOL：16GB 大显存 RX 9060 XT 16GB 显卡推荐（¥3,299 起）",
+      "url": "https://diy.zol.com.cn/1284/12842747_param.html",
+      "publishedAt": "2026-12-14"
+     }
+    ],
+    "imageHint": {
+     "icon": "gpu",
+     "accent": "#ff7a45",
+     "alt": "瀚铠 Radeon RX 9060 XT 16GB OC 白色合金 显卡图标"
+    }
+   },
+   {
+    "id": "gpu-intel-arc-b580",
+    "name": "Intel Arc B580 12GB（公版参考）",
+    "brand": "Intel",
+    "type": "gpu",
+    "category": "显卡",
+    "priceCny": 3199,
+    "priceRangeCny": [
+     2999,
+     3499
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "快科技/17173 2026-11-03：京东售价已到约 ¥3200（首发国内定价 ¥2049）；AI 卡挤占产能导致涨价。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "status": "current",
+    "specs": {
+     "architecture": "Xe2（Battlemage）",
+     "vramGb": 12,
+     "vramType": "GDDR6",
+     "busWidthBit": 192,
+     "xeCores": 20,
+     "boostClockMhz": 2670,
+     "tdpW": 190,
+     "aiTops": 233,
+     "lengthMm": 272,
+     "widthMm": 115,
+     "slots": 2,
+     "powerConnector": "1× 8-pin",
+     "outputs": "DP 2.1 / HDMI 2.1（以具体 AIB 为准）"
+    },
+    "compatibility": {
+     "lengthMm": 272,
+     "tdp": 190,
+     "recommendedPsuWatts": 600,
+     "powerConnector": "1× 8-pin",
+     "pcieSlot": "PCIe 4.0 x8（可插 PCIe 5.0 x16 主板）",
+     "requiresCaseGpuLengthMm": 272,
+     "note": "Intel 官方参考卡尺寸 272×115mm、2 槽、最低 600W 电源；需主板开启 Resizable BAR / Above 4G 以获得最佳性能。"
+    },
+    "performance": {
+     "score": 43,
+     "metrics": {
+      "gaming1080p": 48,
+      "gaming1440p": 42,
+      "productivity": 45,
+      "aiTops": 233
+     },
+     "note": "12GB 显存是 1080p/入门 2K 的甜点，光栅接近 RTX 4060 级；光追与驱动成熟度弱于 NVIDIA，生产力软件兼容性一般。"
+    },
+    "why": "¥3199 买到 12GB 显存，是同价位显存最大的入门卡；适合 1080p 高画质、轻度 2K 与非 CUDA 依赖的创作。若只玩游戏且预算接近，RTX 5060 的驱动/光追更稳，但只有 8GB。",
+    "sources": [
+     {
+      "title": "Intel Arc B580 官方规格（20 Xe 核、233 INT8 TOPS、190W、272mm、最低 600W）",
+      "url": "https://www.intel.cn/content/www/cn/zh/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "publishedAt": "n.d.",
+      "accessedAt": "2026-12-26"
+     },
+     {
+      "title": "快科技/17173：B580 京东售价来到 3200 元左右（首发 2049 元）",
+      "url": "https://news.17173.com/content/11032026/163916258.shtml",
+      "publishedAt": "2026-11-03"
+     }
+    ],
+    "imageHint": {
+     "icon": "gpu",
+     "accent": "#00a8e8",
+     "alt": "Intel Arc B580 显卡图标"
     }
    }
   ],
@@ -2135,66 +2774,63 @@
   ],
   "psu": [
    {
-    "id": "psu-superflower-leadex3-850",
-    "name": "振华 LEADEX III ATX3.1 850W 金牌全模组",
-    "brand": "SUPER FLOWER",
+    "id": "psu-superflower-leadex8-pro-1200",
+    "name": "振华 LEADEX VIII PRO 1200W 白金牌全模组电源",
+    "brand": "振华",
     "type": "psu",
     "category": "电源",
-    "priceCny": 799,
+    "shortName": "振华 LEADEX VIII 1200W",
+    "summary": "1200W · 80 PLUS 白金 · ATX 3.1 · 原生 12V-2x6",
+    "perfTag": "1200W",
+    "priceCny": 1499,
     "priceRangeCny": [
-     749,
-     849
+     1459,
+     1599
     ],
     "priceConfidence": "medium",
-    "priceNote": "京东自营页面单件价 ¥799（2026-12）。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "priceNote": "超能网 2026：LEADEX VIII PRO 1200W 售价 ¥1,499（125mm 小尺寸旗舰，ATX 3.1 / PCIe 5.1，十年质保）；以商品页为准。",
     "status": "current",
     "specs": {
-     "wattage": 850,
-     "efficiency": "80 PLUS Gold",
+     "wattage": 1200,
+     "efficiency": "80 PLUS Platinum / Cybenetics Platinum",
      "standard": "ATX 3.1 / PCIe 5.1",
      "modular": "全模组",
      "native12v2x6": true,
-     "pcie8pinCount": 2,
+     "pcie8pinCount": 4,
      "eps8pinCount": 2,
-     "lengthMm": 150,
-     "fanMm": 120,
+     "lengthMm": 130,
+     "fanMm": 125,
      "warrantyYears": 10
     },
     "compatibility": {
-     "wattage": 850,
+     "wattage": 1200,
      "atxStandard": "ATX 3.1",
-     "connectors": "1× 12V-2x6（双 8-pin 转接）+ 2× PCIe 8-pin + 2× EPS 8-pin",
-     "gpuSupport": "RTX 5070 Ti（12V-2x6）/ RX 9070 XT（2×8-pin）/ RTX 5060 / Arc B580",
-     "maxGpuRecPsuWatts": 850,
-     "note": "ATX 3.1 可承受显卡瞬态功耗；12V-2x6 走双 8-pin 转接，与 8-pin 线材按显卡二选一。不建议带 RTX 5080/5090 级别（建议 850W 起但更推荐 1000W）。"
+     "connectors": "1× 12V-2x6 + 4× PCIe 8-pin + 2× EPS 8-pin",
+     "gpuSupport": "RTX 5090 / 5080 / 5070 Ti 等",
+     "maxGpuRecPsuWatts": 1200,
+     "note": "为 RTX 5090（575W）与高功耗 CPU 预留余量；125mm 短机身，L216 与 M2 电源仓均可容纳（M2 限长 160mm）。"
     },
     "performance": {
-     "score": 94,
+     "score": 100,
      "metrics": {
-      "gaming1080p": 94,
-      "gaming1440p": 94,
-      "productivity": 94
+      "gaming1080p": 100,
+      "gaming1440p": 100,
+      "productivity": 100
      },
-     "note": "功率/效率/接口/10 年质保综合；850W 覆盖本表 5070 Ti 与 9070 XT 两套高端配置。"
+     "note": "按额定功率/接口/认证综合，非实测效率。"
     },
-    "why": "¥799 的 850W ATX 3.1 金牌全模组：带 12V-2x6，正好喂 RTX 5070 Ti；双 8-pin 也能喂 2×8-pin 的 9070 XT PULSE。对 250W CPU + 300W 显卡的整机余量 1.35×，是 2K 高端装机的稳妥电源。",
+    "why": "为 RTX 5090 / 5080 与 200W+ CPU 准备的 1200W ATX 3.1 电源：原生 12V-2x6、白金牌、125mm 短机身，售价 ¥1,499。普通 5070 Ti/9070 XT 配置用 1000W 已够。",
     "sources": [
      {
-      "title": "京东：振华 ATX3.1 额定 850W LEADEX III850W 金牌全模 单件价 ¥799",
-      "url": "https://item.m.jd.com/product/100099377717.html",
-      "publishedAt": "n.d.",
-      "accessedAt": "2026-12-26"
-     },
-     {
-      "title": "IT之家：振华 LEADEX III ATX3.1 电源发布，850W 等版本双 8Pin 转 12V-2x6",
-      "url": "https://digi.ithome.com/archiver/769/242.htm",
-      "publishedAt": "2024-05-20"
+      "title": "超能网：振华 LEADEX VIII PRO 系列白金电源（1200W ¥1,499）",
+      "url": "https://www.expreview.com/108728.html",
+      "publishedAt": "2026-12"
      }
     ],
     "imageHint": {
      "icon": "psu",
-     "accent": "#f39c12",
-     "alt": "振华 LEADEX III 850W 电源图标"
+     "accent": "#7ee8ff",
+     "alt": "振华 LEADEX VIII PRO 1200W 电源图标"
     }
    },
    {
@@ -2267,6 +2903,69 @@
     }
    },
    {
+    "id": "psu-superflower-leadex3-850",
+    "name": "振华 LEADEX III ATX3.1 850W 金牌全模组",
+    "brand": "SUPER FLOWER",
+    "type": "psu",
+    "category": "电源",
+    "priceCny": 799,
+    "priceRangeCny": [
+     749,
+     849
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "京东自营页面单件价 ¥799（2026-12）。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "status": "current",
+    "specs": {
+     "wattage": 850,
+     "efficiency": "80 PLUS Gold",
+     "standard": "ATX 3.1 / PCIe 5.1",
+     "modular": "全模组",
+     "native12v2x6": true,
+     "pcie8pinCount": 2,
+     "eps8pinCount": 2,
+     "lengthMm": 150,
+     "fanMm": 120,
+     "warrantyYears": 10
+    },
+    "compatibility": {
+     "wattage": 850,
+     "atxStandard": "ATX 3.1",
+     "connectors": "1× 12V-2x6（双 8-pin 转接）+ 2× PCIe 8-pin + 2× EPS 8-pin",
+     "gpuSupport": "RTX 5070 Ti（12V-2x6）/ RX 9070 XT（2×8-pin）/ RTX 5060 / Arc B580",
+     "maxGpuRecPsuWatts": 850,
+     "note": "ATX 3.1 可承受显卡瞬态功耗；12V-2x6 走双 8-pin 转接，与 8-pin 线材按显卡二选一。不建议带 RTX 5080/5090 级别（建议 850W 起但更推荐 1000W）。"
+    },
+    "performance": {
+     "score": 94,
+     "metrics": {
+      "gaming1080p": 94,
+      "gaming1440p": 94,
+      "productivity": 94
+     },
+     "note": "功率/效率/接口/10 年质保综合；850W 覆盖本表 5070 Ti 与 9070 XT 两套高端配置。"
+    },
+    "why": "¥799 的 850W ATX 3.1 金牌全模组：带 12V-2x6，正好喂 RTX 5070 Ti；双 8-pin 也能喂 2×8-pin 的 9070 XT PULSE。对 250W CPU + 300W 显卡的整机余量 1.35×，是 2K 高端装机的稳妥电源。",
+    "sources": [
+     {
+      "title": "京东：振华 ATX3.1 额定 850W LEADEX III850W 金牌全模 单件价 ¥799",
+      "url": "https://item.m.jd.com/product/100099377717.html",
+      "publishedAt": "n.d.",
+      "accessedAt": "2026-12-26"
+     },
+     {
+      "title": "IT之家：振华 LEADEX III ATX3.1 电源发布，850W 等版本双 8Pin 转 12V-2x6",
+      "url": "https://digi.ithome.com/archiver/769/242.htm",
+      "publishedAt": "2024-05-20"
+     }
+    ],
+    "imageHint": {
+     "icon": "psu",
+     "accent": "#f39c12",
+     "alt": "振华 LEADEX III 850W 电源图标"
+    }
+   },
+   {
     "id": "psu-msi-mag-a650bn-iii",
     "name": "微星 MAG A650BN III 650W 铜牌电源",
     "brand": "MSI",
@@ -2333,25 +3032,28 @@
   ],
   "cooler": [
    {
-    "id": "cooler-thermalright-pa120-se",
-    "name": "利民 Peerless Assassin 120 SE 双塔风冷",
-    "brand": "Thermalright 利民",
+    "id": "cooler-deepcool-bingbao-360pro",
+    "name": "九州风神 冰暴360 PRO 数显一体式水冷",
+    "brand": "九州风神",
     "type": "cooler",
-    "category": "散热",
-    "priceCny": 136.37,
+    "category": "散热器",
+    "shortName": "九州风神 冰暴360 PRO",
+    "summary": "360 冷排 · 解热 300W · 3.4\" IPS 数显",
+    "perfTag": "360 水冷",
+    "priceCny": 1099,
     "priceRangeCny": [
-     129,
-     159
+     999,
+     1199
     ],
-    "priceConfidence": "high",
-    "priceNote": "京东自营页面单件价 ¥136.37（2026-12）。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "priceConfidence": "medium",
+    "priceNote": "慢慢买 2026-10-02 记录京东自营 ¥1,099；价格为 2026-12 中国市场估算参考，非官方定价，促销会波动。",
     "status": "current",
     "specs": {
-     "type": "双塔风冷",
-     "heatpipes": "6×6mm",
-     "fans": "2×120mm",
-     "heightMm": 155,
-     "tdpRatingW": 245,
+     "type": "360 一体式水冷",
+     "radiatorMm": 360,
+     "fans": "3×120mm",
+     "heightMm": 62,
+     "tdpRatingW": 300,
      "socketSupport": [
       "LGA1851",
       "LGA1700",
@@ -2359,49 +3061,44 @@
       "AM5",
       "AM4"
      ],
-     "ramClearanceMm": 43,
-     "noise": "约 25.6 dBA（以官方为准）"
+     "ramClearanceMm": 60,
+     "features": "3.4 英寸 IPS 数显 / AI 智能调校 / 偏移支架"
     },
     "compatibility": {
      "socketSupport": [
       "LGA1851",
       "LGA1700",
+      "LGA1200",
       "AM5",
       "AM4"
      ],
-     "heightMm": 155,
-     "maxTdpW": 245,
-     "ramClearanceMm": 43,
-     "note": "LGA1851 使用 LGA1700 扣具；适配 9800X3D（120W）与 9600X（65W），对 270K Plus/250K Plus 的 250W MTP 余量偏小，建议 AK620 G2。"
+     "heightMm": 62,
+     "maxTdpW": 300,
+     "radiatorMm": 360,
+     "ramClearanceMm": 60,
+     "note": "需要机箱支持 360 冷排（顶部或前部）；L216 支持，先马平头哥 M2 仅支持 240，不能装。适合 9950X3D2 / 9950X3D / 285K 等 170–250W CPU。"
     },
     "performance": {
-     "score": 82,
+     "score": 98,
      "metrics": {
-      "gaming1080p": 82,
-      "gaming1440p": 82,
-      "productivity": 82
+      "gaming1080p": 98,
+      "gaming1440p": 98,
+      "productivity": 98
      },
-     "note": "解热能力/性价比/兼容性综合；¥136 的双塔是 2026 年百元级风冷标杆。"
+     "note": "按解热能力、冷排规模与噪音综合估算，非实测。"
     },
-    "why": "¥136 就能压住 9800X3D/9600X 的双塔风冷：155mm 高度连 M2 都能进，内存避让 43mm；是 AMD 游戏机与紧凑机的默认答案。",
+    "why": "高端 CPU 的 360 水冷方案：解热 300W、3.4 英寸数显与偏移支架，适合 9950X3D2（200W）、9950X3D（170W）与 285K（250W）。需要机箱支持 360 冷排；先马平头哥 M2 不可用。",
     "sources": [
      {
-      "title": "京东：利民 Peerless Assassin 120 SE 单件价 ¥136.37",
-      "url": "https://item.m.jd.com/product/100026559702.html",
-      "publishedAt": "n.d.",
-      "accessedAt": "2026-12-26"
-     },
-     {
-      "title": "Thermalright PA120 SE 官方产品信息（6 热管双塔、155mm）",
-      "url": "https://www.thermalright.com/product/peerless-assassin-120-se/",
-      "publishedAt": "n.d.",
-      "accessedAt": "2026-12-26"
+      "title": "慢慢买：九州风神 冰暴360 PRO 一体式水冷 京东自营 ¥1,099",
+      "url": "https://zhekou.manmanbuy.com/m/guoneizhekoutag.aspx?key=yitishishuileng&hot=1&act=tag&PageID=1",
+      "publishedAt": "2026-10-02"
      }
     ],
     "imageHint": {
      "icon": "cooler",
-     "accent": "#3498db",
-     "alt": "利民 PA120 SE 双塔风冷图标"
+     "accent": "#9b8cff",
+     "alt": "九州风神 冰暴360 PRO 水冷图标"
     }
    },
    {
@@ -2481,6 +3178,78 @@
      "accent": "#1f6feb",
      "alt": "九州风神 AK620 G2 双塔风冷图标"
     }
+   },
+   {
+    "id": "cooler-thermalright-pa120-se",
+    "name": "利民 Peerless Assassin 120 SE 双塔风冷",
+    "brand": "Thermalright 利民",
+    "type": "cooler",
+    "category": "散热",
+    "priceCny": 136.37,
+    "priceRangeCny": [
+     129,
+     159
+    ],
+    "priceConfidence": "high",
+    "priceNote": "京东自营页面单件价 ¥136.37（2026-12）。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "status": "current",
+    "specs": {
+     "type": "双塔风冷",
+     "heatpipes": "6×6mm",
+     "fans": "2×120mm",
+     "heightMm": 155,
+     "tdpRatingW": 245,
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "ramClearanceMm": 43,
+     "noise": "约 25.6 dBA（以官方为准）"
+    },
+    "compatibility": {
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "AM5",
+      "AM4"
+     ],
+     "heightMm": 155,
+     "maxTdpW": 245,
+     "ramClearanceMm": 43,
+     "note": "LGA1851 使用 LGA1700 扣具；适配 9800X3D（120W）与 9600X（65W），对 270K Plus/250K Plus 的 250W MTP 余量偏小，建议 AK620 G2。"
+    },
+    "performance": {
+     "score": 82,
+     "metrics": {
+      "gaming1080p": 82,
+      "gaming1440p": 82,
+      "productivity": 82
+     },
+     "note": "解热能力/性价比/兼容性综合；¥136 的双塔是 2026 年百元级风冷标杆。"
+    },
+    "why": "¥136 就能压住 9800X3D/9600X 的双塔风冷：155mm 高度连 M2 都能进，内存避让 43mm；是 AMD 游戏机与紧凑机的默认答案。",
+    "sources": [
+     {
+      "title": "京东：利民 Peerless Assassin 120 SE 单件价 ¥136.37",
+      "url": "https://item.m.jd.com/product/100026559702.html",
+      "publishedAt": "n.d.",
+      "accessedAt": "2026-12-26"
+     },
+     {
+      "title": "Thermalright PA120 SE 官方产品信息（6 热管双塔、155mm）",
+      "url": "https://www.thermalright.com/product/peerless-assassin-120-se/",
+      "publishedAt": "n.d.",
+      "accessedAt": "2026-12-26"
+     }
+    ],
+    "imageHint": {
+     "icon": "cooler",
+     "accent": "#3498db",
+     "alt": "利民 PA120 SE 双塔风冷图标"
+    }
    }
   ],
   "monitor": [
@@ -2537,6 +3306,62 @@
      "icon": "monitor",
      "accent": "#a55eea",
      "alt": "LG UltraGear 27GX790A OLED 显示器图标"
+    }
+   },
+   {
+    "id": "monitor-lg-32uq850v",
+    "name": "LG 32UQ850V 31.5 英寸 4K IPS 显示器",
+    "brand": "LG",
+    "type": "monitor",
+    "category": "显示器",
+    "shortName": "LG 32UQ850V 4K",
+    "summary": "31.5 英寸 4K IPS · USB-C 90W · HDR400",
+    "perfTag": "4K 办公/创作",
+    "priceCny": 3298,
+    "priceRangeCny": [
+     3298,
+     3472
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 2026-12：京东活动售价 ¥3,472，叠加 5% 补贴实付约 ¥3,298.4；取 ¥3,298 作为 2026-12 参考价，非官方定价。",
+    "status": "current",
+    "specs": {
+     "sizeInch": 31.5,
+     "resolution": "3840×2160（4K）",
+     "refreshHz": 60,
+     "panel": "IPS（2000:1 对比度）",
+     "hdr": "VESA DisplayHDR 400",
+     "responseMs": "5ms（以官方为准）",
+     "ports": "USB-C 90W / HDMI / DP（以官方为准）",
+     "features": "内置音箱 / 色准 ΔE≤2 / 90W 反向供电"
+    },
+    "compatibility": {
+     "connector": "USB-C 90W / HDMI / DP",
+     "gpuRequirement": "4K 60Hz 任意 DP 1.4 / HDMI 2.0 及以上输出均可；USB-C 一线连可为轻薄本供电",
+     "vesa": "100×100mm（以官方为准）",
+     "note": "60Hz，不适合高帧电竞；适合 4K 办公、修图与副屏。"
+    },
+    "performance": {
+     "score": 88,
+     "metrics": {
+      "gaming1080p": 45,
+      "gaming1440p": 45,
+      "productivity": 94
+     },
+     "note": "以分辨率、色准、USB-C 与 HDR 规格估算。"
+    },
+    "why": "3,300 元档的 31.5 英寸 4K IPS：USB-C 90W 一线连、2000:1 对比度、HDR400 与内置音箱，适合办公/修图/创作副屏；60Hz 不适合作为高帧游戏主屏。",
+    "sources": [
+     {
+      "title": "ZOL：LG 32UQ850V 4K 显示器特惠（到手约 ¥3,298）",
+      "url": "https://diy.zol.com.cn/1286/12860000_all.html",
+      "publishedAt": "2026-12"
+     }
+    ],
+    "imageHint": {
+     "icon": "monitor",
+     "accent": "#8aa2ff",
+     "alt": "LG 32UQ850V 4K 显示器图标"
     }
    },
    {

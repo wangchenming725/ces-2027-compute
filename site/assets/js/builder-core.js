@@ -174,6 +174,13 @@ export function evaluateBuild(selection, partsData, budget = null) {
     add('cooler-height', '散热器高度低于机箱限高',
       h <= max ? 'pass' : 'fail',
       h <= max ? `${cooler.shortName} ${h}mm ≤ 机箱限高 ${max}mm` : `${cooler.shortName} 高 ${h}mm，超过机箱限高 ${max}mm`);
+    if (cooler.compat.radiatorMm) {
+      const support = String(pcCase.specs.radiatorSupport || '');
+      const fit = support.includes(String(cooler.compat.radiatorMm));
+      add('cooler-radiator', '水冷排位可装入机箱',
+        fit ? 'pass' : 'fail',
+        fit ? `${cooler.shortName} 的 ${cooler.compat.radiatorMm}mm 冷排可装入 ${pcCase.shortName}` : `${cooler.shortName} 需要 ${cooler.compat.radiatorMm}mm 冷排，${pcCase.shortName} 仅支持：${support || '未标注'}`);
+    }
   }
   if (mem && cooler) {
     const memH = mem.specs.heightMm;

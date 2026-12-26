@@ -85,10 +85,15 @@ try {
       must((p.sources || []).every((s) => isHttp(s.url)), `part ${p.id} source URL invalid`);
     }
   }
-  must(parts.presets.length === 8, 'expected 8 presets');
-  must((parts.parts.cpu || []).length >= 8, 'expected a full CPU line-up (Ryzen 9 / Ultra 9 included)');
+  must(parts.presets.length === 9, 'expected 9 presets');
+  must((parts.parts.cpu || []).length >= 13, 'expected a full CPU line-up (entry to flagship)');
+  must((parts.parts.gpu || []).length >= 8, 'expected a full GPU line-up (RTX 5060 to 5090 / RX 9060 XT to 9070 XT)');
   must((parts.parts.cpu || []).some((c) => /Ryzen 9/i.test(c.name)), 'missing Ryzen 9 CPU');
   must((parts.parts.cpu || []).some((c) => /Ultra 9/i.test(c.name)), 'missing Core Ultra 9 CPU');
+  must((parts.parts.gpu || []).some((g) => /RTX 5090/.test(g.name)), 'missing RTX 5090 GPU');
+  must((parts.parts.psu || []).length >= 4, 'expected a 1200W PSU option');
+  must((parts.parts.cooler || []).some((c) => c.compat?.radiatorMm === 360), 'missing 360mm AIO cooler');
+  must((parts.parts.monitor || []).length >= 8, 'expected 4K monitor + CES monitors');
   must((parts.parts.monitor || []).some((p) => p.status === 'ces-2027'), 'missing CES 2027 monitor parts');
   must((parts.parts.ssd || []).some((p) => p.status === 'ces-2027'), 'missing CES 2027 SSD parts');
   for (const preset of parts.presets) {

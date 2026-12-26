@@ -508,6 +508,7 @@ GROUP_ORDER = [g["id"] for g in PART_GROUPS]
 
 SPEC_LABELS = {
     "cores": "核心 / 线程", "threads": "线程数", "boostClockGhz": "最高频率", "baseClockGhz": "基础频率",
+    "cacheTotalMb": "缓存总量", "radiatorMm": "冷排规格", "features": "特性",
     "l3CacheMb": "L3 缓存", "l2CacheMb": "L2 缓存", "basePowerW": "基础功耗", "maxTurboPowerW": "最大睿频功耗",
     "tdpW": "功耗", "socket": "插槽", "memorySupport": "内存支持", "pcie": "PCIe", "integratedGraphics": "核显",
     "npuTops": "NPU 算力", "coolerIncluded": "原装散热", "launch": "上市时间", "chipset": "芯片组",
@@ -710,7 +711,7 @@ def build_parts(comp: dict) -> dict:
             grouped[group].append(row)
     presets_src = comp.get("meta", {}).get("buildTemplates", [])
     presets = []
-    order = ["build-intel-1080p-value", "build-amd-compact", "build-intel-2k", "build-amd-2k-highfps", "build-intel-ai-creator", "build-amd-4k-flagship", "build-intel-creator-flagship", "build-amd-dual-x3d"]
+    order = ["build-intel-1080p-value", "build-amd-compact", "build-intel-2k", "build-amd-2k-highfps", "build-intel-ai-creator", "build-amd-4k-flagship", "build-intel-creator-flagship", "build-amd-dual-x3d", "build-rtx-5090-flagship"]
     names = {
         "build-intel-1080p-value": "1080p 入门",
         "build-amd-compact": "紧凑 mATX",
@@ -720,6 +721,7 @@ def build_parts(comp: dict) -> dict:
         "build-amd-4k-flagship": "480Hz 双修旗舰",
         "build-intel-creator-flagship": "Ultra 9 创作旗舰",
         "build-amd-dual-x3d": "双 X3D 旗舰",
+        "build-rtx-5090-flagship": "RTX 5090 旗舰",
     }
     by_id = {p["id"]: p for arr in grouped.values() for p in arr}
     for ps in presets_src:
@@ -757,11 +759,11 @@ def build_parts(comp: dict) -> dict:
         "formula": {
             "peakPower": "估算整机峰值 P = CPU 最大睿频功耗 + 显卡功耗 + 80W（主板、内存、风扇、存储余量）",
             "psu": "电源额定功率需 ≥ 显卡推荐功率，且 ≥ 1.25 × P；并满足显卡供电接口。",
-            "gamingIndex": "综合游戏指数 = 0.82 × 显卡 1440p 游戏指数 + 0.18 × CPU 1440p 游戏指数；核显模式使用核显相对指数。",
-            "creationIndex": "创作指数 = 0.60 × CPU 生产力 + 0.30 × 显卡创作指数 + 0.10 × 内存生产力。",
-            "fps": "FPS 为基于 RTX 5070 Ti≈100 与公开评测相对定位的区间中值估算：1080p 约 200、1440p 约 150、4K 约 78（高画质、原生分辨率、无帧生成），再按 GPU/CPU 相对指数缩放并施加 CPU 上限。不是实测，误差可能较大。",
+            "gamingIndex": "GPU 1440p 游戏指数以 RTX 5070 Ti=100 为基准（RTX 5080 / 5090 等可超过 100）。综合游戏指数 = 0.82 × GPU 1440p 游戏指数 + 0.18 × CPU 1440p 游戏指数；核显模式使用核显相对指数。",
+            "creationIndex": "创作指数（0–100）= 0.60 × CPU 生产力 + 0.30 × 显卡创作指数 + 0.10 × 内存生产力。",
+            "fps": "FPS 为基于 RTX 5070 Ti≈100 与公开评测相对定位的区间中值估算：1080p 约 200、1440p 约 150、4K 约 78（高画质、原生分辨率、无帧生成），再按 GPU/CPU 相对指数缩放并施加 CPU 上限；RTX 5080 / 5090 等更高端型号按相对指数外推，误差更大。不是实测。",
             "prices": "总价 = 所选配件 2026-12 中国市场 CNY 估算参考价之和；不含运费、装机服务、操作系统与延保。",
-            "disclaimer": "性能指数为本站内部相对估算（误差约 ±5–10 分），FPS 估算误差更大；仅用于横向比较，不可当作评测数据或购买承诺。",
+            "disclaimer": "游戏指数以 RTX 5070 Ti≈100 为基准、可超过 100；创作指数为 0–100。两者均为本站内部相对估算（误差约 ±5–10 分），FPS 估算误差更大；仅用于横向比较，不可当作评测数据或购买承诺。",
         },
         "compatibilityRules": comp.get("meta", {}).get("compatibilityRules", []),
         "notes": notes,
@@ -890,7 +892,7 @@ def build_site(pcs: dict, comp: dict, feeds: dict) -> dict:
         {"q": "为什么很多 CES 2027 产品还没有价格？", "a": "截至 2026-12-26，CES 2027 尚未开幕，多数整机只做了展前预告或发布，厂商尚未公布官方人民币定价。本站绝不会用估算冒充官方价；能做的，是把“尚未公布”、海外参考价、来源和置信度都写清楚。能在国内买到的在售参考件，则在模拟选装里标为 2026-12 估算价。"},
         {"q": "新闻真的每 2 小时更新吗？", "a": "GitHub Actions 计划每 2 小时（UTC 奇数小时第 23 分）抓取 11 个中英文电脑科技 RSS/Atom 源，自动筛选、翻译、去重并写入新闻数据，再部署到 GitHub Pages。GitHub 的定时任务可能延迟数分钟；如遇源站故障，会保留上一次成功的数据。产品库的规格与价格由编辑人工核验，快讯不会自动改写产品参数。"},
         {"q": "“可点亮”是不是保证装好一定能开机？", "a": "不是。模拟器校验的是最关键的硬兼容项：CPU 插槽、内存类型、主板板型、显卡限长、散热限高与扣具、电源功率与供电接口、机箱与电源尺寸等。它不替代 BIOS 版本、背线空间、显卡厚度/越肩、电源线材数量与个体装配差异的人工复核。请把结果当作一份可解释的装机检查清单。"},
-        {"q": "性能指数和 FPS 是实测吗？", "a": "不是。游戏/创作指数是本站基于公开规格与相对定位建立的 0–100 内部指数；FPS 是根据 GPU 相对指数与目标分辨率计算的区间中值估算，并施加 CPU 上限。它们用于横向比较，误差可能达到 ±10 分，FPS 误差更大。每个部件页都给出了口径与来源；厂商 TOPS 数字也不可直接跨架构对比。"},
+        {"q": "性能指数和 FPS 是实测吗？", "a": "不是。游戏指数以 RTX 5070 Ti≈100 为基准，可超过 100；创作指数为 0–100 内部指数。二者都是本站基于公开规格与相对定位建立的相对估算；FPS 是根据 GPU 相对指数与目标分辨率计算的区间中值估算，并施加 CPU 上限。它们用于横向比较，误差可能达到 ±10 分，FPS 误差更大（RTX 5080 / 5090 等更高端型号为相对指数外推）。每个部件页都给出了口径与来源；厂商 TOPS 数字也不可直接跨架构对比。"},
         {"q": "AI 助手接入的是什么？会泄露我的问题吗？", "a": "默认在浏览器内检索本站产品、新闻、配件与口径资料，直接生成带引用的回答，不发送问题到任何服务器。开启“联网增强”后，问题和精选的站内上下文才会发送到第三方在线模型（DeepSeek 或备用模型）润色；也可以关闭联网，只使用本地检索。请不要在对话里输入个人敏感信息。"},
         {"q": "这是 CES 官方或 NVIDIA / DeepSeek 的网站吗？", "a": "不是。本站是独立编辑的展前情报项目，与 CTA、CES、NVIDIA、AMD、Intel、DeepSeek 或任何厂商均无隶属、赞助或背书关系。视觉语言参考了消费电子与 AI 产品的暗色编辑风格，但所有概念插画与界面均为原创，不构成官方产品图。"},
         {"q": "为什么没有 Acer、MSI 的整机？", "a": "截至 2026-12-26，Acer 与 MSI 的 CES 2027 整机信息尚无可核实的一手发布；MSI 的预热集中在 Z990 等主板组件线。本站选择宁缺毋滥，不把常规猜测写成新品。后续如出现可靠官方信息，会补入产品库与新闻流。"},

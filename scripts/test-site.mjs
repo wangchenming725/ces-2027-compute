@@ -170,13 +170,20 @@ try {
 
   // ---- Builder ----
   await c.goto(BASE + '#/build', '.builder-layout');
-  const b0 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, activePreset: document.querySelector('.preset-btn.is-active')?.innerText, optSelected: document.querySelectorAll('.opt-card.is-selected').length, totalOpts: document.querySelectorAll('.opt-card').length, groups: document.querySelectorAll('.build-group').length, groupsSelection: document.querySelector('.bg-selected .v')?.innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), title: document.title, scrollW: document.documentElement.scrollWidth, innerW: innerWidth, cpus: [...document.querySelectorAll('[data-set-part="cpu"] .opt-name')].map(e=>e.innerText), cesBadges: document.querySelectorAll('.opt-show').length, notice: document.querySelector('.builder-notice')?.innerText.slice(0,180)})`);
+  const b0 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, activePreset: document.querySelector('.preset-btn.is-active')?.innerText, optSelected: document.querySelectorAll('.opt-card.is-selected').length, totalOpts: document.querySelectorAll('.opt-card').length, groups: document.querySelectorAll('.build-group').length, groupsSelection: document.querySelector('.bg-selected .v')?.innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), title: document.title, scrollW: document.documentElement.scrollWidth, innerW: innerWidth, cpus: [...document.querySelectorAll('[data-set-part="cpu"] .opt-name')].map(e=>e.innerText), gpus: [...document.querySelectorAll('[data-set-part="gpu"] .opt-name')].map(e=>e.innerText), psus: [...document.querySelectorAll('[data-set-part="psu"] .opt-name')].map(e=>e.innerText), coolers: [...document.querySelectorAll('[data-set-part="cooler"] .opt-name')].map(e=>e.innerText), presets: [...document.querySelectorAll('.builder-toolbar [data-preset]')].map(e=>e.innerText), cesBadges: document.querySelectorAll('.opt-show').length, notice: document.querySelector('.builder-notice')?.innerText.slice(0,180)})`);
   log('builder-default', b0);
   ok(/13,873/.test(b0.total), 'default build total should be ¥13,873');
   ok(b0.pill.includes('可点亮'), 'default build should be valid');
   ok(b0.cpus.some((x) => /Ryzen 9 9950X3D2/.test(x)), 'CPU list should include Ryzen 9 9950X3D2');
   ok(b0.cpus.some((x) => /Ryzen 9 9950X/.test(x)), 'CPU list should include Ryzen 9 9950X');
   ok(b0.cpus.some((x) => /Ultra 9 285K/.test(x)), 'CPU list should include Core Ultra 9 285K');
+  ok(b0.cpus.some((x) => /Ryzen 5 7500F/.test(x)), 'CPU list should include entry Ryzen 5 7500F');
+  ok(b0.gpus.some((x) => /RTX 5090/.test(x)), 'GPU list should include RTX 5090');
+  ok(b0.gpus.some((x) => /RTX 5060 Ti/.test(x)), 'GPU list should include RTX 5060 Ti');
+  ok(b0.gpus.some((x) => /RX 9060 XT/.test(x)), 'GPU list should include RX 9060 XT');
+  ok(b0.psus.some((x) => /1200W/.test(x)), 'PSU list should include 1200W');
+  ok(b0.coolers.some((x) => /360 PRO/.test(x)), 'cooler list should include 360 AIO');
+  ok(b0.presets.length === 9, 'toolbar should show 9 presets');
   ok(b0.cesBadges >= 5, 'CES 2027 new parts should be marked in the builder');
   ok(/CES 2027 新品/.test(b0.notice || ''), 'builder should show the CES 2027 new-product notice');
   await c.screenshot(path.join(SHOTS, 'builder-top.png'));
@@ -223,6 +230,35 @@ try {
   ok(/26,919/.test(b5.total), 'TBD CES monitor should be excluded from known total');
   ok(/待公布/.test(b5.label || '') && /CES 2027 新品/.test(b5.warnings || ''), 'summary should flag the TBD CES 2027 part');
   ok(/ROG PG32UCDN/.test(b5.selected || ''), 'CES ROG monitor should be selectable');
+
+  // 13th-gen/entry CPU: F-suffix CPU has no iGPU, iGPU option must disappear
+  await c.click('[data-preset="build-amd-compact"]');
+  await c.sleep(350);
+  await c.click('[data-set-part="cpu"][data-part-id="cpu-amd-ryzen5-7500f"]');
+  await c.sleep(450);
+  const b6 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, cpu: document.querySelector('[data-set-part="cpu"].is-selected .opt-name')?.innerText, igpuCard: document.querySelectorAll('[data-set-part="gpu"][data-part-id="igpu"]').length, errors: [...document.querySelectorAll('.summary-card .compat-item.is-bad')].map(e=>e.innerText)})`);
+  log('builder-entry-7500f', b6);
+  ok(/14,076/.test(b6.total), '7500F entry build total should be ¥14,076.37');
+  ok(b6.pill.includes('可点亮') && b6.igpuCard === 0, '7500F should be valid with dGPU and hide iGPU option');
+
+  // 360 AIO must fail in the compact mATX case (240 only), while L216 supports 360
+  await c.click('[data-preset="build-amd-compact"]');
+  await c.sleep(350);
+  await c.click('[data-set-part="cooler"][data-part-id="cooler-deepcool-bingbao-360pro"]');
+  await c.sleep(450);
+  const b7 = await c.evaluate(`({pill: document.querySelector('.state-pill')?.innerText, errors: [...document.querySelectorAll('.summary-card .compat-item.is-bad')].map(e=>e.innerText)})`);
+  log('builder-aio-in-m2', b7);
+  ok(b7.pill.includes('冲突') && b7.errors.some((e) => /冷排/.test(e)), '360 AIO should fail in 240mm-only case');
+
+  // RTX 5090 flagship preset with 1200W PSU + 360 AIO
+  await c.click('[data-preset="build-rtx-5090-flagship"]');
+  await c.sleep(500);
+  const b8 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, gpu: document.querySelector('[data-set-part="gpu"].is-selected .opt-name')?.innerText, psu: document.querySelector('[data-set-part="psu"].is-selected .opt-name')?.innerText, cooler: document.querySelector('[data-set-part="cooler"].is-selected .opt-name')?.innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), gameIndex: document.querySelector('.summary-metrics .sm-cell .v')?.innerText, budget: document.querySelector('.budget-chips .chip.is-active')?.innerText})`);
+  log('builder-rtx5090-flagship', b8);
+  ok(/49,113/.test(b8.total), 'RTX 5090 preset total should be ¥49,113');
+  ok(b8.pill.includes('可点亮') && /RTX 5090/.test(b8.gpu || '') && /1200W/.test(b8.psu || '') && /360 PRO/.test(b8.cooler || ''), 'RTX 5090 flagship should be compatible');
+  ok(/¥50,000/.test(b8.budget || ''), 'RTX 5090 preset should auto-fit a ¥50,000 budget');
+  await c.screenshot(path.join(SHOTS, 'builder-rtx5090.png'));
 
   await c.click('[data-preset="build-intel-1080p-value"]');
   await c.sleep(350);
