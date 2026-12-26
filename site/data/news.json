@@ -1,6 +1,6 @@
 {
  "total": 26,
- "asOf": "2026-12-26T14:33:45+08:00",
+ "asOf": "2026-12-26T06:36:31.908Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
@@ -68,8 +68,7 @@
     "1000Hz",
     "12K",
     "显示器"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "thunderobot-ces-2027",
@@ -101,8 +100,7 @@
     "NAS",
     "工作站",
     "中国品牌"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "samsung-first-look-2027",
@@ -139,8 +137,7 @@
     "三星",
     "Galaxy Book 7",
     "The First Look"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "auto-b88405ff1f",
@@ -213,8 +210,7 @@
     "GIGABYTE",
     "AORUS",
     "双平台"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "minipc-128gb-ces-2027",
@@ -258,8 +254,7 @@
     "迷你主机",
     "128GB",
     "本地 AI"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "auto-3565f08d5d",
@@ -329,8 +324,7 @@
     "RTX 5070 Ti",
     "RX 9070 XT",
     "行情"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "auto-438d4c6e0f",
@@ -401,8 +395,7 @@
     "OLED",
     "三模",
     "1800nit"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "rog-zephyrus-ces-2027",
@@ -439,8 +432,7 @@
     "ROG",
     "Zephyrus",
     "游戏本"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "rtx-spark-arm-pc",
@@ -478,8 +470,7 @@
     "RTX Spark",
     "Arm PC",
     "统一内存"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "snapdragon-x2-linux",
@@ -517,8 +508,7 @@
     "Snapdragon X2",
     "Linux",
     "Arm PC"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "lg-gram-pro-990g",
@@ -562,8 +552,7 @@
     "gram Pro",
     "990g",
     "端侧 AI"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "dram-price-crisis",
@@ -605,8 +594,7 @@
     "DDR5",
     "装机预算",
     "行情"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "amd-ces-2027-keynote",
@@ -645,8 +633,7 @@
     "AMD",
     "Zen 6",
     "Ryzen AI 500"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "gigabyte-aorus-ai-box",
@@ -684,8 +671,7 @@
     "RTX 5090",
     "Thunderbolt 5",
     "eGPU"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "kioxia-eg8-ssd",
@@ -723,8 +709,7 @@
     "PCIe 5.0",
     "QLC",
     "SSD"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "legion-go-gen2-intel-leak",
@@ -768,8 +753,7 @@
     "Legion Go",
     "掌机",
     "爆料"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "alienware-thin-light-teaser",
@@ -806,8 +790,7 @@
     "Alienware",
     "轻薄游戏本",
     "展前预热"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "hp-2027-ai-pc-family",
@@ -856,8 +839,7 @@
     "Nova Lake",
     "AI PC",
     "统一内存"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "thinkbook-vertiflex-leak",
@@ -895,8 +877,7 @@
     "ThinkBook",
     "旋转屏",
     "爆料"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "ces-2027-media-days",
@@ -931,8 +912,7 @@
     "CES 2027",
     "官方日程",
     "拉斯维加斯"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "intel-ces-2027-flagship",
@@ -971,8 +951,7 @@
     "Intel",
     "Nova Lake",
     "CES 2027"
-   ],
-   "auto": false
+   ]
   },
   {
    "id": "lenovo-tech-world-sphere",
@@ -1001,8 +980,7 @@
     "Lenovo",
     "Tech World",
     "Sphere"
-   ],
-   "auto": false
+   ]
   }
  ]
 }
