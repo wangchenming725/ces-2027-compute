@@ -49,7 +49,13 @@ jobs:
             echo "No news changes this run."
           else
             git commit -m "chore(news): auto-refresh $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
+            # If a manual re-run or another bot commit moved main, rebase before pushing.
+            if git pull --rebase origin main && git push; then
+              echo "Data commit pushed."
+            else
+              git rebase --abort 2>/dev/null || true
+              echo "::warning title=Data push skipped::Could not fast-forward main; deployment continues with this run's artifact and the next run will retry."
+            fi
           fi
 
       - name: Setup Pages
