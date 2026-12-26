@@ -1,9 +1,35 @@
 {
- "total": 26,
- "asOf": "2026-12-26T10:53:57.527Z",
+ "total": 28,
+ "asOf": "2026-12-26T13:14:06.488Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-48de503552",
+   "title": "威刚CES 2027：PCIe 6.0企业级SSD首秀，16GB显存也能跑5倍体积大模型",
+   "summary": "威刚宣布将参展 CES 2027，以“Powering AI Possibilities”为主题，携企业级品牌 TRUSTA、工业级品牌 ADATA Industrial 和游戏品牌 XPG 一同亮相，展区分为企业 AI 基础设施、边缘 AI、AI 工作站、AI 生活与游戏五大板块，展期内还会同步开放虚拟展厅。本次展出的重头戏，是 TRUSTA 即将首发的 PCIe 6.0 企业级 SSD。 这款 PCIe 6.0 企业级 SSD 顺序读写最高 28500/26500 MB/s，4K 随机读写最高 690 万/110 万 IOPS，整体性能是 PCIe 5.0 产品的两倍以上。TRUSTA 还带来一款为液冷设计的企业级 SSD，9.5 mm 厚的 E1.S 规格可直接接触冷板，适合无风扇的高密度 AI 服务器，另有 8000 MT/s 的 DDR5 R-DIMM 助阵。 AI Scaler 是威刚主推的软硬整合方案，升级后的工具包对接开源推理引擎 vLLM，用 KV cache 卸载把推理缓存扩展到 SSD，减少重复计算，长文档和多轮对话的推理效率都能提升。 本地 AI 工作站是另一大看点：演示机用 XPG 旗舰 X701 ",
+   "keyPoints": [],
+   "category": "存储",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-26T01:34:59.000Z",
+   "sources": [
+    {
+     "name": "超能网",
+     "title": "威刚CES 2027：PCIe 6.0企业级SSD首秀，16GB显存也能跑5倍体积大模型",
+     "url": "https://www.expreview.com/119421.html",
+     "publishedAt": "2026-12-26T01:34:59.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "存储",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
   {
    "id": "auto-dc8f04af27",
    "title": "TCL将于1月推出首款SQD-Mini LED显示器",
@@ -433,6 +459,42 @@
     "Zephyrus",
     "游戏本"
    ]
+  },
+  {
+   "id": "auto-235ed30078",
+   "title": "惠普与联想一道加入搭载 RTX 显卡的电竞笔记本电脑行列，推出泄露的 HyperX Omen Transcend 14",
+   "originalTitle": "HP Joins Lenovo on RTX Spark Gaming Laptop Train with Leaked HyperX Omen Transcend 14",
+   "originalSummary": "Not long ago, news broke of a new NVIDIA RTX Spark-powered Lenovo Legion 7n gaming laptop , which would purportedly be the first full-fat gaming laptop to make use of the NVIDIA RTX Spark SoC, but it now seems as though HP also has an RTX Spark gaming laptop planned for an early 2027 launch at CES 2027, according to a post by 94G8LA on X . The new gaming laptop, the Transcend 14, will reportedly come from HP's HyperX Omen line-up. The leaked images show HP's own internal disassembly guide, showing off a relatively ",
+   "summary": "不久前，有消息称，一款搭载 NVIDIA RTX Spark 的全新联想拯救者 7n 游戏笔记本电脑即将面世，据称这将是首款采用 NVIDIA RTX Spark SoC 的全功能游戏笔记本电脑。但现在看来，根据 94G8LA 在 X 上的帖子，惠普也计划在 2027 年初的 CES 2027 上推出一款 RTX Spark 游戏笔记本电脑。据报道，这款名为Transcend 14的新款游戏笔记本电脑将出自惠普的HyperX Omen系列。泄露的图片显示了惠普自己的内部拆解图。",
+   "keyPoints": [],
+   "category": "整机",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-22T05:13:28.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "HP Joins Lenovo on RTX Spark Gaming Laptop Train with Leaked HyperX Omen Transcend 14",
+     "url": "https://www.techpowerup.com/356031/hp-joins-lenovo-on-rtx-spark-gaming-laptop-train-with-leaked-hyperx-omen-transcend-14",
+     "publishedAt": "2026-12-22T05:13:28.000Z"
+    }
+   ],
+   "relatedProducts": [
+    "hp-elitebook-x-g3i",
+    "hp-elitebook-x-flip-g3i",
+    "hp-elitebook-x-g3a",
+    "hp-zbook-ultra-g3a-14",
+    "hp-elitepad-g2i-13",
+    "hp-hyperx-omen-16-2027",
+    "nvidia-rtx-spark"
+   ],
+   "tags": [
+    "自动快讯",
+    "整机",
+    "CES 2027"
+   ],
+   "translation": "machine"
   },
   {
    "id": "rtx-spark-arm-pc",
