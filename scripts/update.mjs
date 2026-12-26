@@ -284,7 +284,9 @@ async function main() {
     if (picked.length >= MAX_NEW_PER_RUN) break;
   }
 
-  const knownTitles = curated.map((n) => n.title);
+  // Compare new candidates against curated titles AND the live auto items already present,
+  // otherwise a story dropped as a near-duplicate would be re-added (and dropped) on every run.
+  const knownTitles = [...curated, ...existingAuto].map((n) => n.title);
   const isNearDuplicate = (title) => knownTitles.some((t) => titleSimilarity(t, title) >= 0.45);
   let added = 0;
   for (const item of picked) {
