@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'site', 'data');
 const NEWS_PATH = path.join(DATA, 'news.json');
+const PRODUCTS_PATH = path.join(DATA, 'products.json');
 const SITE_PATH = path.join(DATA, 'site.json');
 const CURATED_PATH = path.join(ROOT, 'scripts', 'curated-news.json');
 
@@ -20,9 +21,11 @@ const MAX_AUTO = 36;
 const MAX_AGE_DAYS = 35;
 const FETCH_TIMEOUT_MS = 24000;
 
-const NEGATIVE = /\b(deal|coupon|promo code|giveaway|black friday|cyber monday|best .{0,24} to buy|buying guide|stock alert|price drop)\b|优惠券|促销|抽奖|团购|领券|好价/i;
+const NEGATIVE = /\b(deal|coupon|promo code|giveaway|black friday|cyber monday|best .{0,24} to buy|buying guide|stock alert|price drop)\b|优惠券|促销|抽奖|团购|领券|好价|^\(PR\)|^（公关）|^（新闻稿）|文件系统|bcachefs|\bxfs\b|\bruby\b|编程语言|编译器|数据库|\bkernel\b|内核/i;
+// Keep the feed focused on personal computing; CES is huge and has many non-PC categories.
+const NON_PC = /\b(soundbar|speaker|television|\btv\b|earbuds|smartphone|robot|robotics|automotive|vehicle|electric car|e-bike|smart home|air conditioner|refrigerator|lawn mower|nas)\b|音箱|回音壁|电视|手机|机器人|汽车|家电|网络存储/i;
 const STRONG = /(ces\s*2027|ces2027|nova lake|core ultra|ryzen|snapdragon|rtx\s*\d|geforce|radeon|rx\s*\d|arc\s*[bg]\d|z990|lga1954|ryzen ai|ai pc|copilot\+?|laptop|notebook|desktop|mini[\s-]?pc|handheld|legion go|rog ally|monitor|oled|qd-oled|miniled|ssd|nvme|pcie\s*[456]|ddr5|dram|memory price|ram price|gpu|cpu|motherboard|chipset|pc case|power supply|psu|keyboard|mouse|headset|webcam|thunderbolt|wi-fi 8|wifi 8|displayport|内存|显卡|处理器|笔记本|轻薄本|游戏本|台式机|主机|显示器|固态|硬盘|掌机|主板|电源|散热|机箱|键鼠|耳机|装机|芯片|电脑|酷睿|锐龙|骁龙|英伟达|英特尔)/i;
-const CES = /(ces\s*2027|ces2027|国际消费电子展|\bces\b)/i;
+const CES = /(ces\s*2027|ces2027|国际消费电子展|2027\s*ces|ces\s*2026\b.*2027)/i;
 const EVENT_BOOST = /(announc|unveil|launch|reveal|release|price|pricing|benchmark|review|teaser|leak|rumor|上市|发布|售价|开售|曝光|亮相|评测)/i;
 
 const LINK_RULES = [
@@ -180,17 +183,35 @@ function categorize(text) {
 function normKey(s) {
   return String(s || '').toLowerCase().replace(/[^a-z0-9\u4e00-\u9fff]+/g, ' ').trim().slice(0, 140);
 }
+function titleGrams(s) {
+  const t = String(s || '').toLowerCase();
+  const grams = new Set((t.match(/[a-z0-9][a-z0-9.+_-]*/g) || []).filter((w) => w.length >= 2));
+  for (const run of t.match(/[\u4e00-\u9fff]+/g) || []) {
+    if (run.length === 1) continue;
+    for (let i = 0; i < run.length - 1; i++) grams.add(run.slice(i, i + 2));
+  }
+  return grams;
+}
+function titleSimilarity(a, b) {
+  const A = titleGrams(a), B = titleGrams(b);
+  if (!A.size || !B.size) return 0;
+  let inter = 0;
+  for (const x of A) if (B.has(x)) inter += 1;
+  return inter / Math.min(A.size, B.size);
+}
 function hasCjk(s) { return /[\u4e00-\u9fff]/.test(s || ''); }
 
 async function main() {
-  const [news, site, curated] = await Promise.all([
+  const [news, site, curated, productsData] = await Promise.all([
     readFile(NEWS_PATH, 'utf8').then(JSON.parse),
     readFile(SITE_PATH, 'utf8').then(JSON.parse),
     readFile(CURATED_PATH, 'utf8').then(JSON.parse).catch(() => []),
+    readFile(PRODUCTS_PATH, 'utf8').then(JSON.parse),
   ]);
   const feeds = site.feeds || [];
   const now = Date.now();
   const curatedKeys = new Set();
+  const curatedTopicSets = [];
   const existingAuto = [];
   for (const n of [...curated, ...news.items.filter((x) => x.auto)]) {
     curatedKeys.add(normKey(n.title));
@@ -198,6 +219,16 @@ async function main() {
     const u = n.sources?.[0]?.url;
     if (u) curatedKeys.add(normKey(u));
   }
+  for (const n of curated) {
+    if (n.relatedProducts?.length) curatedTopicSets.push(new Set(n.relatedProducts));
+  }
+  const relatedFor = (text) => {
+    const rel = [];
+    const lower = String(text || '').toLowerCase();
+    for (const [re, ids] of LINK_RULES) if (re.test(lower)) for (const id of ids) if (!rel.includes(id)) rel.push(id);
+    return rel;
+  };
+  const isCuratedTopicDuplicate = (rel) => rel?.length > 0 && curatedTopicSets.some((set) => rel.every((id) => set.has(id)));
   for (const n of news.items) if (n.auto) existingAuto.push(n);
   const existingUrls = new Set(existingAuto.map((n) => normKey(n.sources?.[0]?.url || '')).filter(Boolean));
 
@@ -220,16 +251,22 @@ async function main() {
       if (ageDays > MAX_AGE_DAYS || ageDays < -1) continue;
       const text = `${it.title} ${it.summary}`;
       if (!STRONG.test(text)) continue;
+      // The live feed is for CES 2027 computer news. Requiring a CES 2027 mention keeps
+      // unrelated PC stories (recalls, mods, software tips) out of a show-focused stream.
+      if (!CES.test(text)) continue;
       if (NEGATIVE.test(it.title)) continue;
+      if (NON_PC.test(it.title)) continue;
       const akey = normKey(it.link);
       const tkey = normKey(it.title);
       if (curatedKeys.has(akey) || curatedKeys.has(tkey) || existingUrls.has(akey)) continue;
+      const rel = relatedFor(text);
+      if (isCuratedTopicDuplicate(rel)) continue;
       let score = (feed.weight || 3) * 2;
       if (CES.test(text)) score += 12;
       if (EVENT_BOOST.test(text)) score += 2;
       score += Math.max(0, 7 - ageDays * 0.35);
       if (/\b(review|benchmark|tested)\b/i.test(text) && !/ces/i.test(text)) score -= 2;
-      raw.push({ ...it, feed, score, ageDays });
+      raw.push({ ...it, feed, score, ageDays, rel });
     }
   }
   raw.sort((a, b) => b.score - a.score);
@@ -247,6 +284,8 @@ async function main() {
     if (picked.length >= MAX_NEW_PER_RUN) break;
   }
 
+  const knownTitles = curated.map((n) => n.title);
+  const isNearDuplicate = (title) => knownTitles.some((t) => titleSimilarity(t, title) >= 0.45);
   let added = 0;
   for (const item of picked) {
     const isZh = item.feed.language === 'zh-CN' || hasCjk(item.title);
@@ -261,12 +300,13 @@ async function main() {
       await new Promise((r) => setTimeout(r, 180));
     }
     if (!summaryZh) summaryZh = titleZh;
-    const cat = categorize(`${item.title} ${item.summary}`);
-    const rel = [];
-    const text = `${item.title} ${item.summary}`.toLowerCase();
-    for (const [re, ids] of LINK_RULES) {
-      if (re.test(text)) for (const id of ids) if (!rel.includes(id)) rel.push(id);
+    if (isNearDuplicate(titleZh)) {
+      console.log(`≈ skip near-duplicate: ${titleZh}`);
+      continue;
     }
+    const cat = categorize(`${item.title} ${item.summary}`);
+    const rel = item.rel || relatedFor(`${item.title} ${item.summary}`);
+    const text = `${item.title} ${item.summary}`.toLowerCase();
     const pub = item.date || new Date().toISOString();
     const id = 'auto-' + createHash('sha1').update(normKey(item.link) || item.guid || item.title).digest('hex').slice(0, 10);
     const tags = ['自动快讯', cat];
@@ -283,16 +323,27 @@ async function main() {
       translation,
     };
     existingAuto.push(auto);
+    knownTitles.push(titleZh);
     added += 1;
     console.log(`+ [${cat}] ${titleZh} (${item.feed.name})`);
   }
 
-  // Trim & merge. Keep curated items always; drop auto items older than 45 days.
+  // Trim & merge. Keep curated items always; drop auto items older than 45 days,
+  // non-PC topics, near-duplicates and topics already covered by a curated article.
   const cutoff = now - 45 * 86400000;
-  const autoKept = [...existingAuto]
-    .filter((n) => Date.parse(n.publishedAt || 0) >= cutoff)
-    .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
-    .slice(0, MAX_AUTO);
+  const keptTitles = curated.map((n) => n.title);
+  const autoKept = [];
+  for (const n of [...existingAuto].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))) {
+    if (autoKept.length >= MAX_AUTO) break;
+    if (Date.parse(n.publishedAt || 0) < cutoff) continue;
+    if (NON_PC.test(`${n.title} ${n.originalTitle || ''}`)) continue;
+    if (NEGATIVE.test(`${n.title} ${n.originalTitle || ''}`)) continue;
+    if (!(n.tags || []).includes('CES 2027') && !CES.test(`${n.title} ${n.originalTitle || ''} ${n.summary || ''}`)) continue;
+    if (isCuratedTopicDuplicate(n.relatedProducts || [])) continue;
+    if (keptTitles.some((t) => titleSimilarity(t, n.title) >= 0.45)) continue;
+    autoKept.push(n);
+    keptTitles.push(n.title);
+  }
   const oldAutoIds = new Set(existingAuto.map((n) => n.id));
   // curated may be updated on disk; use curated plus auto not duplicated; keep old non-auto items as fallback.
   const curatedNow = curated.length ? curated : news.items.filter((n) => !n.auto);
@@ -315,6 +366,20 @@ async function main() {
   };
   const before = JSON.stringify(news);
   const after = JSON.stringify(out);
+  // Keep each product's static relatedNews list in sync for non-JS/data consumers.
+  let productsChanged = false;
+  for (const p of productsData.items || []) {
+    const next = merged.filter((n) => (n.relatedProducts || []).includes(p.id)).slice(0, 8).map((n) => n.id);
+    if (JSON.stringify(p.relatedNews || []) !== JSON.stringify(next)) {
+      p.relatedNews = next;
+      productsChanged = true;
+    }
+  }
+  if (productsChanged) {
+    productsData.asOf = out.asOf;
+    await writeFile(PRODUCTS_PATH, JSON.stringify(productsData, null, 1) + '\n', 'utf8');
+    console.log('products.json relatedNews refreshed');
+  }
   if (before !== after) {
     await writeFile(NEWS_PATH, JSON.stringify(out, null, 1) + '\n', 'utf8');
     console.log(`\nnews.json updated: total=${merged.length}, auto=${autoKept.length}, added=${added}, keptOldAuto=${used}`);

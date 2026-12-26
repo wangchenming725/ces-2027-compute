@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T12:02:55+08:00",
+ "asOf": "2026-12-26T04:05:30.988Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "groups": [
   {
@@ -1872,7 +1872,6 @@
    "heat": 100,
    "pickable": true,
    "relatedNews": [
-    "auto-61f50f8191",
     "gigabyte-aorus-master-dual",
     "intel-ces-2027-flagship"
    ]

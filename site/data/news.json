@@ -1,6 +1,6 @@
 {
- "total": 34,
- "asOf": "2026-12-26T04:03:38.541Z",
+ "total": 26,
+ "asOf": "2026-12-26T04:05:30.988Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
@@ -138,36 +138,6 @@
     "Galaxy Book 7",
     "The First Look"
    ]
-  },
-  {
-   "id": "auto-61f50f8191",
-   "title": "技嘉在2027年CES展会前展示Z990 Stealth Duo X Ice",
-   "originalTitle": "GIGABYTE Shows Off the Z990 Stealth Duo X Ice Ahead of CES 2027",
-   "originalSummary": "Minimalism is the name of the game for today's PCs, and GIGABYTE's next cable-hiding motherboard fits that trend perfectly. The company just posted a short teaser on X of a white Z990 motherboard with its connectors on the back, and its full name is printed next to the memory slots. This board is, of course, a part of GIGABYTE's upcoming Z990 lineup for Intel Nova Lake-S CPUs, which are expected fairly soon. The front of the board is quite sharp, made mostly of heatsinks and covers, leaving just the LGA1954 socket,",
-   "summary": "简约主义是当今PC的主旋律，技嘉的下一款隐藏式线缆主板完美契合这一趋势。该公司刚刚在X上发布了一段简短的预告片，展示了一款白色Z990主板，其接口位于背面，全名印在内存插槽旁边。当然，这款主板是技嘉即将推出的Z990系列产品之一，适用于英特尔Nova Lake-S处理器，预计很快就会上市。主板正面看起来相当犀利，主要由散热片和……构成。",
-   "keyPoints": [],
-   "category": "芯片",
-   "kind": "flash",
-   "auto": true,
-   "featured": false,
-   "publishedAt": "2026-12-24T23:58:26.000Z",
-   "sources": [
-    {
-     "name": "TechPowerUp News",
-     "title": "GIGABYTE Shows Off the Z990 Stealth Duo X Ice Ahead of CES 2027",
-     "url": "https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027",
-     "publishedAt": "2026-12-24T23:58:26.000Z"
-    }
-   ],
-   "relatedProducts": [
-    "intel-core-ultra-series-4-nova-lake"
-   ],
-   "tags": [
-    "自动快讯",
-    "芯片",
-    "CES 2027"
-   ],
-   "translation": "machine"
   },
   {
    "id": "auto-b88405ff1f",
@@ -315,34 +285,6 @@
    "translation": "machine"
   },
   {
-   "id": "auto-d25d3cd475",
-   "title": "（公关）ASUSTOR 在 2027 年消费电子展 (CES) 上推出旗舰级 NAS，在西方市场大展拳脚",
-   "originalTitle": "(PR) ASUSTOR Brings Out the Big Guns at CES 2027 with the Flagship NASes in the West",
-   "originalSummary": "ASUSTOR is pleased to announce its participation in CES 2027 in Las Vegas, where the company will showcase a range of NAS solutions for personal, professional, and enterprise use. From high-speed and creative collaboration to large-scale enterprise storage, ASUSTOR focuses not only on storage performance but also on data security. With post-quantum cryptography (PQC) already implemented in ADM since version 5.1, ASUSTOR helps protect users' connections against future quantum computing threats. Read full story",
-   "summary": "ASUSTOR 很高兴地宣布将参加 2027 年拉斯维加斯消费电子展 (CES)，届时公司将展示一系列面向个人、专业和企业用途的 NAS 解决方案。从高速和创意协作到大规模企业存储，ASUSTOR 不仅关注存储性能，也关注数据安全。自 ADM 5.1 版本起，ASUSTOR 已在 ADM 中实施后量子密码 (PQC)，帮助保护用户的连接免受未来量子攻击。",
-   "keyPoints": [],
-   "category": "存储",
-   "kind": "flash",
-   "auto": true,
-   "featured": false,
-   "publishedAt": "2026-12-23T14:41:47.000Z",
-   "sources": [
-    {
-     "name": "TechPowerUp News",
-     "title": "(PR) ASUSTOR Brings Out the Big Guns at CES 2027 with the Flagship NASes in the West",
-     "url": "https://www.techpowerup.com/356071/asustor-brings-out-the-big-guns-at-ces-2027-with-the-flagship-nases-in-the-west",
-     "publishedAt": "2026-12-23T14:41:47.000Z"
-    }
-   ],
-   "relatedProducts": [],
-   "tags": [
-    "自动快讯",
-    "存储",
-    "CES 2027"
-   ],
-   "translation": "machine"
-  },
-  {
    "id": "gpu-price-divergence",
    "title": "RTX 5060 回到 3000 元档，RTX 5080 却卖到 2 万元级：显卡行情两极分化",
    "summary": "2026 年 12 月国内显卡市场呈现明显分化：RTX 5060 回到约 3,000 元档，RX 9070 XT 活动补贴后约 7,428 元，RTX 5070 Ti 仍约 7,999 元；而 RTX 5080 限定版 / 高配 AIB 已出现 2.1 万–2.4 万元级报价。入门在回落，高端在溢价。",
@@ -421,94 +363,6 @@
    "translation": "machine"
   },
   {
-   "id": "auto-46661e89ae",
-   "title": "LG Gram Pro 2027笔记本电脑在CES 2027前发布，搭载英特尔Panther Lake处理器",
-   "originalTitle": "LG Gram Pro 2027 Laptop Announced Ahead of CES 2027 With Intel Panther Lake CPUs",
-   "originalSummary": "LG has officially revealed the updated LG Gram Pro 2027 on its Korean news site in preparation for a full reveal at CES 2027. LG's big boast with the 2027 LG Gram Pro is that the 16-inch thin-and-light laptop now weighs 200 g less than its predecessor, bringing the laptop in under 1 kg (990 g to be precise). The brand says that much of the improvements come from a new material, Aerocarbon, being used for the chassis, allowing for thinner chassis designs. LG also teased that the new Gram Pro would feature updated di",
-   "summary": "LG已在其韩国新闻网站上正式发布了升级版LG Gram Pro 2027，为在CES 2027上全面亮相做好准备。LG对2027款LG Gram Pro的最大卖点是，这款16英寸的轻薄笔记本电脑的重量比前代产品轻了200克，使笔记本电脑的重量降至1公斤以下（确切地说是990克）。该品牌表示，大部分改进源于机身采用了一种新材料Aerocarbon，从而实现了更纤薄的机身设计。LG 还透露，",
-   "keyPoints": [],
-   "category": "整机",
-   "kind": "flash",
-   "auto": true,
-   "featured": false,
-   "publishedAt": "2026-12-22T19:21:05.000Z",
-   "sources": [
-    {
-     "name": "TechPowerUp News",
-     "title": "LG Gram Pro 2027 Laptop Announced Ahead of CES 2027 With Intel Panther Lake CPUs",
-     "url": "https://www.techpowerup.com/356046/lg-gram-pro-2027-laptop-announced-ahead-of-ces-2027-with-intel-panther-lake-cpus",
-     "publishedAt": "2026-12-22T19:21:05.000Z"
-    }
-   ],
-   "relatedProducts": [
-    "lg-gram-pro-ai-2027"
-   ],
-   "tags": [
-    "自动快讯",
-    "整机",
-    "CES 2027"
-   ],
-   "translation": "machine"
-  },
-  {
-   "id": "auto-832a0772f0",
-   "title": "Minisforum 在 CES 发布会前预览 AMD Ryzen 500 微型电脑",
-   "originalTitle": "Minisforum Previews AMD Ryzen 500 Mini-PCs Ahead of CES Launch",
-   "originalSummary": "Minisforum recently updated its site to include references to its soon-to-launch products coming to CES 2027, and in the process revealed that the mini PC maker will be releasing three new PCs built on AMD's new Ryzen 500 Medusa-series processor. It's not yet clear which Ryzen 500 series processors will be used, but, as VideoCardz spotted, the file names, \"Medusa_Series-X2-PC.png\" and \"Medusa_Series-MS-A3_Ultra-PC.png\" give away that the new mini PCs will be based on AMD's Medusa series. The three new AMD PCs inclu",
-   "summary": "Minisforum 最近更新了其网站，其中提到了即将亮相 CES 2027 的产品，并透露这家迷你电脑制造商将推出三款基于 AMD 全新 Ryzen 500 Medusa 系列处理器的新款电脑。目前尚不清楚将使用哪款锐龙 500 系列处理器，但正如 VideoCardz 所发现的，文件名“Medusa_Series-X2-PC.png”和“Medusa_Series-MS-A3_Ultra-PC.png”透露出，新款迷你电脑将基于 AMD 的 Me。",
-   "keyPoints": [],
-   "category": "芯片",
-   "kind": "flash",
-   "auto": true,
-   "featured": false,
-   "publishedAt": "2026-12-22T18:12:15.000Z",
-   "sources": [
-    {
-     "name": "TechPowerUp News",
-     "title": "Minisforum Previews AMD Ryzen 500 Mini-PCs Ahead of CES Launch",
-     "url": "https://www.techpowerup.com/356043/minisforum-previews-amd-ryzen-500-mini-pcs-ahead-of-ces-launch",
-     "publishedAt": "2026-12-22T18:12:15.000Z"
-    }
-   ],
-   "relatedProducts": [
-    "show-minisforum-ai-x2"
-   ],
-   "tags": [
-    "自动快讯",
-    "芯片",
-    "CES 2027"
-   ],
-   "translation": "machine"
-  },
-  {
-   "id": "auto-a06cce093f",
-   "title": "（公关）JSAUX GAMING将在2027年CES上展示VOIDJOY模块化手柄和Steam Machine充电板",
-   "originalTitle": "(PR) JSAUX GAMING to Showcase VOIDJOY Modular Controller and Steam Machine Chargeplate at CES 2027",
-   "originalSummary": "JSAUX GAMING today announced its CES 2027 exhibition, where it will present gaming hardware and accessories across its portfolio, including products from the VOIDJOY controller line and its Steam Machine accessory range. Among the products on display will be the VOIDJOY Pro Elite Controller and Chargeplate for Steam Machine. Both are scheduled for release in Q1 2027. VOIDJOY Pro Elite Controller: One Controller. Endless Configurations The VOIDJOY Pro Elite Controller lets players change the feel of the controls and",
-   "summary": "JSAUX GAMING今日宣布将参加2027年国际消费类电子产品展览会（CES），届时将展出其产品组合中的游戏硬件和配件，包括VOIDJOY手柄系列产品及其Steam Machine配件系列。展出的产品包括 VOIDJOY Pro Elite 手柄和 Steam Machine 充电板。这两款产品均计划于2027年第一季度发布。VOIDJOY Pro Elite手柄：一个手柄。无限配置 VOIDJOY Pro Elite手柄让玩家",
-   "keyPoints": [],
-   "category": "展会",
-   "kind": "flash",
-   "auto": true,
-   "featured": false,
-   "publishedAt": "2026-12-22T15:16:09.000Z",
-   "sources": [
-    {
-     "name": "TechPowerUp News",
-     "title": "(PR) JSAUX GAMING to Showcase VOIDJOY Modular Controller and Steam Machine Chargeplate at CES 2027",
-     "url": "https://www.techpowerup.com/356042/jsaux-gaming-to-showcase-voidjoy-modular-controller-and-steam-machine-chargeplate-at-ces-2027",
-     "publishedAt": "2026-12-22T15:16:09.000Z"
-    }
-   ],
-   "relatedProducts": [],
-   "tags": [
-    "自动快讯",
-    "展会",
-    "CES 2027"
-   ],
-   "translation": "machine"
-  },
-  {
    "id": "rog-oled-monitors-ces-2027",
    "title": "ROG 一次发布四款 CES 2027 OLED 显示器：4K 360Hz、三模 750Hz、1800nit",
    "summary": "ASUS ROG 提前公布四款 CES 2027 OLED 显示器：PG32UCDN 提供 4K 360Hz / QHD 520Hz / FHD 680Hz 三模；XG32UCDMG 是 4K 240Hz 三模；另有抗反射的 PG27AQWPR-W 与三模最高 750Hz 的 XG27AQDNG Gen2。四款均未公布价格。",
@@ -579,105 +433,6 @@
     "Zephyrus",
     "游戏本"
    ]
-  },
-  {
-   "id": "auto-2a28981d4d",
-   "title": "（公关）三星在CES 2027前夕推出全新Soundbar系列，旗舰款HW-Q1000J领衔",
-   "originalTitle": "(PR) Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
-   "originalSummary": "Samsung Electronics today unveiled its 2027 soundbar lineup, announcing new models ahead of CES 2027. The lineup is led by the HW-Q1000J, which introduces dedicated bottom audio channels that complement surround and overhead sound to create a three-layer listening experience. The new 13.2.4-channel system also features dual subwoofers that deliver powerful bass, adding depth and impact to movies, music, and games. Samsung is also expanding its modular audio system, which allows users to flexibly connect compatible ",
-   "summary": "三星电子今日发布了2027年Soundbar系列产品，在2027年国际消费类电子产品展览会（CES 2027）开幕前率先公布了多款新机型。该系列以HW-Q1000J为旗舰产品，该款产品引入了专用的底部声道，与环绕声和上方声道相辅相成，打造出三层聆听体验。这款全新的13.2.4声道系统还配备了双低音炮，可提供强劲的低音，为电影、音乐和游戏增添深度和冲击力。三星还在扩展其模块化音响系统，该系统允许",
-   "keyPoints": [],
-   "category": "展会",
-   "kind": "flash",
-   "auto": true,
-   "featured": false,
-   "publishedAt": "2026-12-22T11:20:43.000Z",
-   "sources": [
-    {
-     "name": "TechPowerUp News",
-     "title": "(PR) Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
-     "url": "https://www.techpowerup.com/356038/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
-     "publishedAt": "2026-12-22T11:20:43.000Z"
-    }
-   ],
-   "relatedProducts": [
-    "samsung-galaxy-book-7-pro"
-   ],
-   "tags": [
-    "自动快讯",
-    "展会",
-    "CES 2027"
-   ],
-   "translation": "machine"
-  },
-  {
-   "id": "auto-7edd5f6ef5",
-   "title": "（新闻稿）ROG在CES 2027上发布新一代OLED游戏显示器",
-   "originalTitle": "(PR) ROG Announces Next-Gen OLED Gaming Monitors for CES 2027",
-   "originalSummary": "ASUS Republic of Gamers (ROG), the No. 1 OLED monitor brand with a 21.7% global OLED monitor market share in Q3 2026, today announced its newest OLED gaming monitors for CES 2027. Building on this leadership in OLED gaming displays, the new lineup offers gamers more choice across a range of sizes and performance levels, from flagship 31.5-inch 4K models to 26.5-inch QHD monitors designed for first-time OLED upgraders. The new lineup introduces the brightest ROG OLED monitors to date, with peak brightness reaching 1",
-   "summary": "华硕玩家国度（ROG）是OLED显示器领域的头号品牌，2026年第三季度在全球OLED显示器市场的占有率为21.7%。今天，ROG宣布将在2027年国际消费类电子产品展览会（CES）上推出其最新的OLED游戏显示器。凭借在 OLED 游戏显示器领域的领先地位，全新产品系列为游戏玩家提供了更多尺寸和性能级别的选择，从旗舰级 31.5 英寸 4K 型号到专为首次升级 OLED 的用户设计的 26.5 英寸 QHD 显示器，应有尽有。全新产品系列推出亮度最高的 ROG OLED 显示器",
-   "keyPoints": [],
-   "category": "显示",
-   "kind": "flash",
-   "auto": true,
-   "featured": false,
-   "publishedAt": "2026-12-22T09:01:37.000Z",
-   "sources": [
-    {
-     "name": "TechPowerUp News",
-     "title": "(PR) ROG Announces Next-Gen OLED Gaming Monitors for CES 2027",
-     "url": "https://www.techpowerup.com/356036/rog-announces-next-gen-oled-gaming-monitors-for-ces-2027",
-     "publishedAt": "2026-12-22T09:01:37.000Z"
-    }
-   ],
-   "relatedProducts": [
-    "show-rog-pg32ucdn",
-    "show-rog-xg32ucdmg",
-    "show-rog-pg27aqwpr-w",
-    "show-rog-xg27aqdng-gen2"
-   ],
-   "tags": [
-    "自动快讯",
-    "显示",
-    "CES 2027"
-   ],
-   "translation": "machine"
-  },
-  {
-   "id": "auto-235ed30078",
-   "title": "惠普携泄露的 HyperX Omen Transcend 14 加入联想的 RTX Spark 游戏笔记本电脑行列",
-   "originalTitle": "HP Joins Lenovo on RTX Spark Gaming Laptop Train with Leaked HyperX Omen Transcend 14",
-   "originalSummary": "Not long ago, news broke of a new NVIDIA RTX Spark-powered Lenovo Legion 7n gaming laptop , which would purportedly be the first full-fat gaming laptop to make use of the NVIDIA RTX Spark SoC, but it now seems as though HP also has an RTX Spark gaming laptop planned for an early 2027 launch at CES 2027, according to a post by 94G8LA on X . The new gaming laptop, the Transcend 14, will reportedly come from HP's HyperX Omen line-up. The leaked images show HP's own internal disassembly guide, showing off a relatively ",
-   "summary": "不久前，有消息称，一款搭载 NVIDIA RTX Spark 的全新联想拯救者 7n 游戏笔记本电脑即将面世，据称这将是首款采用 NVIDIA RTX Spark SoC 的全功能游戏笔记本电脑。但现在看来，根据 94G8LA 在 X 上的帖子，惠普也计划在 2027 年初的 CES 2027 上推出一款 RTX Spark 游戏笔记本电脑。据报道，这款名为Transcend 14的新款游戏笔记本电脑将出自惠普的HyperX Omen系列。泄露的图片显示了惠普自己的内部拆解图。",
-   "keyPoints": [],
-   "category": "整机",
-   "kind": "flash",
-   "auto": true,
-   "featured": false,
-   "publishedAt": "2026-12-22T05:13:28.000Z",
-   "sources": [
-    {
-     "name": "TechPowerUp News",
-     "title": "HP Joins Lenovo on RTX Spark Gaming Laptop Train with Leaked HyperX Omen Transcend 14",
-     "url": "https://www.techpowerup.com/356031/hp-joins-lenovo-on-rtx-spark-gaming-laptop-train-with-leaked-hyperx-omen-transcend-14",
-     "publishedAt": "2026-12-22T05:13:28.000Z"
-    }
-   ],
-   "relatedProducts": [
-    "hp-elitebook-x-g3i",
-    "hp-elitebook-x-flip-g3i",
-    "hp-elitebook-x-g3a",
-    "hp-zbook-ultra-g3a-14",
-    "hp-elitepad-g2i-13",
-    "hp-hyperx-omen-16-2027",
-    "nvidia-rtx-spark"
-   ],
-   "tags": [
-    "自动快讯",
-    "整机",
-    "CES 2027"
-   ],
-   "translation": "machine"
   },
   {
    "id": "rtx-spark-arm-pc",

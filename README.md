@@ -102,7 +102,7 @@ node scripts/test-site.mjs
   → node scripts/update.mjs
        11 个 RSS/Atom：TechPowerUp、Tom's Hardware、Guru3D、Windows Central、TechRadar、
        KitGuru、TweakTown、The Verge、Phoronix、IT之家、超能网
-       只保留 PC / CES 2027 相关；排除优惠/导购类；每轮最多追加 6 条；自动快讯最多保留 36 条（45 天）
+       只保留明确提及 CES 2027 的 PC 新闻；排除优惠/导购、非电脑品类、公关稿、近重复与人工精选已覆盖的话题；每轮最多追加 6 条；自动快讯最多保留 36 条（45 天）
   → node scripts/validate.mjs
   → 若 site/data/news.json 有变化则提交（bot 身份）
   → actions/configure-pages → upload-pages-artifact(site) → deploy-pages
@@ -134,7 +134,7 @@ node scripts/test-site.mjs
 
 ## QA 摘要（2026-12-26）
 
-- `node scripts/validate.mjs`：通过（28 产品 / 28 新闻（22 精选 + 6 自动）/ 31 配件 / 5 预设；5 套预设全部“可点亮”，总价与数据一致，已知插槽冲突会被拦截）。
+- `node scripts/validate.mjs`：通过（28 产品 / 26 新闻（22 精选 + 4 自动，随抓取变化）/ 31 配件 / 5 预设；5 套预设全部“可点亮”，总价与数据一致，已知插槽冲突会被拦截）。
 - Chromium 端到端（1440×1000 与 390×844）：首页、搜索、产品筛选/搜索/重置/品牌、产品详情、加入清单、新闻分类/搜索/重置、文章、选装预设/不兼容提示/切换/产品清单/灵感组合、方法页、404、移动菜单与移动聊天均通过；0 JS 异常、0 console error；无横向溢出。
 - 数据/算力：站点无后端、无第三方脚本、无字体文件；首屏只加载 1 个 CSS + ES modules + 4 个小 JSON；产品插画按需懒加载。构建不依赖 npm 包。
 
