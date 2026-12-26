@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="HP ElitePad G2i 13 概念示意图">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c121a"/><stop offset=".55" stop-color="#080c11"/><stop offset="1" stop-color="#070a0e"/></linearGradient>
+  <radialGradient id="glow" cx=".52" cy=".46" r=".62"><stop offset="0" stop-color="#63d6ff" stop-opacity=".42"/><stop offset=".42" stop-color="#63d6ff" stop-opacity=".13"/><stop offset="1" stop-color="#63d6ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx=".5" cy=".5" r=".55"><stop offset="0" stop-color="#96e3ff" stop-opacity=".28"/><stop offset="1" stop-color="#96e3ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3c4858"/><stop offset=".28" stop-color="#1d2632"/><stop offset=".62" stop-color="#0e141c"/><stop offset="1" stop-color="#222c38"/></linearGradient>
+  <linearGradient id="metal2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c3744"/><stop offset=".5" stop-color="#10161e"/><stop offset="1" stop-color="#28323f"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07131d"/><stop offset=".55" stop-color="#081019"/><stop offset="1" stop-color="#04080d"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#63d6ff" stop-opacity="0"/><stop offset=".35" stop-color="#63d6ff" stop-opacity=".8"/><stop offset=".7" stop-color="#96e3ff" stop-opacity=".6"/><stop offset="1" stop-color="#96e3ff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#96e3ff"/><stop offset="1" stop-color="#63d6ff"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04" stroke-width="1"/></pattern>
+  <pattern id="keys" width="18" height="9" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="14" height="6" rx="1.5" fill="#ffffff" fill-opacity=".14"/></pattern>
+  <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#63d6ff" fill-opacity=".32"/></pattern>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1h4" stroke="#000" stroke-opacity=".25"/></pattern>
+  <clipPath id="scr"><polygon points="-173,-146 173,-146 193,60 -193,60"/></clipPath>
+  <clipPath id="scrFlat"><rect x="-160" y="-100" width="320" height="190" rx="5"/></clipPath>
+</defs>
+<rect width="800" height="560" fill="url(#bg)"/>
+<rect width="800" height="560" fill="url(#grid)"/>
+<circle cx="420" cy="270" r="330" fill="url(#glow)"/>
+<circle cx="670" cy="430" r="220" fill="url(#glow2)" opacity=".55"/>
+<path d="M0 0h800v3H0z" fill="url(#edge)"/>
+<g opacity=".5"><rect x="782" y="0" width="18" height="560" fill="url(#dots)"/></g>
+<g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1"><path d="M30 42h18M30 42v18"/><path d="M770 518h-18M770 518v-18"/></g><circle cx="150" cy="440" r="140" fill="none" stroke="#63d6ff" stroke-opacity=".12"/><g transform="translate(410 275) rotate(-7)">
+  <ellipse cx="0" cy="152" rx="255" ry="20" fill="#000" opacity=".5"/>
+  <polygon points="-205,80 210,80 258,132 -255,128" fill="url(#metal)" stroke="#fff" stroke-opacity=".18"/>
+  <g transform="translate(0 -8) skewX(10)"><rect x="-175" y="94" width="340" height="24" fill="url(#keys)" opacity=".8"/></g>
+  <rect x="-212" y="-146" width="424" height="248" rx="17" fill="url(#metal)" stroke="#fff" stroke-opacity=".22" stroke-width="1.2"/>
+  <rect x="-198" y="-132" width="396" height="220" rx="10" fill="#04080c"/>
+  <g clip-path="url(#scrFlat)">
+    <rect x="-160" y="-100" width="320" height="190" rx="5" fill="#07111a"/>
+    <circle cx="100" cy="10" r="115" fill="url(#glow)" opacity=".8"/>
+    <text x="-140" y="-72" font-family="Bahnschrift, Arial" font-size="9" fill="#7f8c99" letter-spacing="1.5">PEN / TOUCH / AGENT</text>
+    <text x="-140" y="-38" font-family="Bahnschrift, Arial" font-size="27" font-weight="700" fill="#f5f8fa">2.8K</text>
+    <text x="-140" y="-14" font-family="Bahnschrift, Arial" font-size="27" font-weight="700" fill="#63d6ff">OLED</text>
+    <rect x="-140" y="8" width="125" height="22" rx="11" fill="#63d6ff" fill-opacity=".12" stroke="#63d6ff" stroke-opacity=".35"/>
+    <text x="-129" y="23" font-family="Bahnschrift, Arial" font-size="8" fill="#99e4ff">2.8K OLED TABLET</text>
+    <g stroke="#fff" stroke-opacity=".16"><path d="M-140 56h110M-140 68h84M-140 80h100"/></g>
+    <rect x="74" y="36" width="80" height="42" rx="6" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".12"/>
+    <rect x="164" y="36" width="60" height="42" rx="6" fill="#63d6ff" fill-opacity=".16" stroke="#63d6ff" stroke-opacity=".35"/>
+    <rect x="74" y="88" width="150" height="30" rx="6" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".1"/>
+    <rect x="-160" y="-100" width="320" height="190" fill="url(#scan)" opacity=".25"/>
+  </g>
+  <circle cx="0" cy="-138" r="2" fill="#63d6ff"/>
+  <g transform="translate(195 -45) rotate(13)"><rect x="0" y="0" width="8" height="165" rx="4" fill="#d8e0e8"/><polygon points="0,141 8,141 4,160" fill="#63d6ff"/><rect x="0" y="0" width="8" height="26" rx="4" fill="#3b4653"/></g>
+</g>
+<g font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" fill="#eef3f7">
+  <text x="34" y="38" font-size="9.5" letter-spacing="2.2" fill="#9ba7b4">CES 2027 / COMPUTE FRONTIER</text>
+  <text x="766" y="38" text-anchor="end" font-size="8" letter-spacing="1.5" fill="#6e7a86">EDITORIAL CONCEPT / NOT OFFICIAL</text>
+  <text x="34" y="512" font-size="22" font-weight="700" letter-spacing=".3">ELITEPAD G2i 13</text>
+  <text x="35" y="531" font-size="8.5" letter-spacing="1.7" fill="#63d6ff">2.8K OLED TABLET</text>
+  <text x="766" y="512" text-anchor="end" font-size="8.5" letter-spacing="1.6" fill="#6e7a86">CONCEPT 04 / 28</text>
+  <text x="766" y="530" text-anchor="end" font-size="8" letter-spacing="1.3" fill="#4d5965">800 × 560 / SVG</text>
+</g>
+</svg>

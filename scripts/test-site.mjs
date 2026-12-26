@@ -1,0 +1,295 @@
+import { connect } from './cdp-helper.mjs';
+import { writeFile } from 'node:fs/promises';
+import path from 'node:path';
+
+const BASE = 'http://127.0.0.1:8099/';
+const SHOTS = path.resolve('shots');
+const report = { steps: [], failures: [], consoleErrors: [], exceptions: [] };
+function log(step, data) { report.steps.push({ step, ...data }); console.log(`\n### ${step}`); console.log(JSON.stringify(data, null, 2)); }
+function ok(cond, msg) { if (!cond) { report.failures.push(msg); console.log('FAIL:', msg); } }
+
+const c = await connect();
+try {
+  await c.setViewport(1440, 1000, false);
+  await c.send('Storage.clearDataForOrigin', { origin: 'http://127.0.0.1:8099', storageTypes: 'all' });
+  await c.goto(BASE, '.hero');
+  await c.waitFor('document.getElementById("cdDays") && document.getElementById("cdDays").textContent !== "--"');
+
+  const home = await c.evaluate(`({
+    title: document.title,
+    heading: document.querySelector('.hero h1')?.innerText,
+    heroOverflow: document.querySelector('.hero h1')?.scrollWidth > document.querySelector('.hero h1')?.clientWidth,
+    cards: document.querySelectorAll('.product-card').length,
+    newsRows: document.querySelectorAll('.news-row').length,
+    signals: document.querySelectorAll('.signal-card').length,
+    stats: [...document.querySelectorAll('.stat-value')].map(e => e.innerText),
+    hasUndefined: document.body.innerText.includes('undefined'),
+    hasNaN: document.body.innerText.includes('NaN'),
+    ticker: document.querySelectorAll('.ticker-item').length,
+    countdown: [...document.querySelectorAll('.cd-cell b')].map(e => e.innerText),
+    scrollW: document.documentElement.scrollWidth, innerW: innerWidth,
+  })`);
+  log('home', home);
+  ok(home.cards === 5, 'home should show 5 featured product cards');
+  ok(home.newsRows === 5, 'home should show 5 news rows');
+  ok(home.signals === 3, 'home should show 3 signals');
+  ok(!home.hasUndefined && !home.hasNaN, 'home should not contain undefined/NaN');
+  ok(!home.heroOverflow, 'hero headline should not overflow');
+  await c.screenshot(path.join(SHOTS, 'home-full.png'), { fullPage: true });
+  await c.screenshot(path.join(SHOTS, 'home-top.png'));
+
+  // ---- Search overlay ----
+  await c.click('#searchOpen');
+  await c.waitFor('!document.getElementById("searchOverlay").hidden');
+  await c.type('#searchInput', 'Nova Lake');
+  await c.waitFor('document.querySelectorAll(".search-result").length > 0');
+  const search = await c.evaluate(`({count: document.querySelectorAll('.search-result').length, first: document.querySelector('.search-result .sr-title')?.innerText, overlayOpen: !document.getElementById('searchOverlay').hidden})`);
+  log('search', search);
+  ok(search.count >= 1, 'search should find Nova Lake');
+  await c.screenshot(path.join(SHOTS, 'search.png'));
+  await c.evaluate(`document.getElementById('searchInput').dispatchEvent(new KeyboardEvent('keydown', {key:'Enter', bubbles:true}))`);
+  await c.sleep(700);
+  await c.waitFor('document.querySelector(".detail-hero")');
+  const afterSearch = await c.evaluate(`({hash: location.hash, title: document.title, h1: document.querySelector('.detail-hero h1')?.innerText})`);
+  log('search->navigate', afterSearch);
+  ok(afterSearch.hash.startsWith('#/product/'), 'search Enter should open a product');
+
+  // ---- Home AI form -> chat ----
+  await c.goto(BASE, '.hero');
+  await c.type('#homeAiInput', 'HP EliteBook X G3i 的 NPU 是多少？');
+  await c.evaluate(`document.getElementById('homeAiForm').requestSubmit()`);
+  await c.waitFor(`document.getElementById('chatPanel').classList.contains('is-open')`);
+  await c.waitFor(`document.querySelectorAll('#chatMessages .msg--bot').length >= 2`, 15000);
+  await c.sleep(500);
+  const a1 = await c.evaluate(`({open: document.getElementById('chatPanel').classList.contains('is-open'), msgs: document.querySelectorAll('#chatMessages .msg').length, lastBot: [...document.querySelectorAll('#chatMessages .msg--bot .msg-bubble')].pop()?.innerText.slice(0,500)})`);
+  log('ai-npu', a1);
+  ok(/70\s*TOPS/i.test(a1.lastBot || ''), 'AI should answer HP G3i NPU 70 TOPS');
+
+  async function ask(q, waitMs = 1300) {
+    const before = await c.evaluate(`document.querySelectorAll('#chatMessages .msg--bot').length`);
+    await c.type('#chatInput', q);
+    await c.evaluate(`document.getElementById('chatForm').requestSubmit()`);
+    await c.waitFor(`document.querySelectorAll('#chatMessages .msg--bot').length > ${before}`, 14000);
+    await c.waitFor(`!document.getElementById('chatSend').disabled`, 14000);
+    await c.sleep(waitMs);
+    const r = await c.evaluate(`({ last: [...document.querySelectorAll('#chatMessages .msg--bot .msg-bubble')].pop()?.innerText, tag: [...document.querySelectorAll('#chatMessages .msg--bot .msg-status')].pop()?.innerText, msgs: document.querySelectorAll('#chatMessages .msg').length })`);
+    return r;
+  }
+  const a2 = await ask('Nova Lake 什么时候能买到？');
+  log('ai-timing', { text: a2.last.slice(0, 600), tag: a2.tag });
+  ok(/Nova Lake|2027/i.test(a2.last), 'AI should answer Nova Lake timing');
+  const a3 = await ask('2K 游戏机怎么配？预算 1.5 万够吗？');
+  log('ai-build', { text: a3.last.slice(0, 650), tag: a3.tag });
+  ok(/14,476|预算|显卡|装机/i.test(a3.last), 'AI should give a build answer');
+  const a4 = await ask('RTX Spark 和锐龙 AI Max 有什么区别？');
+  log('ai-compare', { text: a4.last.slice(0, 700), tag: a4.tag });
+  ok(/Grace|Blackwell|锐龙 AI Max|x86/i.test(a4.last), 'AI should compare RTX Spark vs Ryzen AI Max');
+  const a5 = await ask('32GB 内存为什么这么贵？');
+  log('ai-explain', { text: a5.last.slice(0, 500), tag: a5.tag });
+  ok(/内存|DDR5|3,299|涨价/i.test(a5.last), 'AI should explain memory prices');
+  const a6 = await ask('CES 2027 有哪些 OLED 显示器？');
+  log('ai-list', { text: a6.last.slice(0, 550), tag: a6.tag });
+  ok(/ROG|OLED|显示器/i.test(a6.last), 'AI should list OLED monitors');
+  const a7 = await ask('RTX 6090 多少钱？');
+  log('ai-unknown', { text: a7.last.slice(0, 400), tag: a7.tag });
+  ok(/没有收录|没有.*收录|未收录/.test(a7.last), 'AI should admit unknown model');
+  await c.screenshot(path.join(SHOTS, 'chat.png'));
+  await c.click('#chatClose');
+
+  // ---- Products page ----
+  await c.goto(BASE + '#/products', '#productResults .product-card');
+  const prod0 = await c.evaluate(`({cards: document.querySelectorAll('#productResults .product-card').length, count: document.getElementById('productCount')?.innerText, groups: document.querySelectorAll('.group-heading').length, title: document.title, hasUndefined: document.body.innerText.includes('undefined')})`);
+  log('products-all', prod0);
+  ok(prod0.cards === 28, 'products index should show 28 cards');
+  await c.screenshot(path.join(SHOTS, 'products.png'), { fullPage: false });
+  await c.click('[data-filter-group="laptops"]');
+  const prod1 = await c.evaluate(`({cards: document.querySelectorAll('#productResults .product-card').length, count: document.getElementById('productCount')?.innerText, active: document.querySelector('.index-chips .chip.is-active')?.innerText, hash: location.hash})`);
+  log('products-filter-laptops', prod1);
+  ok(prod1.cards === 8, 'laptops filter should show 8 cards');
+  await c.type('#productSearch', 'ROG');
+  await c.sleep(350);
+  const prod2 = await c.evaluate(`({cards: document.querySelectorAll('#productResults .product-card').length, count: document.getElementById('productCount')?.innerText, empty: !!document.querySelector('.empty-state')})`);
+  log('products-filter-search', prod2);
+  await c.click('[data-product-reset]');
+  await c.sleep(250);
+  const prod3 = await c.evaluate(`({cards: document.querySelectorAll('#productResults .product-card').length, count: document.getElementById('productCount')?.innerText})`);
+  log('products-reset', prod3);
+  ok(prod3.cards === 28, 'reset should restore 28 cards');
+  await c.click('[data-filter-brand="ROG"]');
+  const prod4 = await c.evaluate(`({cards: document.querySelectorAll('#productResults .product-card').length, count: document.getElementById('productCount')?.innerText})`);
+  log('products-brand-rog', prod4);
+  ok(prod4.cards === 5, 'ROG brand should show 5 cards');
+
+  // ---- Product detail ----
+  await c.goto(BASE + '#/product/hp-elitebook-x-g3i', '.detail-hero');
+  const detail = await c.evaluate(`({
+    h1: document.querySelector('.detail-hero h1')?.innerText, title: document.title,
+    price: document.querySelector('.detail-price .price')?.innerText, priceNote: document.querySelector('.detail-price .price-note')?.innerText,
+    specs: document.querySelectorAll('.spec-cell').length, sources: document.querySelectorAll('.source-link').length,
+    bodyHas70: document.querySelector('.detail-body')?.innerText.includes('70 TOPS'), news: document.querySelectorAll('.detail-block .related-mini a').length,
+    scrollW: document.documentElement.scrollWidth, innerW: innerWidth,
+  })`);
+  log('product-detail', detail);
+  ok(detail.h1.includes('EliteBook X G3i'), 'detail should show HP EliteBook X G3i');
+  ok(detail.bodyHas70, 'detail should mention 70 TOPS');
+  ok(detail.price.includes('待公布'), 'detail should show price pending');
+  await c.screenshot(path.join(SHOTS, 'product-detail-full.png'), { fullPage: true });
+  await c.click('.detail-actions [data-pick-product]');
+  await c.sleep(400);
+  const picked = await c.evaluate(`({saved: localStorage.getItem('cf27:picked'), btn: document.querySelector('.detail-actions [data-pick-product]')?.innerText})`);
+  log('product-pick', picked);
+  ok(picked.btn.includes('已加入清单'), 'product detail pick button should toggle');
+
+  // ---- News ----
+  await c.goto(BASE + '#/news', '.news-feature');
+  const news0 = await c.evaluate(`({items: document.querySelectorAll('.news-feature, .news-item').length, total: document.querySelectorAll('.news-feature, .news-item').length, featureTitle: document.querySelector('.news-feature h2')?.innerText, title: document.title, hasUndefined: document.body.innerText.includes('undefined')})`);
+  log('news-all', news0);
+  ok(news0.items >= 8, 'news page should show at least 8 items');
+  await c.screenshot(path.join(SHOTS, 'news.png'));
+  await c.click('[data-news-cat="显示"]');
+  const news1 = await c.evaluate(`({items: document.querySelectorAll('.news-feature, .news-item').length, chips: [...document.querySelectorAll('#newsChips .chip.is-active')].map(e=>e.innerText)})`);
+  log('news-category', news1);
+  ok(news1.items >= 2, 'display category should show curated + live items');
+  await c.click('[data-news-reset]');
+  await c.sleep(200);
+  await c.type('#newsSearch', '内存');
+  await c.sleep(350);
+  const news2 = await c.evaluate(`({items: document.querySelectorAll('.news-feature, .news-item').length, featureTitle: document.querySelector('.news-feature h2')?.innerText, active: document.getElementById('newsActive')?.innerText})`);
+  log('news-search', news2);
+  ok(news2.items >= 1 && /内存|DDR5/.test(news2.featureTitle || ''), 'news search memory should work');
+  await c.click('[data-news-reset]');
+  await c.sleep(250);
+
+  // ---- Article ----
+  await c.goto(BASE + '#/article/dram-price-crisis', '.article-body');
+  const art = await c.evaluate(`({h1: document.querySelector('.article-head h1')?.innerText, title: document.title, keypoints: document.querySelectorAll('.article-keypoints li').length, sources: document.querySelectorAll('.article-aside .source-link').length, paragraphs: document.querySelectorAll('.article-body > p').length, side: !!document.querySelector('.article-aside')})`);
+  log('article', art);
+  ok(art.keypoints === 4, 'article should show 4 key points');
+  ok(art.paragraphs >= 3, 'article should have several paragraphs');
+  await c.screenshot(path.join(SHOTS, 'article-full.png'), { fullPage: true });
+
+  // ---- Builder ----
+  await c.goto(BASE + '#/build', '.builder-layout');
+  const b0 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, activePreset: document.querySelector('.preset-btn.is-active')?.innerText, optSelected: document.querySelectorAll('.opt-card.is-selected').length, totalOpts: document.querySelectorAll('.opt-card').length, groups: document.querySelectorAll('.build-group').length, groupsSelection: document.querySelector('.bg-selected .v')?.innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), title: document.title, scrollW: document.documentElement.scrollWidth, innerW: innerWidth})`);
+  log('builder-default', b0);
+  ok(/13,873/.test(b0.total), 'default build total should be ¥13,873');
+  ok(b0.pill.includes('可点亮'), 'default build should be valid');
+  await c.screenshot(path.join(SHOTS, 'builder-top.png'));
+  await c.screenshot(path.join(SHOTS, 'builder-full.png'), { fullPage: true });
+
+  await c.click('[data-preset="build-amd-2k-highfps"]');
+  await c.sleep(350);
+  const b1 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), errors: [...document.querySelectorAll('.summary-card .compat-item.is-bad')].map(e=>e.innerText)})`);
+  log('builder-preset-amd', b1);
+  ok(/26,056/.test(b1.total), 'AMD preset total should be ¥26,056.37');
+  ok(b1.pill.includes('可点亮'), 'AMD preset should be valid');
+
+  // incompatible CPU choice
+  await c.click('[data-set-part="cpu"][data-part-id="cpu-intel-ultra7-270k-plus"]');
+  await c.sleep(450);
+  const b2 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, errors: [...document.querySelectorAll('.summary-card .compat-item.is-bad')].map(e=>e.innerText), warn: document.querySelectorAll('.summary-card .compat-item.is-warn').length})`);
+  log('builder-incompatible', b2);
+  ok(b2.pill.includes('冲突'), 'incompatible CPU should show conflict state');
+  ok(b2.errors.some((e) => /插槽/.test(e)), 'conflict should explain socket mismatch');
+  await c.screenshot(path.join(SHOTS, 'builder-conflict.png'));
+
+  await c.click('[data-preset="build-intel-1080p-value"]');
+  await c.sleep(350);
+  // product tab
+  await c.click('[data-tab="products"]');
+  await c.waitFor('.products-picker-grid');
+  const bp0 = await c.evaluate(`({picked: document.querySelectorAll('.select-card.is-selected').length, summary: document.querySelector('.summary-card')?.innerText.slice(0,300), cards: document.querySelectorAll('.select-card').length, tabs: [...document.querySelectorAll('.builder-tab')].map(e=>({t:e.innerText, a:e.classList.contains('is-active')}))})`);
+  log('builder-products-tab', bp0);
+  ok(bp0.cards === 28, 'product picker should show 28 cards');
+  ok(bp0.picked === 1, 'picked HP product should carry into builder');
+  await c.click('[data-bundle="ai"]');
+  await c.sleep(500);
+  const bp1 = await c.evaluate(`({picked: document.querySelectorAll('.select-card.is-selected').length, summary: document.querySelector('.summary-card')?.innerText.slice(0,420), links: [...document.querySelectorAll('.picked-item .pi-name')].map(e=>e.innerText)})`);
+  log('builder-bundle', bp1);
+  ok(bp1.picked === 3, 'AI bundle should select 3 products');
+  await c.screenshot(path.join(SHOTS, 'builder-products.png'), { fullPage: true });
+
+  // ---- About ----
+  await c.goto(BASE + '#/about', '.prose');
+  const about = await c.evaluate(`({sections: document.querySelectorAll('.prose-block').length, faqs: document.querySelectorAll('.faq details').length, agenda: document.querySelectorAll('.agenda-row').length, sources: document.querySelectorAll('.source-directory a').length, title: document.title, hasUndefined: document.body.innerText.includes('undefined')})`);
+  log('about', about);
+  ok(about.sections >= 9, 'about should have 9+ sections');
+  ok(about.faqs >= 5, 'about should list FAQ entries');
+  await c.screenshot(path.join(SHOTS, 'about-top.png'));
+
+  // ---- 404 ----
+  await c.goto(BASE + '#/totally-missing', '.empty-state');
+  const nf = await c.evaluate(`({title: document.title, text: document.querySelector('.empty-state')?.innerText.slice(0,140)})`);
+  log('notfound', nf);
+
+  // ---- Mobile ----
+  await c.setViewport(390, 844, true);
+  await c.goto(BASE, '.hero');
+  await c.sleep(500);
+  const m0 = await c.evaluate(`({overflow: document.documentElement.scrollWidth > innerWidth + 1, scrollW: document.documentElement.scrollWidth, innerW: innerWidth, h1: document.querySelector('.hero h1')?.innerText, h1w: document.querySelector('.hero h1')?.scrollWidth, h1cw: document.querySelector('.hero h1')?.clientWidth, menuVisible: getComputedStyle(document.getElementById('menuToggle')).display})`);
+  log('mobile-home', m0);
+  ok(!m0.overflow, 'mobile home should not overflow horizontally');
+  await c.screenshot(path.join(SHOTS, 'mobile-home.png'), { fullPage: true });
+  await c.click('#menuToggle');
+  const mMenu = await c.evaluate(`({navOpen: document.getElementById('mainNav').classList.contains('is-open'), expanded: document.getElementById('menuToggle').getAttribute('aria-expanded')})`);
+  log('mobile-menu', mMenu);
+  await c.screenshot(path.join(SHOTS, 'mobile-menu.png'));
+  await c.click('#menuToggle');
+
+  await c.goto(BASE + '#/products', '#productResults .product-card');
+  await c.sleep(400);
+  const m1 = await c.evaluate(`({overflow: document.documentElement.scrollWidth > innerWidth + 1, scrollW: document.documentElement.scrollWidth, innerW: innerWidth, cards: document.querySelectorAll('#productResults .product-card').length})`);
+  log('mobile-products', m1);
+  ok(!m1.overflow, 'mobile products should not overflow horizontally');
+  await c.screenshot(path.join(SHOTS, 'mobile-products.png'), { fullPage: false });
+
+  await c.goto(BASE + '#/build', '.builder-layout');
+  await c.sleep(500);
+  const m2 = await c.evaluate(`({overflow: document.documentElement.scrollWidth > innerWidth + 1, scrollW: document.documentElement.scrollWidth, innerW: innerWidth, total: document.querySelector('.summary-total .amount')?.innerText, optCols: getComputedStyle(document.querySelector('.bg-options')).gridTemplateColumns})`);
+  log('mobile-builder', m2);
+  ok(!m2.overflow, 'mobile builder should not overflow horizontally');
+  await c.screenshot(path.join(SHOTS, 'mobile-builder.png'), { fullPage: true });
+
+  await c.goto(BASE + '#/news', '.news-feature');
+  await c.sleep(400);
+  const m3 = await c.evaluate(`({overflow: document.documentElement.scrollWidth > innerWidth + 1, scrollW: document.documentElement.scrollWidth, innerW: innerWidth})`);
+  log('mobile-news', m3);
+  ok(!m3.overflow, 'mobile news should not overflow horizontally');
+  await c.screenshot(path.join(SHOTS, 'mobile-news.png'), { fullPage: false });
+
+  await c.goto(BASE + '#/product/hp-elitebook-x-g3i', '.detail-hero');
+  await c.sleep(400);
+  const m4 = await c.evaluate(`({overflow: document.documentElement.scrollWidth > innerWidth + 1, scrollW: document.documentElement.scrollWidth, innerW: innerWidth})`);
+  log('mobile-detail', m4);
+  ok(!m4.overflow, 'mobile detail should not overflow horizontally');
+  await c.screenshot(path.join(SHOTS, 'mobile-detail.png'), { fullPage: true });
+
+  await c.goto(BASE + '#/article/dram-price-crisis', '.article-body');
+  await c.sleep(400);
+  const m5 = await c.evaluate(`({overflow: document.documentElement.scrollWidth > innerWidth + 1, scrollW: document.documentElement.scrollWidth, innerW: innerWidth})`);
+  log('mobile-article', m5);
+  ok(!m5.overflow, 'mobile article should not overflow horizontally');
+  await c.screenshot(path.join(SHOTS, 'mobile-article.png'), { fullPage: false });
+
+  // ---- Chat mobile quick check ----
+  await c.goto(BASE, '.hero');
+  await c.click('#chatFab');
+  await c.sleep(500);
+  const m6 = await c.evaluate(`(() => { const r = document.getElementById('chatPanel').getBoundingClientRect(); return {left: r.left, right: r.right, top: r.top, bottom: r.bottom, open: document.getElementById('chatPanel').classList.contains('is-open'), innerW: innerWidth, innerH: innerHeight}; })()`);
+  log('mobile-chat', m6);
+  ok(m6.open && m6.left >= 0 && m6.right <= m6.innerW + 1 && m6.top >= 0 && m6.bottom <= m6.innerH + 1, 'mobile chat panel should fit viewport');
+  await c.screenshot(path.join(SHOTS, 'mobile-chat.png'));
+} catch (e) {
+  report.failures.push('EXCEPTION: ' + (e.stack || e.message || String(e)));
+  console.error('TEST EXCEPTION', e);
+} finally {
+  report.consoleErrors = c.consoleMessages.filter((m) => ['error', 'assert'].includes(m.type));
+  report.exceptions = c.exceptions.slice();
+  await writeFile(path.join(SHOTS, 'report.json'), JSON.stringify(report, null, 2));
+  console.log('\n=== SUMMARY ===');
+  console.log('failures:', report.failures.length, report.failures);
+  console.log('console errors:', report.consoleErrors.length, report.consoleErrors.slice(0, 10));
+  console.log('exceptions:', report.exceptions.length, report.exceptions.slice(0, 5));
+  c.close();
+  process.exit(report.failures.length ? 1 : 0);
+}

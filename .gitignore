@@ -1,0 +1,11 @@
+# local QA artifacts
+shots/
+.chrome-test/
+*.log
+
+# python
+__pycache__/
+*.pyc
+
+# node (not required for the static site or its CI)
+node_modules/

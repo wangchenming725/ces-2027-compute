@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wangchenming725.github.io/ces-2027-compute/sitemap.xml

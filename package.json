@@ -1,0 +1,18 @@
+{
+  "name": "ces-2027-compute",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CES 2027 · 计算前沿 — 个人计算展前情报、AI 问答与 CNY 模拟选装（静态站，GitHub Pages）",
+  "scripts": {
+    "serve": "python3 -m http.server 8099 --directory site",
+    "update": "node scripts/update.mjs",
+    "validate": "node scripts/validate.mjs",
+    "build:data": "python3 scripts/build-content.py",
+    "art": "python3 scripts/make-art.py",
+    "test:browser": "node scripts/test-site.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

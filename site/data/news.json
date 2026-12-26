@@ -1,0 +1,1066 @@
+{
+ "total": 28,
+ "asOf": "2026-12-26T12:02:55+08:00",
+ "dataCutoff": "2026-12-26T11:35:00+08:00",
+ "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
+ "items": [
+  {
+   "id": "auto-dc8f04af27",
+   "title": "TCL将于1月推出首款SQD-Mini LED显示器",
+   "originalTitle": "TCL to Show Its First SQD-Mini LED Monitor in January",
+   "originalSummary": "TCL's CES 2027 lineup includes what it calls the world's first SQD-Mini LED monitor, though the announcement is scarce on details. We don't know the model name, size, resolution, refresh rate, or price yet, but the wait shouldn't be long since CES is just around the corner. SQD-Mini LED is the backlight tech from TCL's 10,000-nit flagship TV, and now it's apparently coming to desktop monitors. TCL already sells QD-Mini LED monitors (note the difference), but this new SQD-Mini LED model will probably sit above those",
+   "summary": "TCL的CES 2027产品阵容包括其所谓的全球首款SQD-Mini LED显示器，不过该公告中几乎没有提供详细信息。我们目前尚不清楚型号名称、尺寸、分辨率、刷新率或价格，但由于CES即将召开，等待时间应该不会太长。SQD-Mini LED是TCL 10000尼特旗舰电视的背光技术，现在显然将应用于桌面显示器。TCL 已经有 QD-Mini LED 显示器在售（请注意区别），但这款全新的 SQD-Mini",
+   "keyPoints": [],
+   "category": "显示",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-25T22:30:43.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "TCL to Show Its First SQD-Mini LED Monitor in January",
+     "url": "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january",
+     "publishedAt": "2026-12-25T22:30:43.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显示",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
+  {
+   "id": "hkc-koorui-antgamer-ces-2027",
+   "title": "HKC、KOORUI、ANTGAMER 把 83.4 英寸 12K 与原生 1000Hz 带到 CES 2027",
+   "summary": "惠科旗下 HKC、KOORUI 科睿、ANTGAMER 蚂蚁电竞宣布参加 CES 2027，展位在 LVCC 南馆 1 号馆 #30424。阵容包括 83.4 英寸 12K 超宽曲面屏、24:9 AI 创作显示器、27 英寸三模显示器与原生 1000Hz 电竞屏；价格与上市时间未公布。",
+   "keyPoints": [
+    "HKC：全球首款 83.4 英寸 12K 超宽曲面屏；全球首款 24:9 专业 AI 创作显示器；S2741LM 4K Mini LED。",
+    "KOORUI：27 英寸三模显示器（高分辨率 / 高刷新 / 均衡三模式），以及 MiniLED、OLED、双模产品。",
+    "ANTGAMER：全球首款原生 1000Hz 电竞显示器，采用自研 HMO 高迁移率氧化物技术。",
+    "参数军备竞赛进入“千帧 + 超宽专业屏”阶段；实际观感、接口带宽、价格与可用性仍需现场验证。"
+   ],
+   "category": "显示",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-25T16:20:00+08:00",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "看见下一个未来｜HKC、KOORUI、ANTGAMER 三大品牌即将亮相 CES 2027",
+     "url": "https://www.ithome.com/1/045/320.htm",
+     "publishedAt": "2026-12-21"
+    },
+    {
+     "name": "FPD Display",
+     "title": "惠科将携 HKC、KOORUI 科睿、ANTGAMER 蚂蚁电竞三大品牌亮相 CES 2027",
+     "url": "https://www.fpdisplay.com/mobile/news/show-214149.html",
+     "publishedAt": "2026-12-25"
+    }
+   ],
+   "relatedProducts": [
+    "show-hkc-koorui-antgamer-ces2027"
+   ],
+   "featured": false,
+   "tags": [
+    "HKC",
+    "1000Hz",
+    "12K",
+    "显示器"
+   ],
+   "auto": false
+  },
+  {
+   "id": "thunderobot-ces-2027",
+   "title": "雷神 CES 2027 阵容预览：从游戏本到四盘位桌面 NAS",
+   "summary": "雷神 THUNDEROBOT 预告 CES 2027 全场景阵容，覆盖游戏笔记本、游戏台式整机、显示器、手柄、耳机、鼠标、键盘，并首次公开桌面多卡工作站、移动工作站、迷你工作站、迷你主机与四盘位桌面 NAS。具体型号、价格与上市时间尚未公布。",
+   "keyPoints": [
+    "游戏线：游戏本、游戏台式整机、显示器、手柄控制器、耳机、鼠标、键盘。",
+    "AI / 桌面线：桌面多卡工作站、移动工作站、四盘位桌面 NAS（预计首次公开）、迷你工作站、迷你主机。",
+    "状态：官方预热，但具体型号、价格与上市时间未公布。",
+    "看点：国产整机厂商不再只做性价比游戏本，开始覆盖本地 AI 与 NAS 存储场景。"
+   ],
+   "category": "整机",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-25T15:00:00+08:00",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "雷神预览 CES 2027 两大类产品阵容",
+     "url": "https://it.ithome.com/archiver/1/047/402.htm",
+     "publishedAt": "2026-12-25"
+    }
+   ],
+   "relatedProducts": [
+    "show-thunderobot-ces2027"
+   ],
+   "featured": false,
+   "tags": [
+    "雷神",
+    "NAS",
+    "工作站",
+    "中国品牌"
+   ],
+   "auto": false
+  },
+  {
+   "id": "samsung-first-look-2027",
+   "title": "三星 The First Look 2027 定档 1 月 4 日：电视是主角，Galaxy Book 7 仍是传闻",
+   "summary": "三星宣布于 1 月 4 日 19:00 PT 在 Wynn Las Vegas 举办 The First Look 2027，主题为 “The Next Era of TV Begins”，以电视与显示为核心。Galaxy Book 7 Pro 目前只有中国 MIIT 入网型号线索，尚未官宣是否亮相 CES 2027；有媒体认为它可能延至 IFA 2027。",
+   "keyPoints": [
+    "发布会：2027-01-04 19:00 PT，即北京时间 1 月 5 日 11:00；地点 Wynn Las Vegas。",
+    "主题：下一代电视；三星展区 1 月 5–7 日开放。",
+    "Galaxy Book 7 线索：MIIT 出现 NP940XKA / NP960XKA 两个型号，仅覆盖无线连接信息，规格未知。",
+    "判断：不应把 Galaxy Book 7 当作已确认的 CES 2027 新品；本站以“传闻”收录，等待官方确认。"
+   ],
+   "category": "展会",
+   "kind": "official",
+   "publishedAt": "2026-12-25T10:00:00+08:00",
+   "sources": [
+    {
+     "name": "Samsung Newsroom",
+     "title": "The First Look 2027",
+     "url": "https://news.samsung.com/global/the-first-look-2027",
+     "publishedAt": "2026-12"
+    },
+    {
+     "name": "SamMobile",
+     "title": "Galaxy Book 7 Pro 14-inch, 16-inch models leak",
+     "url": "https://www.sammobile.com/news/galaxy-book-7-pro-14-inch-16-inch-models-leak/",
+     "publishedAt": "2026-12-25"
+    }
+   ],
+   "relatedProducts": [
+    "samsung-galaxy-book-7-pro"
+   ],
+   "featured": false,
+   "tags": [
+    "三星",
+    "Galaxy Book 7",
+    "The First Look"
+   ],
+   "auto": false
+  },
+  {
+   "id": "auto-61f50f8191",
+   "title": "技嘉在2027年CES展会前展示Z990 Stealth Duo X Ice",
+   "originalTitle": "GIGABYTE Shows Off the Z990 Stealth Duo X Ice Ahead of CES 2027",
+   "originalSummary": "Minimalism is the name of the game for today's PCs, and GIGABYTE's next cable-hiding motherboard fits that trend perfectly. The company just posted a short teaser on X of a white Z990 motherboard with its connectors on the back, and its full name is printed next to the memory slots. This board is, of course, a part of GIGABYTE's upcoming Z990 lineup for Intel Nova Lake-S CPUs, which are expected fairly soon. The front of the board is quite sharp, made mostly of heatsinks and covers, leaving just the LGA1954 socket,",
+   "summary": "简约主义是当今PC的主旋律，技嘉的下一款隐藏式线缆主板完美契合这一趋势。该公司刚刚在X上发布了一段简短的预告片，展示了一款白色Z990主板，其接口位于背面，全名印在内存插槽旁边。当然，这款主板是技嘉即将推出的Z990系列产品之一，适用于英特尔Nova Lake-S处理器，预计很快就会上市。主板正面看起来相当犀利，主要由散热片和……构成。",
+   "keyPoints": [],
+   "category": "芯片",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-24T23:58:26.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "GIGABYTE Shows Off the Z990 Stealth Duo X Ice Ahead of CES 2027",
+     "url": "https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027",
+     "publishedAt": "2026-12-24T23:58:26.000Z"
+    }
+   ],
+   "relatedProducts": [
+    "intel-core-ultra-series-4-nova-lake"
+   ],
+   "tags": [
+    "自动快讯",
+    "芯片",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
+  {
+   "id": "auto-b88405ff1f",
+   "title": "华硕下一代 Vivobook S14 或将弃用散热风扇",
+   "originalTitle": "ASUS' Next Vivobook S14 Could Ditch the Cooling Fan",
+   "originalSummary": "ASUS has posted a new 18-second teaser for CES 2027, and it looks like the fan in the next Vivobook S14 might be on its way out. In the teaser, a cooling fan crumbles into small pieces, and a thin, gold-colored plate shows up and takes its place. That indicates a fanless design, which is further corroborated by the commentary, which calls the laptop smart, slim, and silent. The video's description also promises \"One thing less. So much more,\" so the hints aren't exactly difficult to follow. We don't know what the p",
+   "summary": "华硕发布了一段18秒的CES 2027新预告片，看起来下一代Vivobook S14的散热风扇可能要被淘汰了。在预告片中，一个散热风扇碎成小块，一块薄薄的金黄色板材出现并取而代之。这表明该款笔记本电脑采用无风扇设计，而旁白进一步证实了这一点，称这款笔记本电脑智能、纤薄且静音。视频的描述中还承诺“少一样东西。更多功能”，因此这些暗示并不难理解。",
+   "keyPoints": [],
+   "category": "整机",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-24T23:07:34.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "ASUS' Next Vivobook S14 Could Ditch the Cooling Fan",
+     "url": "https://www.techpowerup.com/356110/asus-next-vivobook-s14-could-ditch-the-cooling-fan",
+     "publishedAt": "2026-12-24T23:07:34.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "整机",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
+  {
+   "id": "gigabyte-aorus-master-dual",
+   "title": "AORUS Master 双平台预热：Nova Lake 与下一代 Ryzen AI 版本都要来",
+   "summary": "GIGABYTE 通过两波预告确认，新款 AORUS Master 游戏本将同时提供 Intel Nova Lake 与“下一代 AMD Ryzen AI”两个版本。Intel 版主打更薄更轻、双 USB-C 充电；AMD 版只露出顶盖与灯条。所有具体配置、型号与价格都要等 CES 2027 公布。",
+   "keyPoints": [
+    "Intel 版：Core Ultra Series 4（Nova Lake），比现款更薄更轻，保留高功率电源接口并支持双 USB-C 充电。",
+    "AMD 版：官方仅称“Next-Gen AMD Ryzen AI processor”，未点名芯片；媒体预计是 Ryzen AI 500 / Medusa Point。",
+    "发布：GIGABYTE “Agentic in Action” 线上活动，1 月 5 日 16:00 PT，即北京时间 1 月 6 日 08:00。",
+    "未公布：GPU、屏幕、内存、重量、型号名与价格；GIGABYTE 未确认 AMD 版是否同样超薄。"
+   ],
+   "category": "整机",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-24T14:00:00+08:00",
+   "sources": [
+    {
+     "name": "TechPowerUp",
+     "title": "GIGABYTE Teases an AMD Ryzen Version of Its Next AORUS Master Laptop",
+     "url": "https://www.techpowerup.com/356088/gigabyte-teases-an-amd-ryzen-version-of-its-next-aorus-master-laptop",
+     "publishedAt": "2026-12-24"
+    },
+    {
+     "name": "Notebookcheck",
+     "title": "Aorus Master: Gigabyte launching new thin and light gaming laptop with Intel Nova Lake",
+     "url": "https://www.notebookcheck.net/Aorus-Master-Gigabyte-launching-new-thin-and-light-gaming-laptop-with-Intel-Nova-Lake.1480927.0.html",
+     "publishedAt": "2026-12-16"
+    },
+    {
+     "name": "IT之家",
+     "title": "技嘉 AORUS Master 游戏本预热：搭载 AMD 锐龙 AI 500 处理器，CES 2027 正式亮相",
+     "url": "https://digi.ithome.com/archiver/1/046/557.htm",
+     "publishedAt": "2026-12-23"
+    }
+   ],
+   "relatedProducts": [
+    "gigabyte-aorus-master-2027",
+    "intel-core-ultra-series-4-nova-lake",
+    "amd-ryzen-ai-500-medusa-point"
+   ],
+   "featured": false,
+   "tags": [
+    "GIGABYTE",
+    "AORUS",
+    "双平台"
+   ],
+   "auto": false
+  },
+  {
+   "id": "minipc-128gb-ces-2027",
+   "title": "128GB 统一内存的迷你主机对决：GMKtec NEO-X3 对 Minisforum AI X2",
+   "summary": "CES 2027 的迷你主机看点集中在“把大内存塞进小盒子”：GMKtec NEO-X3 搭载 Ryzen AI Max+ 388，最高 128GB 内存，1 月 7 日开发布会；Minisforum AI X2 则采用预期中的 Zen 6 APU 与最高 128GB DDR5，1 月 5 日公布详情。两者价格都未公布。",
+   "keyPoints": [
+    "GMKtec NEO-X3：Ryzen AI Max+ 388（8 个 Zen 5 核心，完整 GPU），最高 128GB 内存，2× M.2，定位本地 AI / 游戏迷你主机。",
+    "Minisforum AI X2：AMD Zen 6（预期 Medusa Point）APU，最高 128GB DDR5 SO-DIMM，2× M.2；是否保留 OCuLink 未确认。",
+    "时间：Minisforum 详情 1 月 5 日；GMKtec 旗舰发布会 1 月 7 日。",
+    "购买提示：迷你主机省空间、不可升级内存/独显，价格未公布；同样预算下，DIY 64GB 主机可换来更强独显，但体积更大。"
+   ],
+   "category": "整机",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-24T12:00:00+08:00",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "极摩客 CES 2027 将展出锐龙 AI Max+ 388 迷你主机 NEO-X3",
+     "url": "https://it.ithome.com/archiver/1/046/675.htm",
+     "publishedAt": "2026-12-24"
+    },
+    {
+     "name": "GMKtec",
+     "title": "GMKtec to Showcase Next-Generation AI Computing and Unveil New Flagship Systems at CES 2027",
+     "url": "https://ces.vporoom.com/2026-12-23-GMKtec-to-Showcase-Next-Generation-AI-Computing-and-Unveil-New-Flagship-Systems-at-CES-2027",
+     "publishedAt": "2026-12-23"
+    },
+    {
+     "name": "Notebookcheck",
+     "title": "Minisforum AI X2 launching with 128GB RAM and Zen 6 processors",
+     "url": "https://www.notebookcheck.net/Minisforum-AI-X2-Compact-mini-PC-launching-with-128-GB-RAM-and-AMD-Zen-6-processors.1486990.0.html",
+     "publishedAt": "2026-12-23"
+    }
+   ],
+   "relatedProducts": [
+    "show-gmktec-neo-x3",
+    "show-minisforum-ai-x2"
+   ],
+   "featured": true,
+   "tags": [
+    "迷你主机",
+    "128GB",
+    "本地 AI"
+   ],
+   "auto": false
+  },
+  {
+   "id": "auto-3565f08d5d",
+   "title": "Biwin 在 CES 2027 前发布 M350A PCIe Gen 4 SSD",
+   "originalTitle": "Biwin Reveals M350A PCIe Gen 4 SSD Ahead of CES 2027",
+   "originalSummary": "Biwin has announced the M350A, its new PCIe Gen 4 NVMe SSD, described as its first AI-focused drive. The SSD will be introduced in January at CES 2027 and targets users running large AI models locally. In terms of performance, it can reach up to 7,400 MB/s (sequential read) and up to 6,600 MB/s (write). Biwin M350A SSDs will be available in 1 TB and 2 TB capacities, pricing is yet unknown. The company will also showcase its DW100 ROG DDR5 memory kit, which has received ROG certification. The 32 GB kit (2 x 16 GB) i",
+   "summary": "佰维宣布推出新款 PCIe Gen 4 NVMe 固态硬盘 M350A，称其为首款以人工智能为重点的硬盘。这款 SSD 将于 1 月在 CES 2027 上发布，面向在本地运行大型 AI 模型的用户。在性能方面，它可达最高 7,400 MB/s（顺序读取）和最高 6,600 MB/s（写入）。Biwin M350A SSD 将提供 1 TB 和 2 TB 容量，价格尚不清楚。该公司还将展示其DW100 ROG DDR5内存套件，该套件已获得ROG认证。",
+   "keyPoints": [],
+   "category": "存储",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-23T21:11:03.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "Biwin Reveals M350A PCIe Gen 4 SSD Ahead of CES 2027",
+     "url": "https://www.techpowerup.com/356084/biwin-reveals-m350a-pcie-gen-4-ssd-ahead-of-ces-2027",
+     "publishedAt": "2026-12-23T21:11:03.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "存储",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
+  {
+   "id": "auto-d25d3cd475",
+   "title": "（公关）ASUSTOR 在 2027 年消费电子展 (CES) 上推出旗舰级 NAS，在西方市场大展拳脚",
+   "originalTitle": "(PR) ASUSTOR Brings Out the Big Guns at CES 2027 with the Flagship NASes in the West",
+   "originalSummary": "ASUSTOR is pleased to announce its participation in CES 2027 in Las Vegas, where the company will showcase a range of NAS solutions for personal, professional, and enterprise use. From high-speed and creative collaboration to large-scale enterprise storage, ASUSTOR focuses not only on storage performance but also on data security. With post-quantum cryptography (PQC) already implemented in ADM since version 5.1, ASUSTOR helps protect users' connections against future quantum computing threats. Read full story",
+   "summary": "ASUSTOR 很高兴地宣布将参加 2027 年拉斯维加斯消费电子展 (CES)，届时公司将展示一系列面向个人、专业和企业用途的 NAS 解决方案。从高速和创意协作到大规模企业存储，ASUSTOR 不仅关注存储性能，也关注数据安全。自 ADM 5.1 版本起，ASUSTOR 已在 ADM 中实施后量子密码 (PQC)，帮助保护用户的连接免受未来量子攻击。",
+   "keyPoints": [],
+   "category": "存储",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-23T14:41:47.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "(PR) ASUSTOR Brings Out the Big Guns at CES 2027 with the Flagship NASes in the West",
+     "url": "https://www.techpowerup.com/356071/asustor-brings-out-the-big-guns-at-ces-2027-with-the-flagship-nases-in-the-west",
+     "publishedAt": "2026-12-23T14:41:47.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "存储",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
+  {
+   "id": "gpu-price-divergence",
+   "title": "RTX 5060 回到 3000 元档，RTX 5080 却卖到 2 万元级：显卡行情两极分化",
+   "summary": "2026 年 12 月国内显卡市场呈现明显分化：RTX 5060 回到约 3,000 元档，RX 9070 XT 活动补贴后约 7,428 元，RTX 5070 Ti 仍约 7,999 元；而 RTX 5080 限定版 / 高配 AIB 已出现 2.1 万–2.4 万元级报价。入门在回落，高端在溢价。",
+   "keyPoints": [
+    "入门：RTX 5060 约 ¥3,000 档；Arc B580 约 ¥3,199（首发 ¥2,049，已明显涨价）。",
+    "2K 甜点：RX 9070 XT PULSE 约 ¥7,499（活动到手曾低至 ¥7,428）；RTX 5070 Ti 魔鹰约 ¥7,999。",
+    "高端异常：RTX 5080 限定版 / 高配 AIB 出现 ¥21,270–21,599 的到手价，溢价远高于建议零售价。",
+    "建议：把 2K 游戏预算优先放在 9070 XT / 5070 Ti 这一档，不为 RTX 5080 的短期溢价买单；选装器以 2K 档为基准。"
+   ],
+   "category": "显卡",
+   "kind": "analysis",
+   "publishedAt": "2026-12-23T10:00:00+08:00",
+   "sources": [
+    {
+     "name": "什么值得买",
+     "title": "RTX 5060 回到 3000 元价位，5070 Ti 美国回到 749 美元首发价",
+     "url": "https://post.smzdm.com/p/aggopqom/",
+     "publishedAt": "2026-12-23"
+    },
+    {
+     "name": "ZOL",
+     "title": "瀚铠 RX 9070 XT 直降 871 元（到手 ¥7428）",
+     "url": "https://diy.zol.com.cn/1282/12828504_all.html",
+     "publishedAt": "2026-12-12"
+    },
+    {
+     "name": "太平洋电脑网",
+     "title": "技嘉 AORUS RTX 5080 40 周年限定版到手 ¥21,599",
+     "url": "https://diy.pconline.com.cn/2187/21870188.html",
+     "publishedAt": "2026-12-07"
+    }
+   ],
+   "relatedProducts": [],
+   "featured": false,
+   "tags": [
+    "显卡",
+    "RTX 5070 Ti",
+    "RX 9070 XT",
+    "行情"
+   ],
+   "auto": false
+  },
+  {
+   "id": "auto-438d4c6e0f",
+   "title": "技嘉Aero Aion Slim游戏笔记本电脑加入2027年RTX Spark系列",
+   "originalTitle": "Gigabyte Aero Aion Slim Gaming Laptop Joins RTX Spark Lineup for 2027",
+   "originalSummary": "It was recently revealed that HP would be launching an NVIDIA RTX Spark gaming laptop at or around CES 2027, alongside the Lenovo Legion 7n , and now, according to a recent leak posted by @94G8LA on X , it seems as though Gigabyte will also be launching its first RTX Spark-powered gaming laptop at the 2027 electronics show. The Gigabyte Aero Aion appears to be a 16-inch gaming laptop with at least one NVIDIA RTX Spark configuration, as reported by VideoCardz . Not much else is known about the new gaming laptop othe",
+   "summary": "最近有消息称，惠普将在 2027 年国际消费类电子产品展览会（CES）前后推出一款搭载 NVIDIA RTX Spark 的游戏笔记本电脑，同时推出的还有联想 Legion 7n。现在，根据 @94G8LA 最近在 X 上发布的一条泄露消息，技嘉似乎也将在 2027 年的电子产品展会上推出其首款搭载 RTX Spark 的游戏笔记本电脑。据VideoCardz报道，技嘉Aero Aion似乎是一款16英寸的游戏笔记本电脑，至少有一个NVIDIA RTX Spark配置。除此之外，没有太多其他信息。",
+   "keyPoints": [],
+   "category": "整机",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-22T23:25:31.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "Gigabyte Aero Aion Slim Gaming Laptop Joins RTX Spark Lineup for 2027",
+     "url": "https://www.techpowerup.com/356054/gigabyte-aero-aion-slim-gaming-laptop-joins-rtx-spark-lineup-for-2027",
+     "publishedAt": "2026-12-22T23:25:31.000Z"
+    }
+   ],
+   "relatedProducts": [
+    "hp-elitebook-x-g3i",
+    "hp-elitebook-x-flip-g3i",
+    "hp-elitebook-x-g3a",
+    "hp-zbook-ultra-g3a-14",
+    "hp-elitepad-g2i-13",
+    "hp-hyperx-omen-16-2027",
+    "nvidia-rtx-spark"
+   ],
+   "tags": [
+    "自动快讯",
+    "整机",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
+  {
+   "id": "rog-oled-monitors-ces-2027",
+   "title": "ROG 一次发布四款 CES 2027 OLED 显示器：4K 360Hz、三模 750Hz、1800nit",
+   "summary": "ASUS ROG 提前公布四款 CES 2027 OLED 显示器：PG32UCDN 提供 4K 360Hz / QHD 520Hz / FHD 680Hz 三模；XG32UCDMG 是 4K 240Hz 三模；另有抗反射的 PG27AQWPR-W 与三模最高 750Hz 的 XG27AQDNG Gen2。四款均未公布价格。",
+   "keyPoints": [
+    "PG32UCDN：31.5 英寸 4K Tandem RGB QD-OLED，三模最高 4K 360Hz / QHD 520Hz / FHD 680Hz，峰值 1800nit，0.03ms。",
+    "XG32UCDMG：31.5 英寸 4K 240Hz，三模最高 QHD 360Hz / FHD 480Hz，更主流的 4K 高刷选择。",
+    "PG27AQWPR-W：26.5 英寸 QHD QD-OLED，TrueBlack Glossy 2.0 让反射较上代降低约 70%。",
+    "XG27AQDNG Gen2：26.5 英寸 QHD 三模最高 750Hz，面向极致 FPS 玩家；四款预计 2027 Q1 陆续上市，价格待公布。"
+   ],
+   "category": "显示",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-22T21:00:00+08:00",
+   "sources": [
+    {
+     "name": "ASUS Pressroom",
+     "title": "ROG Announces Next-Gen OLED Gaming Monitors for CES 2027",
+     "url": "https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027/",
+     "publishedAt": "2026-12-22"
+    }
+   ],
+   "relatedProducts": [
+    "show-rog-pg32ucdn",
+    "show-rog-xg32ucdmg",
+    "show-rog-pg27aqwpr-w",
+    "show-rog-xg27aqdng-gen2"
+   ],
+   "featured": true,
+   "tags": [
+    "ROG",
+    "OLED",
+    "三模",
+    "1800nit"
+   ],
+   "auto": false
+  },
+  {
+   "id": "rog-zephyrus-ces-2027",
+   "title": "ROG 确认 1 月 5 日 19:00 发布 Zephyrus 新阵容，活动定名 Explore the ROG Lab",
+   "summary": "ROG 官方确认将于 1 月 5 日 19:00 PT 举办 “Explore the ROG Lab” 虚拟发布会，Zephyrus 新阵容将登场。预告片采用 X 光透视风格，官方还提到下一代显卡、电源方案与 ROG Swift OLED 显示器；CPU 具体平台未公布，Nova Lake / Medusa Point 只是媒体推测。",
+   "keyPoints": [
+    "发布时间：2027-01-05 19:00 PT，即北京时间 1 月 6 日 11:00。",
+    "主角：ROG Zephyrus 新成员；型号、CPU/GPU、屏幕与价格均未公布。",
+    "同场：ROG Swift OLED 显示器、XR、游戏外设与“下一代显卡与电源方案”。",
+    "看点：Zephyrus 是轻薄游戏本风向标；若同时提供 Nova Lake 与 Medusa Point 选项，将成为 2027 平台大战的关键观察点。"
+   ],
+   "category": "整机",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-22T20:00:00+08:00",
+   "sources": [
+    {
+     "name": "ASUS Pressroom",
+     "title": "ASUS Republic of Gamers Announces Explore the ROG Lab Virtual Launch Event for CES 2027",
+     "url": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027",
+     "publishedAt": "2026-12-14"
+    },
+    {
+     "name": "TechPowerUp",
+     "title": "ASUS Shows First Glimpse of New ROG Zephyrus Laptops for CES 2027",
+     "url": "https://www.techpowerup.com/356025/asus-shows-first-glimpse-of-new-rog-zephyrus-laptops-for-ces-2027",
+     "publishedAt": "2026-12-22"
+    }
+   ],
+   "relatedProducts": [
+    "asus-rog-zephyrus-2027"
+   ],
+   "featured": false,
+   "tags": [
+    "ROG",
+    "Zephyrus",
+    "游戏本"
+   ],
+   "auto": false
+  },
+  {
+   "id": "rtx-spark-arm-pc",
+   "title": "RTX Spark 已上市：128GB 统一内存的 Arm PC，CES 2027 看游戏本与生态",
+   "summary": "NVIDIA RTX Spark 把 Grace CPU、Blackwell RTX GPU 与最高 128GB 统一内存做成 Windows PC 平台，已于 2026 年随 Lenovo Yoga Pro 9n 等机型上市。CES 2027 的看点不是“再发布一次”，而是它能否从创作者本扩展到游戏本与更完整的 AI 生态；Legion 7n 目前仍只是传闻。",
+   "keyPoints": [
+    "平台：Arm 架构 Grace CPU + Blackwell RTX GPU + 统一内存；官方称最高 1 petaflop AI 算力、最高 128GB 内存。",
+    "在售：Lenovo Yoga Pro 9n Gen 11（15 英寸 NVIDIA 版）等，2026 年起发售。",
+    "CES 2027：NVIDIA 官方活动页将 RTX Spark 列为精选方案；NVIDIA 未进入 CES 官方 Keynote 名单，是否举行新品发布会未确认。",
+    "传闻：Lenovo Legion 7n（最高 128GB、20 核、Blackwell GPU）可能亮相，但 NVIDIA 与 Lenovo 均未官宣。"
+   ],
+   "category": "芯片",
+   "kind": "analysis",
+   "publishedAt": "2026-12-21T10:00:00+08:00",
+   "sources": [
+    {
+     "name": "NVIDIA",
+     "title": "NVIDIA RTX Spark Unveiled — Computex 2026 GeForce Announcements",
+     "url": "https://www.nvidia.com/en-us/geforce/news/gfecnt/20266/computex-2026-nvidia-geforce-rtx-announcements/",
+     "publishedAt": "2026-06-01"
+    },
+    {
+     "name": "Notebookcheck",
+     "title": "Lenovo gaming laptop leaks with up to 128 GB RAM, 20-core CPU, and Nvidia Blackwell GPU",
+     "url": "https://www.notebookcheck.net/Lenovo-gaming-laptop-leaks-with-up-to-128-GB-RAM-20-core-CPU-and-Nvidia-Blackwell-GPU.1481230.0.html",
+     "publishedAt": "2026-12-17"
+    }
+   ],
+   "relatedProducts": [
+    "nvidia-rtx-spark"
+   ],
+   "featured": false,
+   "tags": [
+    "NVIDIA",
+    "RTX Spark",
+    "Arm PC",
+    "统一内存"
+   ],
+   "auto": false
+  },
+  {
+   "id": "snapdragon-x2-linux",
+   "title": "骁龙 X2 的下一步是 Linux：HP、ASUS 计划 2027 上半年推官方支持机型",
+   "summary": "在 Windows 与 Googlebook 之后，Qualcomm 把 Snapdragon X2 的生态叙事推向 Linux。官方路线图显示 Debian 计划 2026 年底先行、Ubuntu 2027 上半年跟进；HP、ASUS、HUMAIN 计划在 2027 上半年推出官方支持 Linux 的骁龙 X2 设备。",
+   "keyPoints": [
+    "平台背景：Snapdragon X2 Elite / Extreme 于 2025 年 9 月发布、2026 年上市，不是 CES 2027 全新平台。",
+    "Linux 路线：早期开发者预览已发布；Debian 计划 2026 年底、Ubuntu 计划 2027 上半年。",
+    "OEM 计划：HP、ASUS 与 HUMAIN 计划 2027 上半年推出官方支持 Linux 的骁龙 X2 设备。",
+    "CES 2027 看点：Qualcomm CEO Cristiano Amon 于 1 月 6 日 10:40 PT 在 CES Foundry 对谈；Arm PC 能否从续航本扩展到开发者平台，值得关注。"
+   ],
+   "category": "芯片",
+   "kind": "analysis",
+   "publishedAt": "2026-12-21T09:00:00+08:00",
+   "sources": [
+    {
+     "name": "Phoronix",
+     "title": "Qualcomm Talks Up Linux On Snapdragon X2 Laptops",
+     "url": "https://www.phoronix.com/news/Qualcomm-Talks-Up-X2-Linux",
+     "publishedAt": "2026-09-23"
+    },
+    {
+     "name": "Qualcomm",
+     "title": "Qualcomm at CES 2027",
+     "url": "https://www.qualcomm.com/company/events/ces",
+     "publishedAt": "2026-12"
+    }
+   ],
+   "relatedProducts": [
+    "qualcomm-snapdragon-x2-elite"
+   ],
+   "featured": false,
+   "tags": [
+    "Qualcomm",
+    "Snapdragon X2",
+    "Linux",
+    "Arm PC"
+   ],
+   "auto": false
+  },
+  {
+   "id": "lg-gram-pro-990g",
+   "title": "LG gram Pro AI 2027：16 英寸 OLED 压到 990g，韩国 1 月 5 日先卖",
+   "summary": "LG 公布 2027 款 gram Pro AI：16 英寸机型仅 990g，采用 Aerocarbon 轻量化材料，并提供 14 英寸版本。端侧 AI 由 LG Exaone 3.5 驱动，支持离线文档检索与语音识别；韩国从 CES 开幕前一天（1 月 5 日）起开卖，价格与其他市场信息未公布。",
+   "keyPoints": [
+    "重量：16 英寸机型 990g，较上代减重超过 200g；LG 称是韩国首款 16 英寸 1kg 以下笔记本。",
+    "材料与屏幕：Aerocarbon 机身，OLED 面板并带防眩光镀膜。",
+    "AI：AI Gram Chat 由 LG 自研 Exaone 3.5 驱动，可离线检索本机文档，新增语音识别。",
+    "上市：韩国 2027-01-05 起；价格、内存/存储、电池与接口容量未公布。处理器按来源记为 Core Ultra Series 3，需向 LG 核实。"
+   ],
+   "category": "整机",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-20T14:00:00+08:00",
+   "sources": [
+    {
+     "name": "Yonhap Infomax",
+     "title": "LG Electronics Unveils 990g Lightweight 'LG Gram Pro' Laptop with Large Display",
+     "url": "https://en.infomaxai.com/news/articleView.html?idxno=153923",
+     "publishedAt": "2026-12-20"
+    },
+    {
+     "name": "FoneArena",
+     "title": "LG Gram Pro AI 2027 sub-1kg 16-inch laptop to be unveiled at CES 2027",
+     "url": "https://www.fonearena.com/blog/499103/lg-gram-pro-ai-2027-features-ces-2027.html",
+     "publishedAt": "2026-12-20"
+    },
+    {
+     "name": "IT之家 / 凤凰网",
+     "title": "16 英寸机型不到 1kg：LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本",
+     "url": "https://tech.ifeng.com/c/8z113Raq4Z6",
+     "publishedAt": "2026-12-20"
+    }
+   ],
+   "relatedProducts": [
+    "lg-gram-pro-ai-2027"
+   ],
+   "featured": false,
+   "tags": [
+    "LG",
+    "gram Pro",
+    "990g",
+    "端侧 AI"
+   ],
+   "auto": false
+  },
+  {
+   "id": "dram-price-crisis",
+   "title": "32GB DDR5 从约 480 元涨到 2900 元：内存危机正在重写 2027 装机预算",
+   "summary": "2026 年内存价格经历历史级上涨：32GB DDR5-6000 套装从年初约 480 元的低位涨到 12 月约 2,900 元，本站参考锚点金百达银爵 32GB 为 ¥3,299，雷克沙 64GB 套装为 ¥5,984。它让“32GB 起步、64GB 用于本地 AI”成为 2027 年装机的新默认。",
+   "keyPoints": [
+    "价格锚点：32GB DDR5-6000 C36 约 ¥3,299；64GB 约 ¥5,984（2026-12 中国市场估算参考，非官方定价）。",
+    "原因与幅度：DRAM 合约价上行、AI 服务器挤占产能；多家媒体记录 32GB 套条从约 480 元涨到 2,900 元级别。",
+    "对装机的意义：内存已能占整机预算的 15–25%，不再是“随手加两根”的小项；应先把容量定下来，再反推 CPU 与显卡。",
+    "建议：纯游戏 32GB 足够；本地大模型、8K 剪辑、多任务虚拟机再上 64GB。不要用 2025 年的整机价格模板做 2027 预算。"
+   ],
+   "category": "产业",
+   "kind": "analysis",
+   "publishedAt": "2026-12-19T11:00:00+08:00",
+   "sources": [
+    {
+     "name": "网易 / 快科技",
+     "title": "32GB 内存从 480 元涨到 2900！32GB DDR5-6000 套装最低 $430–440",
+     "url": "https://www.163.com/dy/article/LDNJFE0V0511CPVM.html",
+     "publishedAt": "2026-12-09"
+    },
+    {
+     "name": "IT168",
+     "title": "2026 年 12 月装机，先算内存和固态再反推 CPU 预算",
+     "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml",
+     "publishedAt": "2026-12-14"
+    },
+    {
+     "name": "大河网",
+     "title": "DDR5 48GB 套条年初 ¥2649 → 12 月中旬 ¥4698（+77.3%）",
+     "url": "https://www.hntv.tv/news/0/2134066161784053761",
+     "publishedAt": "2026-12-19"
+    }
+   ],
+   "relatedProducts": [],
+   "featured": true,
+   "tags": [
+    "内存",
+    "DDR5",
+    "装机预算",
+    "行情"
+   ],
+   "auto": false
+  },
+  {
+   "id": "amd-ces-2027-keynote",
+   "title": "AMD 官宣 1 月 5 日 10:00 发布会：游戏与客户端是主线，Zen 6 移动端待揭晓",
+   "summary": "AMD CES 2027 新闻发布会定于 1 月 5 日 10:00 PT，由计算与图形事业部高级副总裁兼总经理 Jack Huynh 主讲，主题覆盖 Client、Gaming、Physical AI 与数据中心。AMD 只发布了“更多游戏”的预告片，并未公布 Ryzen AI 500 / Medusa Point 的零售型号。",
+   "keyPoints": [
+    "时间：2027-01-05 10:00 PT，即北京时间 1 月 6 日 02:00；AMD 官方页面确认直播。",
+    "已知线索：HP EliteBook X G3a 采用“下一代 AMD 处理器”（2027 夏季）；GIGABYTE AORUS Master 预热下一代 Ryzen AI 版。",
+    "仍属预期：Ryzen AI 500 的正式命名、Medusa Point 规格、Zen 6 核心数与核显；22 核工程样品的 Geekbench 成绩不能代表零售性能。",
+    "另一个确定项：本次发布会没有确认新一代游戏 GPU；现有 RX 9070 XT 仍是 2K 游戏主力参考件。"
+   ],
+   "category": "芯片",
+   "kind": "official",
+   "publishedAt": "2026-12-16T22:00:00+08:00",
+   "sources": [
+    {
+     "name": "AMD",
+     "title": "AMD at CES 2027",
+     "url": "https://www.amd.com/en/corporate/events/ces.html",
+     "publishedAt": "2026-12"
+    },
+    {
+     "name": "TechPowerUp",
+     "title": "GIGABYTE Teases an AMD Ryzen Version of Its Next AORUS Master Laptop",
+     "url": "https://www.techpowerup.com/356088/gigabyte-teases-an-amd-ryzen-version-of-its-next-aorus-master-laptop",
+     "publishedAt": "2026-12-24"
+    }
+   ],
+   "relatedProducts": [
+    "amd-ryzen-ai-500-medusa-point",
+    "hp-elitebook-x-g3a",
+    "gigabyte-aorus-master-2027"
+   ],
+   "featured": false,
+   "tags": [
+    "AMD",
+    "Zen 6",
+    "Ryzen AI 500"
+   ],
+   "auto": false
+  },
+  {
+   "id": "gigabyte-aorus-ai-box",
+   "title": "AORUS RTX 5090 AI BOX：把 32GB 旗舰显卡装进 Thunderbolt 5 外置坞",
+   "summary": "GIGABYTE 将在 CES 2027 展示 AORUS RTX 5090 AI BOX：内置 RTX 5090 32GB，通过 Thunderbolt 5 连接，厂商标称超过 3,000 AI TOPS，并配套 GPU Selector 多 GPU 负载调度。它面向想把超轻薄笔记本变成本地 AI 工作站的用户，价格与上市时间未公布。",
+   "keyPoints": [
+    "核心：桌面级 RTX 5090、32GB 显存，Thunderbolt 5 外置显卡坞。",
+    "AI：厂商标称超过 3,000 AI TOPS（非持续推理吞吐，不可直接与其他厂商横比）。",
+    "软件：GPU Selector 可做多 GPU 工作负载调度，定位多 Agent 工作流。",
+    "限制：需 Thunderbolt 5 兼容 PC；它不是台式机内置选件，无法进入本站在售选装清单；价格未公布。"
+   ],
+   "category": "显卡",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-16T20:00:00+08:00",
+   "sources": [
+    {
+     "name": "GIGABYTE",
+     "title": "GIGABYTE Brings “AGENTIC IN ACTION” to CES 2027",
+     "url": "https://www.gigabyte.com/hr/press/news/2480",
+     "publishedAt": "2026-12-16"
+    },
+    {
+     "name": "Yonhap",
+     "title": "GIGABYTE press release: AGENTIC IN ACTION at CES 2027",
+     "url": "https://m-en.yna.co.kr/view/RPR20261216000300353?section=press-release/index",
+     "publishedAt": "2026-12-16"
+    }
+   ],
+   "relatedProducts": [
+    "show-gigabyte-aorus-rtx-5090-ai-box"
+   ],
+   "featured": false,
+   "tags": [
+    "GIGABYTE",
+    "RTX 5090",
+    "Thunderbolt 5",
+    "eGPU"
+   ],
+   "auto": false
+  },
+  {
+   "id": "kioxia-eg8-ssd",
+   "title": "KIOXIA EG8：PCIe 5.0 QLC 做到 10GB/s 级，2027 Q1 进入 OEM 整机",
+   "summary": "KIOXIA 将在 CES 2027 展出 EG8 系列 PCIe 5.0 QLC 客户端 SSD。它采用 BiCS FLASH 第 8 代 QLC 与无 DRAM 的 HMB 设计，最高顺序读取 10.3GB/s、写入 10GB/s，计划 2027 年 Q1 开始随 PC 系统出货；价格未公布。",
+   "keyPoints": [
+    "接口：PCIe 5.0 x4、NVMe 2.0d；容量 512GB / 1TB / 2TB；M.2 2230 / 2242 / 2280。",
+    "性能：最高顺序读取 10.3GB/s、写入 10GB/s；随机读 145 万 IOPS、写 133 万 IOPS。",
+    "设计取舍：QLC + 无独立 DRAM、HMB 缓冲，官称比 EG7 顺序写快 61%、每瓦性能高 40%。",
+    "定位：主打 OEM 与高性价比大容量，不代表持续写入强于 TLC 旗舰；价格与零售版本未公布。"
+   ],
+   "category": "存储",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-16T18:00:00+08:00",
+   "sources": [
+    {
+     "name": "TechPowerUp",
+     "title": "Kioxia Develops EG8 Series PCIe 5.0 Client SSDs Featuring BiCS Flash Generation 8 QLC Flash Memory",
+     "url": "https://www.techpowerup.com/355872/kioxia-develops-eg8-series-pcie-5-0-client-ssds-featuring-bics-flash-generation-8-qlc-flash-memory",
+     "publishedAt": "2026-12-16"
+    },
+    {
+     "name": "Bernama",
+     "title": "Kioxia EG8 new SSD series",
+     "url": "https://www.bernama.com/en/region/news.php?id=2648770",
+     "publishedAt": "2026-12-16"
+    }
+   ],
+   "relatedProducts": [
+    "show-kioxia-eg8"
+   ],
+   "featured": false,
+   "tags": [
+    "KIOXIA",
+    "PCIe 5.0",
+    "QLC",
+    "SSD"
+   ],
+   "auto": false
+  },
+  {
+   "id": "legion-go-gen2-intel-leak",
+   "title": "Lenovo Legion Go Gen 2 或首搭 Intel Arc G3 Extreme：8.8 英寸 OLED 与可拆手柄",
+   "summary": "Windows Latest 获取的商品页与官方图显示，Lenovo 可能推出 8.8 英寸 Intel 版 Legion Go Gen 2，最高搭载 Arc G3 Extreme、保留可拆卸 TrueStrike 手柄。Lenovo 尚未官宣，CES 2027 或 Lenovo Tech World 是否发布仍待确认；若属实，将是首款 Intel 平台 Legion Go。",
+   "keyPoints": [
+    "爆料：8.8 英寸 OLED 屏幕，最高 Intel Arc G3 Extreme，可拆卸 TrueStrike 手柄。",
+    "渠道线索：商品页仅显示 “Coming Soon”，价格、内存、存储与发售日未知。",
+    "官方状态：Lenovo 尚未发布任何新闻稿或规格；目前只能标为“媒体报道”。",
+    "看点：掌机市场长期由 AMD 主导，Intel 若入局，会带来新的性能/功耗竞争。"
+   ],
+   "category": "整机",
+   "kind": "reported",
+   "publishedAt": "2026-12-15T10:00:00+08:00",
+   "sources": [
+    {
+     "name": "Android Authority",
+     "title": "Lenovo's Legion Go 2 refresh with Intel inside (leak)",
+     "url": "https://www.androidauthority.com/lenovo-legion-go-2-intel-arc-g3-extreme-leak-3746787/",
+     "publishedAt": "2026-12"
+    },
+    {
+     "name": "Newegg",
+     "title": "Gaming Handheld Now or After CES 2027?",
+     "url": "https://www.newegg.com/insider/gaming-handheld-buy-now-or-after-ces-2027",
+     "publishedAt": "2026-12"
+    },
+    {
+     "name": "Windows Report",
+     "title": "Lenovo's first Intel-powered Legion Go Gen 2 reportedly leaks",
+     "url": "https://windowsreport.com/lenovos-first-intel-powered-legion-go-gen-2-gaming-handheld-reportedly-leaks-with-up-to-arc-g3-extreme-chip/",
+     "publishedAt": "2026-12"
+    }
+   ],
+   "relatedProducts": [
+    "show-lenovo-legion-go-gen2-intel"
+   ],
+   "featured": false,
+   "tags": [
+    "Lenovo",
+    "Legion Go",
+    "掌机",
+    "爆料"
+   ],
+   "auto": false
+  },
+  {
+   "id": "alienware-thin-light-teaser",
+   "title": "Alienware 预告回归超轻薄游戏本：目前只确认“更轻”，参数留给 CES",
+   "summary": "Alienware 在 The Game Awards 2026 期间放出 10 秒级预告，以 “The future just got lighter” 为一款超轻薄游戏本造势。官方只确认了新品的存在与轻薄方向；型号、CPU/GPU、厚度重量与价格都未公布，更多信息预计在 CES 2027 释放。",
+   "keyPoints": [
+    "官方口径：回归超轻薄游戏本，延续 AW30 设计语言，预告片强调侧面轮廓。",
+    "历史线索：Alienware 曾在 CES 2026 提到 14/16 英寸与约 17mm 厚度的规划，但本次预告未重申。",
+    "未确认：Nova Lake + RTX 5000 仅为媒体推测，不能当作规格。",
+    "时间：原本计划 2026 年内推出，现已延期到 2027 年 1 月公布详情。"
+   ],
+   "category": "整机",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-14T22:00:00+08:00",
+   "sources": [
+    {
+     "name": "Club386",
+     "title": "Alienware teases new “ultraportable” gaming laptop, with more details likely to come during CES 2027",
+     "url": "https://www.club386.com/alienware-laptop-tease-ces-2027/",
+     "publishedAt": "2026-12-14"
+    },
+    {
+     "name": "Frandroid",
+     "title": "Alienware sort de sa zone de confort avec un PC portable gaming fin et léger",
+     "url": "https://www.frandroid.com/actualites-generales/3363423_alienware-sort-de-sa-zone-de-confort-avec-un-pc-portable-gaming-fin-et-leger",
+     "publishedAt": "2026-12-14"
+    }
+   ],
+   "relatedProducts": [
+    "alienware-thin-light-2027"
+   ],
+   "featured": false,
+   "tags": [
+    "Alienware",
+    "轻薄游戏本",
+    "展前预热"
+   ],
+   "auto": false
+  },
+  {
+   "id": "hp-2027-ai-pc-family",
+   "title": "HP 一次亮出 2027 商用 AI PC 全家桶：Nova Lake 与 AMD 新平台同时上桌",
+   "summary": "在 CES 2027 前近一个月，HP 通过 Amplify 2026 抢先公布 EliteBook X G3i / Flip G3i、EliteBook X G3a、ZBook Ultra G3a 14 与 ElitePad G2i 13。最受关注的是首批 Nova Lake 笔记本、最高 70 TOPS 的移动 NPU，以及 ZBook 最高 192GB 的统一内存。",
+   "keyPoints": [
+    "EliteBook X G3i / Flip G3i：Intel Core Ultra Series 4（Nova Lake），最高 70 TOPS NPU，最高 64GB 内存、2TB 存储、2.8K OLED，预计 2027 年 3 月上市。",
+    "EliteBook X G3a：HP 称之为“下一代 AMD 处理器”，预计 2027 年夏季上市；AMD 尚未公布零售型号。",
+    "ZBook Ultra G3a 14：Ryzen AI Max PRO 400（Gorgon Halo），最高 192GB 统一内存与 4TB 存储，预计 2027 年 2 月上市。",
+    "ElitePad G2i 13：ElitePad 品牌回归，Intel Panther Lake、2.8K 120Hz OLED，2027 年 1 月上市，美国起价约 2,719 美元。",
+    "全部条目均未公布官方人民币价格；70 TOPS 与 85 TOPS 的 HP 页面口径存在差异，本站只采用 70 TOPS 并标注不确定性。"
+   ],
+   "category": "整机",
+   "kind": "official-preview",
+   "publishedAt": "2026-12-09T22:00:00+08:00",
+   "sources": [
+    {
+     "name": "HP Newsroom",
+     "title": "HP Brings Trusted AI to Work with Connected Intelligence Across Devices, Security, and Management",
+     "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-brings-trusted-ai-to-work-with-connected-intelligence.html",
+     "publishedAt": "2026-12-09"
+    },
+    {
+     "name": "Notebookcheck",
+     "title": "40 percent faster: HP reveals Intel Nova Lake mobile NPU TOPS performance",
+     "url": "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html",
+     "publishedAt": "2026-12-10"
+    },
+    {
+     "name": "CNET",
+     "title": "HP Resurrects the ElitePad as an AI-First Business Tablet",
+     "url": "https://www.cnet.com/tech/computing/hp-resurrects-the-elitepad-as-an-ai-first-business-tablet/",
+     "publishedAt": "2026-12-09"
+    }
+   ],
+   "relatedProducts": [
+    "hp-elitebook-x-g3i",
+    "hp-elitebook-x-flip-g3i",
+    "hp-elitebook-x-g3a",
+    "hp-zbook-ultra-g3a-14",
+    "hp-elitepad-g2i-13"
+   ],
+   "featured": true,
+   "tags": [
+    "HP",
+    "Nova Lake",
+    "AI PC",
+    "统一内存"
+   ],
+   "auto": false
+  },
+  {
+   "id": "thinkbook-vertiflex-leak",
+   "title": "联想 ThinkBook 14 VertiFlex 量产版曝光：屏幕可以旋转 90°",
+   "summary": "Windows Latest 与 Android Authority 获取的营销素材显示，联想可能把 IFA 2025 的 ThinkBook VertiFlex 概念机量产：14 英寸 OLED 触控屏可物理旋转成竖屏，搭载 Core Ultra Series 4，并带 NFC 与 Smart Connect。联想尚未确认，或于 1 月 6 日 Tech World 亮相。",
+   "keyPoints": [
+    "形态：14 英寸 OLED 触控屏可在横屏/竖屏间物理旋转，转轴处新增圆形凸起。",
+    "平台：Intel Core Ultra Series 4；营销文案称“60+ TOPS AI 性能”，但未说明是 NPU 还是整机口径。",
+    "接口：右侧耳机孔 + 2× USB-A；左侧 2× USB-C + HDMI；另有 Copilot 键与全尺寸方向键。",
+    "状态：营销素材泄露，联想未确认；重量、电池、价格与上市时间未知。"
+   ],
+   "category": "整机",
+   "kind": "reported",
+   "publishedAt": "2026-12-09T09:00:00+08:00",
+   "sources": [
+    {
+     "name": "Android Authority",
+     "title": "Lenovo's wild rotating-screen laptop may be going from concept to store shelves",
+     "url": "https://www.androidauthority.com/lenovo-rotating-screen-laptop-production-3744301/",
+     "publishedAt": "2026-12-09"
+    },
+    {
+     "name": "Windows Latest",
+     "title": "Exclusive: Lenovo ThinkBook 14 VertiFlex with Intel Core Ultra Series 4",
+     "url": "https://www.windowslatest.com/2026/12/08/exclusive-lenovo-thinkbook-14-vertiflex-with-intel-core-ultra-series-4-brings-the-ifa-concepts-rotating-14-inch-oled-screen-to-a-real-laptop/",
+     "publishedAt": "2026-12-08"
+    }
+   ],
+   "relatedProducts": [
+    "lenovo-thinkbook-14-vertiflex"
+   ],
+   "featured": false,
+   "tags": [
+    "Lenovo",
+    "ThinkBook",
+    "旋转屏",
+    "爆料"
+   ],
+   "auto": false
+  },
+  {
+   "id": "ces-2027-media-days",
+   "title": "CES 2027 定档 1 月 6–9 日：CES 60 周年，媒体日首次延伸到展馆现场",
+   "summary": "CES 2027 将于 2027 年 1 月 6–9 日在拉斯维加斯举行，恰逢 CES 60 周年。官方 Media Days 定在 1 月 4–5 日；1 月 5 日下午首次把部分发布会搬到 LVCC 展馆，1 月 6 日 10:00 PT 正式开展。",
+   "keyPoints": [
+    "展期：2027 年 1 月 6–9 日，拉斯维加斯；CES 60 周年。",
+    "Media Days：1 月 4–5 日；1 月 5 日下午首次延伸到 LVCC 展馆，部分展商在展位开发布会。",
+    "展馆开放：1 月 6 日 10:00 PT，即北京时间 1 月 7 日 02:00。",
+    "截至 2026-12-26 展会尚未开始；本站为展前前瞻，会随官方信息与新闻流持续更新。"
+   ],
+   "category": "展会",
+   "kind": "official",
+   "publishedAt": "2026-12-04T09:00:00+08:00",
+   "sources": [
+    {
+     "name": "CES / CTA",
+     "title": "CTA Announces Expanded Official CES 2027 Media Days Schedule",
+     "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule",
+     "publishedAt": "2026"
+    },
+    {
+     "name": "CES / CTA",
+     "title": "Exhibit at CES 2027 — January 6–9, Las Vegas",
+     "url": "https://exhibit.ces.tech/exhibit2027/",
+     "publishedAt": "2026"
+    }
+   ],
+   "relatedProducts": [],
+   "featured": true,
+   "tags": [
+    "CES 2027",
+    "官方日程",
+    "拉斯维加斯"
+   ],
+   "auto": false
+  },
+  {
+   "id": "intel-ces-2027-flagship",
+   "title": "Intel 确认 1 月 5 日全球旗舰活动：Nova Lake 的完整拼图等在这 2.5 小时",
+   "summary": "Intel 已放出 Core Ultra Series 4（Nova Lake）首个预告，并确认 CES 2027 Global Flagship Event 于 1 月 5 日 15:00–17:30 PT 举行。官方目前只承诺“看看硅的未来”，完整 SKU、频率、功耗与性能仍未公布；多方爆料称 Nova Lake-S 的零售发布要等到 2027 年 2 月。",
+   "keyPoints": [
+    "活动：2027-01-05 15:00–17:30 PT，The Venetian 4 楼 Delfino Ballroom；邀请制并对线上直播。",
+    "已知：首批采用 Nova Lake 的整机是 HP EliteBook X G3i / Flip G3i；移动 NPU 最高 70 TOPS（HP 规格口径）。",
+    "未确认：完整型号、频率、功耗与桌面平台规格；LGA1954 与 Z990 目前来自主板厂预热与媒体爆料。",
+    "购买提示：若爆料属实，CES 只是预览、零售在 2 月；刚需用户不必为“等新平台”搁置整台装机计划。"
+   ],
+   "category": "芯片",
+   "kind": "official",
+   "publishedAt": "2026-12-01T22:00:00+08:00",
+   "sources": [
+    {
+     "name": "Intel Newsroom",
+     "title": "Intel at CES 2027 — Media Alert",
+     "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.html",
+     "publishedAt": "2026-12-01"
+    },
+    {
+     "name": "OC3D",
+     "title": "Intel confirms “Global Flagship Event” at CES 2027",
+     "url": "https://overclock3d.net/news/cpu_mainboard/intel-confirms-global-flagship-event-at-ces-2027/",
+     "publishedAt": "2026-12-01"
+    }
+   ],
+   "relatedProducts": [
+    "intel-core-ultra-series-4-nova-lake",
+    "hp-elitebook-x-g3i",
+    "hp-elitebook-x-flip-g3i"
+   ],
+   "featured": false,
+   "tags": [
+    "Intel",
+    "Nova Lake",
+    "CES 2027"
+   ],
+   "auto": false
+  },
+  {
+   "id": "lenovo-tech-world-sphere",
+   "title": "Lenovo Tech World 重返 Sphere：1 月 6 日，Human + AI 是主题",
+   "summary": "CTA 宣布 Lenovo 将于 2027 年 1 月 6 日 17:00 PT 在拉斯维加斯 Sphere 举办 Tech World @ CES。活动以 Human + AI 与 Hybrid AI 为主题，需单独购票；AMD CEO 苏姿丰、Intel CEO 陈立武据韩媒报道将出席。",
+   "keyPoints": [
+    "时间：2027 年 1 月 6 日 17:00–18:30 PT（北京时间 1 月 7 日 09:00）。",
+    "地点：Las Vegas Sphere；需单独购票。",
+    "主题：Human + AI / Hybrid AI，而非单纯硬件发布会。",
+    "与 PC 的关联：ThinkBook VertiFlex 旋转屏本被传可能在此时亮相，但 Lenovo 尚未确认。"
+   ],
+   "category": "展会",
+   "kind": "official",
+   "publishedAt": "2026-10-07T09:00:00+08:00",
+   "sources": [
+    {
+     "name": "CES / CTA",
+     "title": "Lenovo Takes CES 2027 Keynote to New Heights with Immersive Experience at Sphere",
+     "url": "https://www.ces.tech/press-releases/lenovo-takes-ces-2027-keynote-to-new-heights-with-immersive-experience-at-sphere",
+     "publishedAt": "2026-10-07"
+    }
+   ],
+   "relatedProducts": [],
+   "featured": false,
+   "tags": [
+    "Lenovo",
+    "Tech World",
+    "Sphere"
+   ],
+   "auto": false
+  }
+ ]
+}

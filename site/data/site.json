@@ -1,0 +1,581 @@
+{
+ "asOf": "2026-12-26T12:02:55+08:00",
+ "dataCutoff": "2026-12-26T11:35:00+08:00",
+ "site": {
+  "name": "计算前沿",
+  "en": "COMPUTE FRONTIER",
+  "title": "CES 2027 · 计算前沿",
+  "tagline": "下一代个人计算，先在这里显形。",
+  "description": "CES 2027 与电脑有关的一切：已确认发布、可靠前瞻、产品参数与价格、每 2 小时更新的新闻、可溯源 AI 问答，以及 CNY 模拟选装与性能估算。",
+  "github": "https://github.com/wangchenming725/ces-2027-compute",
+  "pages": "https://wangchenming725.github.io/ces-2027-compute/",
+  "independence": "独立编辑项目，不代表 CTA、CES、NVIDIA、AMD、Intel、DeepSeek 或任何厂商。CES® 是 Consumer Technology Association 的注册商标。"
+ },
+ "event": {
+  "name": "CES 2027",
+  "edition": "第 60 届（CES 60 周年）",
+  "start": "2027-01-06",
+  "end": "2027-01-09",
+  "city": "Las Vegas",
+  "state": "Nevada",
+  "country": "United States",
+  "venue": "Las Vegas Convention Center 及周边场馆",
+  "mediaDays": [
+   "2027-01-04",
+   "2027-01-05"
+  ],
+  "showFloorOpenPt": "2027-01-06T10:00:00-08:00",
+  "showFloorOpenLocal": "2027-01-07T02:00:00+08:00",
+  "countdownLabel": "展馆开幕 · 北京时间 1 月 7 日 02:00",
+  "countdownNote": "对应拉斯维加斯时间 1 月 6 日 10:00 PT",
+  "officialUrl": "https://www.ces.tech/",
+  "mediaDaysUrl": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule",
+  "agenda": [
+   {
+    "date": "2027-01-04",
+    "time": "15:00 PT",
+    "event": "CTA Tech Trends to Watch",
+    "location": "Mandalay Bay, Oceanside Ballroom",
+    "note": "CTA 官方媒体日开场趋势演讲。"
+   },
+   {
+    "date": "2027-01-04",
+    "time": "16:00–19:00 PT",
+    "event": "CES Unveiled Las Vegas",
+    "location": "Mandalay Bay, Shoreline Exhibit Hall",
+    "note": "100+ 家 CES 参展商的展前产品预览。"
+   },
+   {
+    "date": "2027-01-04",
+    "time": "19:00 PT",
+    "event": "Samsung The First Look 2027",
+    "location": "Wynn Las Vegas",
+    "note": "三星 CES 2027 专场发布会，主题 “The Next Era of TV Begins”，以电视/显示为核心，并展示 DX 部门愿景；Galaxy Book 7 未确认在该场亮相。Samsung 展区 01-05 至 01-07 开放。",
+    "sources": [
+     {
+      "title": "Samsung Global Newsroom: The First Look 2027",
+      "url": "https://news.samsung.com/global/the-first-look-2027",
+      "publishedAt": "n.d. (accessed 2026-12-26)"
+     },
+     {
+      "title": "Samsung Unveils 'The First Look 2027' Teaser",
+      "url": "https://news.samsung.com/in/samsung-unveils-the-first-look-2027-teaser",
+      "publishedAt": "n.d. (accessed 2026-12-26)"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-05",
+    "time": "10:00 PT",
+    "event": "AMD CES 2027 新闻发布会主题演讲",
+    "speaker": "Jack Huynh（AMD 计算与图形事业部高级副总裁兼总经理）",
+    "note": "AMD 官方页面列明直播；主题涵盖 Client、Gaming、Physical AI、Data Center、Automotive。Ryzen AI 500 / Medusa Point 为媒体预期，AMD 尚未公布零售型号。",
+    "sources": [
+     {
+      "title": "AMD at CES 2027（官方活动页）",
+      "url": "https://www.amd.com/en/corporate/events/ces.html",
+      "publishedAt": "n.d. (accessed 2026-12-26)"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-05",
+    "time": "15:00–17:30 PT",
+    "event": "Intel Global Flagship Event",
+    "location": "The Venetian, 4th Floor Delfino Ballroom",
+    "note": "仅限受邀、Intel.com/CES 公开直播。Intel 仅称“look at the future of silicon”，媒体普遍预期公布 Core Ultra Series 4 / Nova Lake 细节。",
+    "sources": [
+     {
+      "title": "Intel at CES 2027（媒体通告）",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.html",
+      "publishedAt": "2026-12-01 (approx.)"
+     },
+     {
+      "title": "Intel confirms “Global Flagship Event” at CES 2027 — OC3D",
+      "url": "https://overclock3d.net/news/cpu_mainboard/intel-confirms-global-flagship-event-at-ces-2027/",
+      "publishedAt": "2026-12-01"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-05",
+    "time": "15:00 PT",
+    "event": "ASUS “Ubiquitous AI. Incredible Possibilities” 虚拟发布会",
+    "note": "ASUS 官方称将展示 AI 笔记本、台式机、迷你主机、工作站与 Zenni Agent；覆盖 AMD、Intel、NVIDIA、Qualcomm 四大平台。ASUS & ROG Media Showroom 位于 The Venetian Expo Level 3 San Polo 3405/3505/3506，01-05 10:00–17:30、01-06 至 01-08 09:00–17:30 开放。",
+    "sources": [
+     {
+      "title": "ASUS to Showcase Its Vision for an Agentic AI Future at CES 2027",
+      "url": "https://press.asus.com/news/press-releases/asus-agentic-ai-ecosystem-zenni-agent-ces-2027/",
+      "publishedAt": "2026-12-14"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-05",
+    "time": "16:00 PT",
+    "event": "GIGABYTE “Agentic in Action” 线上活动",
+    "note": "Gigabyte 将公布新 AORUS Master（Intel Nova Lake 版与下一代 AMD Ryzen AI 版）详情。",
+    "sources": [
+     {
+      "title": "GIGABYTE Teases an AMD Ryzen Version of Its Next AORUS Master Laptop — TechPowerUp",
+      "url": "https://www.techpowerup.com/356088/gigabyte-teases-an-amd-ryzen-version-of-its-next-aorus-master-laptop",
+      "publishedAt": "2026-12-24"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-05",
+    "time": "18:30–19:45 PT",
+    "event": "Waymo Keynote",
+    "location": "The Venetian, Level 5, Palazzo Ballroom",
+    "speaker": "Tekedra Mawakana（Waymo 联合 CEO）",
+    "note": "CES 官方主题演讲。"
+   },
+   {
+    "date": "2027-01-05",
+    "time": "19:00 PT",
+    "event": "ROG “Explore the ROG Lab” 虚拟发布会",
+    "note": "ROG Zephyrus 新阵容、下一代显卡与电源方案、ROG Swift OLED 显示器、XR 与游戏外设；YouTube 全球直播。",
+    "sources": [
+     {
+      "title": "ASUS Republic of Gamers Announces Explore the ROG Lab Virtual Launch Event for CES 2027",
+      "url": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027",
+      "publishedAt": "2026-12-14"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-06",
+    "time": "08:30–10:00 PT",
+    "event": "CTA State of the Industry Address + Warner Music Group Keynote",
+    "location": "The Venetian, Level 5, Palazzo Ballroom",
+    "speaker": "Robert Kyncl（Warner Music Group CEO）等"
+   },
+   {
+    "date": "2027-01-06",
+    "time": "10:00 PT",
+    "event": "CES 2027 展馆正式开放"
+   },
+   {
+    "date": "2027-01-06",
+    "time": "10:40–11:05 PT",
+    "event": "Qualcomm CES Foundry Keynote: What Happens When Everything Becomes Intelligent?",
+    "location": "Fontainebleau, Level 4, Azure Ballroom, Breakthrough Stage",
+    "speaker": "Cristiano Amon（Qualcomm 总裁兼 CEO），与 Bloomberg 的 Ed Ludlow 对谈",
+    "note": "CES 官方日程；主题为 AI 如何改变计算、设备与物理世界。"
+   },
+   {
+    "date": "2027-01-06",
+    "time": "17:00–18:30 PT",
+    "event": "Lenovo Tech World @ CES",
+    "location": "Sphere, Las Vegas",
+    "speaker": "杨元庆（Lenovo 董事长兼 CEO）及 AI 领域嘉宾",
+    "note": "需单独购票；主题 Human + AI / Hybrid AI。AMD CEO 苏姿丰、Intel CEO 陈立武据韩国媒体报道将出席。",
+    "sources": [
+     {
+      "title": "Lenovo Takes CES 2027 Keynote to New Heights with Immersive Experience at Sphere — CTA",
+      "url": "https://www.ces.tech/press-releases/lenovo-takes-ces-2027-keynote-to-new-heights-with-immersive-experience-at-sphere",
+      "publishedAt": "2026-10-07"
+     },
+     {
+      "title": "젠슨 황·리사 수·립부 탄 美 라스베이거스 집결… CES 2027서 AI 반도체 패권 경쟁 — Chosun Biz",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/24/XAKB546TYZH7ZDCCD5XAI2JXJQ/",
+      "publishedAt": "2026-12-24"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-07",
+    "time": "10:00–10:40 PT",
+    "event": "C Space Keynote: Take-Two Interactive",
+    "location": "ARIA, Level 2, Mariposa 5",
+    "speaker": "Strauss Zelnick（Take-Two 董事长兼 CEO）、Geoff Keighley"
+   },
+   {
+    "date": "2027-01-05 至 2027-01-09",
+    "time": "全天",
+    "event": "NVIDIA at CES 2027（展区/议程，非官方主题演讲）",
+    "note": "NVIDIA 官方 CES 页面（1 月 5–9 日）将 RTX Spark、GeForce RTX、AI 工作站、机器人与自动驾驶列为展示重点；NVIDIA 未出现在 CES 官方 Keynote 名单中，是否有新品发布会未确认。",
+    "sources": [
+     {
+      "title": "NVIDIA at CES 2027（官方活动页）",
+      "url": "https://www.nvidia.com/en-us/events/ces/",
+      "publishedAt": "n.d. (accessed 2026-12-26)"
+     },
+     {
+      "title": "CES 2027: What to expect from the world's biggest tech expo? — Android Authority",
+      "url": "https://www.androidauthority.com/ces-2027-what-to-expect-3748244/",
+      "publishedAt": "2026-12-21"
+     }
+    ]
+   }
+  ],
+  "scheduleCards": [
+   {
+    "id": "media-day",
+    "date": "01.04",
+    "weekday": "周一",
+    "title": "媒体日：趋势与展前预览",
+    "desc": "CTA Tech Trends 15:00 PT；CES Unveiled 16:00–19:00 PT；三星 The First Look 19:00 PT。",
+    "beijing": "北京时间 1 月 5 日 07:00 起",
+    "tag": "MEDIA DAY 01",
+    "start": "2027-01-04",
+    "end": "2027-01-04"
+   },
+   {
+    "id": "keynote-day",
+    "date": "01.05",
+    "weekday": "周二",
+    "title": "芯片双雄登场",
+    "desc": "AMD 10:00 PT；Intel 15:00–17:30 PT；ASUS 15:00 PT；GIGABYTE 16:00 PT；ROG 19:00 PT。",
+    "beijing": "北京时间 1 月 6 日 02:00 起",
+    "tag": "KEYNOTE DAY",
+    "start": "2027-01-05",
+    "end": "2027-01-05"
+   },
+   {
+    "id": "opening-day",
+    "date": "01.06",
+    "weekday": "周三",
+    "title": "展馆开门，Lenovo 登 Sphere",
+    "desc": "展馆 10:00 PT 开放；Qualcomm 10:40 PT；Lenovo Tech World 17:00 PT。",
+    "beijing": "北京时间 1 月 7 日 02:00 开展",
+    "tag": "SHOW OPENS",
+    "start": "2027-01-06",
+    "end": "2027-01-06"
+   },
+   {
+    "id": "show-days",
+    "date": "01.07–09",
+    "weekday": "周四至周六",
+    "title": "现场体验与跟进",
+    "desc": "GMKtec 1 月 7 日发布会；新品上手、价格与上市信息在这三天集中释放。",
+    "beijing": "北京时间 1 月 8–10 日",
+    "tag": "SHOW DAYS",
+    "start": "2027-01-07",
+    "end": "2027-01-09"
+   }
+  ],
+  "sources": [
+   {
+    "title": "CTA Announces Expanded Official CES 2027 Media Days Schedule",
+    "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule",
+    "publishedAt": "2026-11-17"
+   },
+   {
+    "title": "CES 2027 Keynotes（官方日程）",
+    "url": "https://www.ces.tech/attend/keynotes/",
+    "publishedAt": "n.d. (accessed 2026-12-26)"
+   },
+   {
+    "title": "Lenovo Takes CES 2027 Keynote to New Heights with Immersive Experience at Sphere",
+    "url": "https://www.ces.tech/press-releases/lenovo-takes-ces-2027-keynote-to-new-heights-with-immersive-experience-at-sphere",
+    "publishedAt": "2026-10-07"
+   },
+   {
+    "title": "Exhibit at CES 2027（官方日期页）",
+    "url": "https://exhibit.ces.tech/exhibit2027/",
+    "publishedAt": "n.d. (accessed 2026-12-26)"
+   },
+   {
+    "title": "CES 2027: What to expect from the world's biggest tech expo? — Android Authority",
+    "url": "https://www.androidauthority.com/ces-2027-what-to-expect-3748244/",
+    "publishedAt": "2026-12-21"
+   }
+  ]
+ },
+ "signals": [
+  {
+   "id": "signal-on-device",
+   "num": "01",
+   "tag": "端侧智能体",
+   "color": "#c9ff45",
+   "title": "算力重心，正在回到桌面与掌边",
+   "body": "HP 提前披露 Nova Lake 移动 NPU 最高 70 TOPS；ZBook Ultra G3a 14 把统一内存推到 192GB，RTX Spark 与两台 128GB 迷你主机紧随其后。2027 的 PC 叙事，正从“TOPS 数字”转向“本地能跑多大的智能体”。",
+   "meta": "端侧 AI · 统一内存 · Agentic PC",
+   "link": "#/product/intel-core-ultra-series-4-nova-lake",
+   "linkLabel": "查看 Nova Lake",
+   "source": "HP · NVIDIA · Qualcomm · GMKtec / Minisforum",
+   "sources": [
+    {
+     "title": "HP EliteBook X G3i: 70 TOPS NPU — Notebookcheck",
+     "url": "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html"
+    },
+    {
+     "title": "NVIDIA RTX Spark — NVIDIA",
+     "url": "https://www.nvidia.com/en-us/geforce/news/gfecnt/20266/computex-2026-nvidia-geforce-rtx-announcements/"
+    },
+    {
+     "title": "GMKtec NEO-X3 — IT之家",
+     "url": "https://it.ithome.com/archiver/1/046/675.htm"
+    }
+   ]
+  },
+  {
+   "id": "signal-platform-gap",
+   "num": "02",
+   "tag": "购买时机",
+   "color": "#6d8cff",
+   "title": "平台换代在即，但 CES 不是开卖日",
+   "body": "Nova Lake 的完整细节要等 Intel 1 月 5 日发布会，零售节奏仍可能晚于 CES；AMD 只确认了发布会，Ryzen AI 500 的名字都还没官宣。刚需装机看现在的 AM5 / LGA1851，想等新平台，先看清“发布”和“买到”之间的时差。",
+   "meta": "Nova Lake · Ryzen AI 500 · 购买建议",
+   "link": "#/build",
+   "linkLabel": "先用在售件配一台",
+   "source": "Intel · AMD · TechPowerUp",
+   "sources": [
+    {
+     "title": "Intel Global Flagship Event — OC3D",
+     "url": "https://overclock3d.net/news/cpu_mainboard/intel-confirms-global-flagship-event-at-ces-2027/"
+    },
+    {
+     "title": "Nova Lake-S 发布时点 — TechPowerUp",
+     "url": "https://www.techpowerup.com/355494/intel-reportedly-launching-all-single-tile-nova-lake-s-chips-on-the-same-day"
+    }
+   ]
+  },
+  {
+   "id": "signal-memory",
+   "num": "03",
+   "tag": "预算变量",
+   "color": "#ff9159",
+   "title": "内存危机，正在改写整机预算",
+   "body": "32GB DDR5-6000 套装从年初约 480 元涨到 12 月约 2,900 元，本站参考价锚点为 ¥3,299；64GB 套装接近 ¥6,000。2027 年装机的第一件事，不再是选显卡，而是先决定 32GB 还是 64GB，再反推 CPU 与 GPU。",
+   "meta": "DDR5 · 2026-12 行情 · 预算重排",
+   "link": "#/news/dram-price-crisis",
+   "linkLabel": "读内存行情分析",
+   "source": "快科技 · IT168 · 大河网",
+   "sources": [
+    {
+     "title": "32GB 内存从 480 元涨到 2900 元 — 网易/快科技",
+     "url": "https://www.163.com/dy/article/LDNJFE0V0511CPVM.html"
+    },
+    {
+     "title": "2026 年 12 月装机：先算内存和固态 — IT168",
+     "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "CES 官方 / CTA",
+   "note": "展期、媒体日、主题演讲与日程",
+   "url": "https://www.ces.tech/"
+  },
+  {
+   "name": "HP Newsroom",
+   "note": "EliteBook / ZBook / ElitePad 2027 阵容",
+   "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-brings-trusted-ai-to-work-with-connected-intelligence.html"
+  },
+  {
+   "name": "Intel Newsroom",
+   "note": "CES 2027 媒体通告与 Core Ultra 预告",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.html"
+  },
+  {
+   "name": "AMD at CES 2027",
+   "note": "发布会时间、主讲人与直播",
+   "url": "https://www.amd.com/en/corporate/events/ces.html"
+  },
+  {
+   "name": "ASUS Pressroom",
+   "note": "ROG Zephyrus、ROG OLED 显示器",
+   "url": "https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027/"
+  },
+  {
+   "name": "Samsung Newsroom",
+   "note": "The First Look 2027",
+   "url": "https://news.samsung.com/global/the-first-look-2027"
+  },
+  {
+   "name": "NVIDIA",
+   "note": "RTX Spark 与 CES 2027 活动页",
+   "url": "https://www.nvidia.com/en-us/events/ces/"
+  },
+  {
+   "name": "Qualcomm",
+   "note": "Snapdragon X2 与 CES 2027",
+   "url": "https://www.qualcomm.com/company/events/ces"
+  },
+  {
+   "name": "Notebookcheck",
+   "note": "HP / LG / 游戏本实机与规格核验",
+   "url": "https://www.notebookcheck.net/"
+  },
+  {
+   "name": "TechPowerUp",
+   "note": "平台、存储、主板与行业线索",
+   "url": "https://www.techpowerup.com/"
+  },
+  {
+   "name": "IT之家",
+   "note": "中文 CES 线索与国内显示/迷你主机动态",
+   "url": "https://www.ithome.com/"
+  },
+  {
+   "name": "Tom's Hardware",
+   "note": "装机、评测与硬件新闻",
+   "url": "https://www.tomshardware.com/"
+  }
+ ],
+ "feeds": [
+  {
+   "id": "techpowerup",
+   "name": "TechPowerUp News",
+   "url": "https://www.techpowerup.com/rss/news",
+   "siteUrl": "https://www.techpowerup.com/",
+   "language": "en",
+   "weight": 5
+  },
+  {
+   "id": "toms-hardware",
+   "name": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/feeds/all",
+   "siteUrl": "https://www.tomshardware.com/",
+   "language": "en",
+   "weight": 4
+  },
+  {
+   "id": "guru3d",
+   "name": "Guru3D",
+   "url": "https://www.guru3d.com/rss.xml",
+   "siteUrl": "https://www.guru3d.com/",
+   "language": "en",
+   "weight": 3
+  },
+  {
+   "id": "windowscentral",
+   "name": "Windows Central",
+   "url": "https://www.windowscentral.com/feed",
+   "siteUrl": "https://www.windowscentral.com/",
+   "language": "en",
+   "weight": 3
+  },
+  {
+   "id": "techradar",
+   "name": "TechRadar",
+   "url": "https://www.techradar.com/feeds.xml",
+   "siteUrl": "https://www.techradar.com/",
+   "language": "en",
+   "weight": 4
+  },
+  {
+   "id": "kitguru",
+   "name": "KitGuru",
+   "url": "https://www.kitguru.net/feed/",
+   "siteUrl": "https://www.kitguru.net/",
+   "language": "en",
+   "weight": 3
+  },
+  {
+   "id": "tweaktown",
+   "name": "TweakTown",
+   "url": "https://www.tweaktown.com/feeds/news.xml",
+   "siteUrl": "https://www.tweaktown.com/",
+   "language": "en",
+   "weight": 3
+  },
+  {
+   "id": "the-verge",
+   "name": "The Verge",
+   "url": "https://www.theverge.com/rss/index.xml",
+   "siteUrl": "https://www.theverge.com/",
+   "language": "en",
+   "weight": 2
+  },
+  {
+   "id": "phoronix",
+   "name": "Phoronix",
+   "url": "https://www.phoronix.com/rss.php",
+   "siteUrl": "https://www.phoronix.com/",
+   "language": "en",
+   "weight": 2
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "url": "https://www.ithome.com/rss/",
+   "siteUrl": "https://www.ithome.com/",
+   "language": "zh-CN",
+   "weight": 5
+  },
+  {
+   "id": "expreview",
+   "name": "超能网",
+   "url": "https://www.expreview.com/rss.php",
+   "siteUrl": "https://www.expreview.com/",
+   "language": "zh-CN",
+   "weight": 4
+  }
+ ],
+ "faq": [
+  {
+   "q": "为什么很多 CES 2027 产品还没有价格？",
+   "a": "截至 2026-12-26，CES 2027 尚未开幕，多数整机只做了展前预告或发布，厂商尚未公布官方人民币定价。本站绝不会用估算冒充官方价；能做的，是把“尚未公布”、海外参考价、来源和置信度都写清楚。能在国内买到的在售参考件，则在模拟选装里标为 2026-12 估算价。"
+  },
+  {
+   "q": "新闻真的每 2 小时更新吗？",
+   "a": "GitHub Actions 计划每 2 小时（UTC 奇数小时第 23 分）抓取 11 个中英文电脑科技 RSS/Atom 源，自动筛选、翻译、去重并写入新闻数据，再部署到 GitHub Pages。GitHub 的定时任务可能延迟数分钟；如遇源站故障，会保留上一次成功的数据。产品库的规格与价格由编辑人工核验，快讯不会自动改写产品参数。"
+  },
+  {
+   "q": "“可点亮”是不是保证装好一定能开机？",
+   "a": "不是。模拟器校验的是最关键的硬兼容项：CPU 插槽、内存类型、主板板型、显卡限长、散热限高与扣具、电源功率与供电接口、机箱与电源尺寸等。它不替代 BIOS 版本、背线空间、显卡厚度/越肩、电源线材数量与个体装配差异的人工复核。请把结果当作一份可解释的装机检查清单。"
+  },
+  {
+   "q": "性能指数和 FPS 是实测吗？",
+   "a": "不是。游戏/创作指数是本站基于公开规格与相对定位建立的 0–100 内部指数；FPS 是根据 GPU 相对指数与目标分辨率计算的区间中值估算，并施加 CPU 上限。它们用于横向比较，误差可能达到 ±10 分，FPS 误差更大。每个部件页都给出了口径与来源；厂商 TOPS 数字也不可直接跨架构对比。"
+  },
+  {
+   "q": "AI 助手接入的是什么？会泄露我的问题吗？",
+   "a": "默认在浏览器内检索本站产品、新闻、配件与口径资料，直接生成带引用的回答，不发送问题到任何服务器。开启“联网增强”后，问题和精选的站内上下文才会发送到第三方在线模型（DeepSeek 或备用模型）润色；也可以关闭联网，只使用本地检索。请不要在对话里输入个人敏感信息。"
+  },
+  {
+   "q": "这是 CES 官方或 NVIDIA / DeepSeek 的网站吗？",
+   "a": "不是。本站是独立编辑的展前情报项目，与 CTA、CES、NVIDIA、AMD、Intel、DeepSeek 或任何厂商均无隶属、赞助或背书关系。视觉语言参考了消费电子与 AI 产品的暗色编辑风格，但所有概念插画与界面均为原创，不构成官方产品图。"
+  },
+  {
+   "q": "为什么没有 Acer、MSI 的整机？",
+   "a": "截至 2026-12-26，Acer 与 MSI 的 CES 2027 整机信息尚无可核实的一手发布；MSI 的预热集中在 Z990 等主板组件线。本站选择宁缺毋滥，不把常规猜测写成新品。后续如出现可靠官方信息，会补入产品库与新闻流。"
+  }
+ ],
+ "update": {
+  "cron": "23 */2 * * *",
+  "cronUtc": true,
+  "beijing": "每 2 小时的第 23 分（UTC 奇数小时）→ 北京时间 09:23 / 11:23 / 13:23 …",
+  "note": "GitHub Actions 的 schedule 为最佳努力触发，可能延迟数分钟；源站限流或故障时会跳过并在下一次重试。产品库规格与价格需人工核验，不随快讯自动改写。",
+  "workflowUrl": "https://github.com/wangchenming725/ces-2027-compute/actions/workflows/update.yml"
+ },
+ "method": {
+  "dataCutoff": "2026-12-26",
+  "dataCutoffLocal": "2026-12-26T11:35:00+08:00",
+  "editorialLine": "已确认的发布 / 官方预热 / 可靠报道 / 传闻，四种状态严格分开。",
+  "pricePolicy": "整机：只录入有来源的价格；人民币官方价未公布时显示“待公布”，不换算、不估算。选装件：2026-12 中国大陆含税估算参考，非官方定价，波动可能达 ±10–30%。",
+  "performancePolicy": "整机性能只引用厂商口径并明确标注；模拟选装的指数、FPS 与功耗为本站估算，不是实测。",
+  "artPolicy": "示意图为本站编辑的概念插画，不是官方产品图。",
+  "linkPolicy": "所有事实尽量链接到一手来源或一级媒体；传闻与报道独立标注。",
+  "updatePolicy": "快讯每 2 小时自动更新；产品库人工核验；不自动把快讯里未经确认的数字写成产品规格。"
+ },
+ "ai": {
+  "intro": "前沿助手默认在浏览器内检索本站数据，不需要服务器或 API Key；可开启联网增强，把问题和精选上下文交给在线模型润色。",
+  "architecture": [
+   "本地检索：对 28 个 CES 2027 产品/平台、20+ 条新闻与 31 个在售参考件做关键词与意图打分。",
+   "本地回答：按“产品/价格/对比/选装/最新/日程”等意图生成结构化答案，附站内链接与来源。",
+   "联网增强：开启开关后，尝试调用 DeepSeek（Puter.js）或备用在线模型；失败时自动回退到本地检索，不会让问题悬空。",
+   "可选 BYOK：在联网增强中可使用用户自己的 DeepSeek API Key（仅保存在当前浏览器），直连官方 OpenAI 兼容接口。"
+  ],
+  "privacy": "本地模式不发出任何问题内容。联网增强会把问题与检索到的站内资料发送给所选第三方模型提供商；不要输入敏感个人信息。",
+  "limits": "AI 可能误解问题或遗漏信息；涉及价格、规格与兼容性时，请以标注的来源和人工复核为准。"
+ },
+ "questions": [
+  "HP EliteBook X G3i 的 NPU 是多少？",
+  "Nova Lake 什么时候能买到？",
+  "2K 游戏机怎么配？预算 1.5 万够吗？",
+  "32GB 内存为什么这么贵？",
+  "CES 2027 有哪些 OLED 显示器？",
+  "RTX Spark 和锐龙 AI Max 有什么区别？"
+ ],
+ "builder": {
+  "priceDisclaimer": "价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动；不含运费、装机服务、操作系统与延保。",
+  "inspiredBy": "方案基于 research/components.json 的 2026-12 价格锚点与公开规格；并非实时电商报价。"
+ }
+}

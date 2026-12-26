@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="Lenovo Legion Go Gen 2（8.8 英寸 Intel 版） 概念示意图">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c121a"/><stop offset=".55" stop-color="#080c11"/><stop offset="1" stop-color="#070a0e"/></linearGradient>
+  <radialGradient id="glow" cx=".52" cy=".46" r=".62"><stop offset="0" stop-color="#9b8cff" stop-opacity=".42"/><stop offset=".42" stop-color="#9b8cff" stop-opacity=".13"/><stop offset="1" stop-color="#9b8cff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx=".5" cy=".5" r=".55"><stop offset="0" stop-color="#bcb1ff" stop-opacity=".28"/><stop offset="1" stop-color="#bcb1ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3c4858"/><stop offset=".28" stop-color="#1d2632"/><stop offset=".62" stop-color="#0e141c"/><stop offset="1" stop-color="#222c38"/></linearGradient>
+  <linearGradient id="metal2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c3744"/><stop offset=".5" stop-color="#10161e"/><stop offset="1" stop-color="#28323f"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07131d"/><stop offset=".55" stop-color="#081019"/><stop offset="1" stop-color="#04080d"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b8cff" stop-opacity="0"/><stop offset=".35" stop-color="#9b8cff" stop-opacity=".8"/><stop offset=".7" stop-color="#bcb1ff" stop-opacity=".6"/><stop offset="1" stop-color="#bcb1ff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bcb1ff"/><stop offset="1" stop-color="#9b8cff"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04" stroke-width="1"/></pattern>
+  <pattern id="keys" width="18" height="9" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="14" height="6" rx="1.5" fill="#ffffff" fill-opacity=".14"/></pattern>
+  <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#9b8cff" fill-opacity=".32"/></pattern>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1h4" stroke="#000" stroke-opacity=".25"/></pattern>
+  <clipPath id="scr"><polygon points="-173,-146 173,-146 193,60 -193,60"/></clipPath>
+  <clipPath id="scrFlat"><rect x="-160" y="-100" width="320" height="190" rx="5"/></clipPath>
+</defs>
+<rect width="800" height="560" fill="url(#bg)"/>
+<rect width="800" height="560" fill="url(#grid)"/>
+<circle cx="420" cy="270" r="330" fill="url(#glow)"/>
+<circle cx="670" cy="430" r="220" fill="url(#glow2)" opacity=".55"/>
+<path d="M0 0h800v3H0z" fill="url(#edge)"/>
+<g opacity=".5"><rect x="782" y="0" width="18" height="560" fill="url(#dots)"/></g>
+<g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1"><path d="M30 42h18M30 42v18"/><path d="M770 518h-18M770 518v-18"/></g><g transform="translate(400 277) rotate(-5)">
+  <ellipse cx="0" cy="146" rx="280" ry="22" fill="#000" opacity=".55"/>
+  <rect x="-318" y="-105" width="636" height="214" rx="82" fill="url(#metal)" stroke="#fff" stroke-opacity=".2" stroke-width="1.2"/>
+  <rect x="-288" y="-88" width="576" height="180" rx="60" fill="#0c141d" stroke="#fff" stroke-opacity=".12"/>
+  <rect x="-166" y="-94" width="332" height="192" rx="10" fill="#04080c" stroke="#fff" stroke-opacity=".14"/>
+  <g clip-path="url(#scrFlat)">
+    <rect x="-160" y="-94" width="320" height="190" rx="5" fill="#07111a"/>
+    <circle cx="70" cy="-10" r="125" fill="url(#glow)" opacity=".85"/>
+    <text x="-140" y="-64" font-family="Bahnschrift, Arial" font-size="9" fill="#7f8c99" letter-spacing="1.5">HANDHELD / 2027</text>
+    <text x="-140" y="-26" font-family="Bahnschrift, Arial" font-size="35" font-weight="700" fill="#f5f8fa">8.8</text>
+    <text x="-140" y="0" font-family="Bahnschrift, Arial" font-size="20" font-weight="700" fill="#9b8cff">OLED</text>
+    <g transform="translate(-140 32)"><rect width="122" height="21" rx="10" fill="#9b8cff" fill-opacity=".12" stroke="#9b8cff" stroke-opacity=".38"/><text x="10" y="14" font-family="Bahnschrift, Arial" font-size="8" fill="#beb4ff">ARC G3 EXTREME?</text></g>
+    <g stroke="#fff" stroke-opacity=".16"><path d="M-140 72h90M-140 84h62"/></g>
+    <rect x="-160" y="-94" width="320" height="190" fill="url(#scan)" opacity=".24"/>
+  </g>
+  <g transform="translate(-252 0)">
+    <circle cx="0" cy="-30" r="27" fill="#101820" stroke="#fff" stroke-opacity=".2"/><path d="M-7 -30h14M0 -37v14" stroke="#9b8cff" stroke-width="2.3" stroke-linecap="round"/>
+    <circle cx="0" cy="34" r="23" fill="#0b1118" stroke="#fff" stroke-opacity=".16"/>
+    <circle cx="24" cy="-62" r="8" fill="#9b8cff" fill-opacity=".3" stroke="#9b8cff" stroke-opacity=".7"/>
+    <circle cx="-26" cy="76" r="6" fill="#fff" fill-opacity=".25"/>
+  </g>
+  <g transform="translate(252 0)">
+    <circle cx="0" cy="-30" r="27" fill="#101820" stroke="#fff" stroke-opacity=".2"/><text x="0" y="-25" text-anchor="middle" font-family="Bahnschrift, Arial" font-size="8" fill="#9b8cff" letter-spacing=".8">A</text>
+    <circle cx="0" cy="34" r="23" fill="#0b1118" stroke="#fff" stroke-opacity=".16"/>
+    <circle cx="-24" cy="-62" r="8" fill="#fff" fill-opacity=".22"/>
+    <circle cx="26" cy="76" r="6" fill="#9b8cff" fill-opacity=".35"/>
+  </g>
+  <rect x="-100" y="-116" width="100" height="4" rx="2" fill="#9b8cff" fill-opacity=".75"/>
+</g>
+<g font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" fill="#eef3f7">
+  <text x="34" y="38" font-size="9.5" letter-spacing="2.2" fill="#9ba7b4">CES 2027 / COMPUTE FRONTIER</text>
+  <text x="766" y="38" text-anchor="end" font-size="8" letter-spacing="1.5" fill="#6e7a86">EDITORIAL CONCEPT / NOT OFFICIAL</text>
+  <text x="34" y="512" font-size="22" font-weight="700" letter-spacing=".3">LEGION GO GEN 2</text>
+  <text x="35" y="531" font-size="8.5" letter-spacing="1.7" fill="#9b8cff">ARC G3 EXTREME?</text>
+  <text x="766" y="512" text-anchor="end" font-size="8.5" letter-spacing="1.6" fill="#6e7a86">CONCEPT 13 / 28</text>
+  <text x="766" y="530" text-anchor="end" font-size="8" letter-spacing="1.3" fill="#4d5965">800 × 560 / SVG</text>
+</g>
+</svg>
