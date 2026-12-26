@@ -1,0 +1,105 @@
+import { connect } from './cdp-helper.mjs';
+import path from 'node:path';
+const BASE = 'https://wangchenming725.github.io/ces-2027-compute/';
+const c = await connect();
+const fails = [];
+const ok = (cond, msg) => { if (!cond) { fails.push(msg); console.log('FAIL', msg); } };
+try {
+  await c.setViewport(1440, 1000, false);
+  await c.goto(BASE, '.hero');
+  await c.waitFor('document.getElementById("cdDays") && document.getElementById("cdDays").textContent !== "--"');
+  const home = await c.evaluate(`({title: document.title, cards: document.querySelectorAll('.product-card').length, news: document.querySelectorAll('.news-row').length, stats: [...document.querySelectorAll('.stat-value')].map(e=>e.innerText.replace(/\\n/g,' ')), undefinedText: /undefined|NaN/.test(document.body.innerText), heroOverflow: document.querySelector('.hero h1').scrollWidth > document.querySelector('.hero h1').clientWidth})`);
+  console.log('ONLINE HOME', JSON.stringify(home));
+  ok(home.title.includes('CES 2027'), 'title');
+  ok(home.cards === 5 && home.news === 5, 'home sections');
+  ok(!home.undefinedText, 'no undefined/NaN');
+  ok(!home.heroOverflow, 'hero overflow');
+  await c.screenshot(path.resolve('shots/live-home.png'));
+
+  await c.click('#searchOpen');
+  await c.type('#searchInput', 'Nova Lake');
+  await c.waitFor('.search-result');
+  const s = await c.evaluate(`({count: document.querySelectorAll('.search-result').length, first: document.querySelector('.search-result .sr-title').innerText})`);
+  console.log('ONLINE SEARCH', JSON.stringify(s));
+  ok(s.count > 0 && /Nova Lake/.test(s.first), 'search first result Nova Lake');
+  await c.evaluate(`document.getElementById('searchInput').dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}))`);
+  await c.waitFor('.detail-hero');
+  const d = await c.evaluate(`({hash: location.hash, h1: document.querySelector('.detail-hero h1').innerText, price: document.querySelector('.detail-price .price').innerText})`);
+  console.log('ONLINE DETAIL', JSON.stringify(d));
+  ok(d.hash.includes('/product/intel-core-ultra-series-4-nova-lake'), 'search opened correct product');
+  ok(d.price.includes('待公布'), 'price pending');
+
+  await c.goto(BASE + '#/products', '#productResults .product-card');
+  const p = await c.evaluate(`({cards: document.querySelectorAll('#productResults .product-card').length, count: document.getElementById('productCount').innerText})`);
+  console.log('ONLINE PRODUCTS', JSON.stringify(p));
+  ok(p.cards === 28, 'products 28');
+  await c.click('[data-filter-group="gaming"]');
+  const p2 = await c.evaluate(`({cards: document.querySelectorAll('#productResults .product-card').length})`);
+  console.log('ONLINE FILTER', JSON.stringify(p2));
+  ok(p2.cards === 5, 'gaming filter 5');
+
+  await c.goto(BASE + '#/news', '.news-feature');
+  const n = await c.evaluate(`({items: document.querySelectorAll('.news-feature,.news-item').length, auto: document.body.innerText.includes('自动快讯'), feature: document.querySelector('.news-feature h2').innerText})`);
+  console.log('ONLINE NEWS', JSON.stringify(n));
+  ok(n.items >= 8, 'news page items');
+  await c.click('[data-news-auto]');
+  const n2 = await c.evaluate(`({items: document.querySelectorAll('.news-feature,.news-item').length, feature: document.querySelector('.news-feature h2')?.innerText})`);
+  console.log('ONLINE AUTO NEWS', JSON.stringify(n2));
+  ok(n2.items > 0, 'auto news present');
+  await c.click('[data-news-reset]');
+
+  await c.goto(BASE + '#/build', '.builder-layout');
+  const b = await c.evaluate(`({total: document.querySelector('.summary-total .amount').innerText, pill: document.querySelector('.state-pill').innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), title: document.title})`);
+  console.log('ONLINE BUILD', JSON.stringify(b));
+  ok(/13,873/.test(b.total) && b.pill.includes('可点亮'), 'builder default');
+  await c.click('[data-preset="build-amd-2k-highfps"]');
+  const b2 = await c.evaluate(`({total: document.querySelector('.summary-total .amount').innerText, pill: document.querySelector('.state-pill').innerText})`);
+  console.log('ONLINE BUILD PRESET', JSON.stringify(b2));
+  ok(/26,056/.test(b2.total) && b2.pill.includes('可点亮'), 'builder AMD preset');
+  await c.screenshot(path.resolve('shots/live-builder.png'));
+
+  await c.goto(BASE + '#/article/dram-price-crisis', '.article-body');
+  const a = await c.evaluate(`({h1: document.querySelector('.article-head h1').innerText, kp: document.querySelectorAll('.article-keypoints li').length, sources: document.querySelectorAll('.article-aside .source-link').length})`);
+  console.log('ONLINE ARTICLE', JSON.stringify(a));
+  ok(a.kp === 4 && a.sources === 3, 'article content');
+
+  // AI local Q&A on the live site.
+  await c.goto(BASE, '.hero');
+  await c.click('#chatFab');
+  await c.waitFor('document.getElementById("chatPanel").classList.contains("is-open")');
+  await c.waitFor('document.querySelectorAll("#chatMessages .msg--bot").length >= 1');
+  const before = await c.evaluate(`document.querySelectorAll('#chatMessages .msg--bot').length`);
+  await c.type('#chatInput', 'HP EliteBook X G3i 的 NPU 是多少？');
+  await c.evaluate(`document.getElementById('chatForm').requestSubmit()`);
+  await c.waitFor(`document.querySelectorAll('#chatMessages .msg--bot').length > ${before}`, 12000);
+  await c.waitFor('!document.getElementById("chatSend").disabled', 12000);
+  const ai = await c.evaluate(`({last: [...document.querySelectorAll('#chatMessages .msg--bot .msg-bubble')].pop().innerText.slice(0,260), tag: [...document.querySelectorAll('#chatMessages .msg--bot .msg-status')].pop().innerText})`);
+  console.log('ONLINE AI', JSON.stringify(ai));
+  ok(/70\s*TOPS/.test(ai.last), 'AI NPU answer');
+  await c.click('#chatClose');
+
+  // Mobile overflow
+  await c.setViewport(390, 844, true);
+  for (const hash of ['#/', '#/products', '#/build', '#/news', '#/product/hp-elitebook-x-g3i', '#/about']) {
+    await c.goto(BASE + hash, '#viewRoot');
+    await c.sleep(450);
+    const o = await c.evaluate(`({overflow: document.documentElement.scrollWidth > innerWidth + 1, sw: document.documentElement.scrollWidth, iw: innerWidth})`);
+    console.log('MOBILE', hash, JSON.stringify(o));
+    ok(!o.overflow, 'mobile overflow ' + hash);
+  }
+  await c.screenshot(path.resolve('shots/live-mobile.png'));
+
+  console.log('ONLINE QA RESULT', fails.length ? 'FAIL: ' + fails.join(' | ') : 'PASS');
+  console.log('CONSOLE ERRORS', c.consoleMessages.filter((m) => ['error', 'assert'].includes(m.type)).length);
+  console.log('EXCEPTIONS', c.exceptions.length);
+  if (c.exceptions.length) console.log(c.exceptions.slice(0, 3));
+} catch (e) {
+  console.log('ONLINE QA EXCEPTION', e.message || e);
+  console.log('failures', fails);
+  console.log('console', c.consoleMessages.slice(-6));
+  console.log('exceptions', c.exceptions.slice(-5));
+  process.exitCode = 1;
+} finally {
+  c.close();
+}
+if (fails.length) process.exitCode = 1;

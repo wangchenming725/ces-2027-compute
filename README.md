@@ -80,7 +80,9 @@ python3 scripts/make-art.py
 浏览器回归测试（可选，需要本机 Chrome 以 `--remote-debugging-port=9222` 启动，并先运行本地预览）：
 
 ```bash
-node scripts/test-site.mjs
+node scripts/test-site.mjs          # 本地全流程（搜索、筛选、选装、AI、移动端…）
+node scripts/test-online.mjs       # 线上 Pages 冒烟测试
+node scripts/test-online-ai.mjs    # 线上「联网增强」路径测试
 ```
 
 ## 数据口径（重要）
@@ -136,6 +138,9 @@ node scripts/test-site.mjs
 
 - `node scripts/validate.mjs`：通过（28 产品 / 26 新闻（22 精选 + 4 自动，随抓取变化）/ 31 配件 / 5 预设；5 套预设全部“可点亮”，总价与数据一致，已知插槽冲突会被拦截）。
 - Chromium 端到端（1440×1000 与 390×844）：首页、搜索、产品筛选/搜索/重置/品牌、产品详情、加入清单、新闻分类/搜索/重置、文章、选装预设/不兼容提示/切换/产品清单/灵感组合、方法页、404、移动菜单与移动聊天均通过；0 JS 异常、0 console error；无横向溢出。
+- 线上 Pages 冒烟（`https://wangchenming725.github.io/ces-2027-compute/`）：首页、全站搜索、产品库 28 项与分类筛选、新闻/自动快讯、文章、默认与 AMD 预设（¥13,873 / ¥26,056.37）、AI 本地问答（HP EliteBook X G3i → 70 TOPS）、6 个移动端路由无横向溢出，全部通过；0 console error / 0 异常。
+- 自动更新：push 与 `workflow_dispatch` 两条路径均已实际跑通并部署成功；一次手动触发曾遇到 GitHub 侧 artifact 暂态失败，重跑后恢复，工作流已加入 rebase 容错。
+- 联网增强：不填 Key 的免费备用模型路径已在线上返回有效回答（显示“免费在线备用模型”标签）；DeepSeek 官方直连路径已实现并做错误回退，但未用真实 Key 做端到端验证。
 - 数据/算力：站点无后端、无第三方脚本、无字体文件；首屏只加载 1 个 CSS + ES modules + 4 个小 JSON；产品插画按需懒加载。构建不依赖 npm 包。
 
 ## 许可与声明
