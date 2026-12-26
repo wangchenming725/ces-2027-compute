@@ -6,6 +6,7 @@ const fails = [];
 const ok = (cond, msg) => { if (!cond) { fails.push(msg); console.log('FAIL', msg); } };
 try {
   await c.setViewport(1440, 1000, false);
+  await c.send('Storage.clearDataForOrigin', { origin: 'https://wangchenming725.github.io', storageTypes: 'all' });
   await c.goto(BASE, '.hero');
   await c.waitFor('document.getElementById("cdDays") && document.getElementById("cdDays").textContent !== "--"');
   const home = await c.evaluate(`({title: document.title, cards: document.querySelectorAll('.product-card').length, news: document.querySelectorAll('.news-row').length, stats: [...document.querySelectorAll('.stat-value')].map(e=>e.innerText.replace(/\\n/g,' ')), undefinedText: /undefined|NaN/.test(document.body.innerText), heroOverflow: document.querySelector('.hero h1').scrollWidth > document.querySelector('.hero h1').clientWidth})`);
