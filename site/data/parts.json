@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T12:02:55+08:00",
+ "asOf": "2026-12-26T12:44:30+08:00",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "currency": "CNY",
  "priceDisclaimer": "价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动",
@@ -135,6 +135,627 @@
  ],
  "parts": {
   "cpu": [
+   {
+    "id": "cpu-amd-ryzen9-9950x3d2",
+    "name": "AMD Ryzen 9 9950X3D2",
+    "shortName": "Ryzen 9 9950X3D2",
+    "brand": "AMD",
+    "group": "cpu",
+    "priceCny": 6999,
+    "priceRangeCny": [
+     6999,
+     6999
+    ],
+    "priceConfidence": "high",
+    "priceNote": "2026-04-22 国内正式发售价 ¥6,999（超能网/IT之家；海外 MSRP 899 美元）；截至 2026-12 仍为该级别参考价。价格为中国市场参考，非实时报价。",
+    "summary": "16C/32T · 最高 5.6GHz · AM5",
+    "perfTag": "游戏 100 · 生产力 96",
+    "status": "current",
+    "specs": {
+     "cores": "16C/32T",
+     "threads": 32,
+     "baseClockGhz": 4.3,
+     "boostClockGhz": 5.6,
+     "cacheTotalMb": 192,
+     "tdpW": 200,
+     "socket": "AM5",
+     "memorySupport": "DDR5-5600 官方 / 6000 甜点",
+     "pcie": "PCIe 5.0",
+     "integratedGraphics": "Radeon Graphics（2CU，可点亮/硬解，不适合游戏）",
+     "npuTops": 0,
+     "coolerIncluded": false,
+     "launch": "2026-04-22"
+    },
+    "specRows": [
+     {
+      "label": "核心 / 线程",
+      "value": "16C/32T"
+     },
+     {
+      "label": "线程数",
+      "value": "32"
+     },
+     {
+      "label": "基础频率",
+      "value": "4.3 GHz"
+     },
+     {
+      "label": "最高频率",
+      "value": "5.6 GHz"
+     },
+     {
+      "label": "cacheTotalMb",
+      "value": "192 mm"
+     },
+     {
+      "label": "功耗",
+      "value": "200 W"
+     },
+     {
+      "label": "插槽",
+      "value": "AM5"
+     },
+     {
+      "label": "内存支持",
+      "value": "DDR5-5600 官方 / 6000 甜点"
+     },
+     {
+      "label": "PCIe",
+      "value": "PCIe 5.0"
+     },
+     {
+      "label": "核显",
+      "value": "Radeon Graphics（2CU，可点亮/硬解，不适合游戏）"
+     },
+     {
+      "label": "NPU 算力",
+      "value": "0"
+     },
+     {
+      "label": "上市时间",
+      "value": "2026-04-22"
+     }
+    ],
+    "compat": {
+     "socket": "AM5",
+     "memoryType": "DDR5",
+     "motherboardChipsets": [
+      "X870E",
+      "X870",
+      "B850",
+      "B650",
+      "A620"
+     ],
+     "tdp": 200,
+     "coolerRequired": true,
+     "recommendedCoolerTdpW": 200,
+     "recommendedPsuWatts": 650,
+     "pcieGen": 5,
+     "note": "AM5 与 B850 / X870 等主板匹配；AM5 官方支持周期据 IT168 引述延长至 2029 年。高功耗型号建议 360 水冷或高端双塔，并确认机箱限高。"
+    },
+    "metrics": {
+     "gaming1080p": 100,
+     "gaming1440p": 100,
+     "productivity": 96,
+     "npuTops": 0
+    },
+    "score": 99,
+    "perfNote": "16 核 + 192MB 双 CCD 3D V-Cache；游戏参照 9800X3D=100，生产力参照 270K Plus=100。200W TDP，建议 360 水冷；本站风冷预设以 AK620 G2 标称 260W 兜底，实际建议水冷。",
+    "why": "MSDT 平台首款双 CCD 3D V-Cache：192MB 总缓存、16 核 32 线程，把高帧游戏与 4K 剪辑/渲染放进同一颗 CPU。适合预算充足、既要游戏又要生产力的双修用户；纯游戏玩家不必为多出的缓存与核心买单。",
+    "sources": [
+     {
+      "title": "AMD Ryzen 9 9950X3D2 正式发售：售价 6999 元 — 超能网",
+      "url": "https://www.expreview.com/105422.html",
+      "publishedAt": "2026-04-22"
+     },
+     {
+      "title": "锐龙 9 9950X3D2 首批评测：游戏几乎没提升、生产力增幅约 3.6% — IT之家",
+      "url": "https://m.ithome.com/html/941961.htm",
+      "publishedAt": "2026-04-22"
+     },
+     {
+      "title": "IT168：2026 年 12 月桌面 CPU 价格参考",
+      "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml",
+      "publishedAt": "2026-12-14"
+     }
+    ],
+    "accent": "#ff5d8f",
+    "icon": "cpu",
+    "isReference": true
+   },
+   {
+    "id": "cpu-amd-ryzen9-9950x3d",
+    "name": "AMD Ryzen 9 9950X3D",
+    "shortName": "Ryzen 9 9950X3D",
+    "brand": "AMD",
+    "group": "cpu",
+    "priceCny": 4599,
+    "priceRangeCny": [
+     4399,
+     4799
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "2026-12 什么值得买记录低价 ¥4,597，京东自营页面约 ¥4,6xx；本站取 ¥4,599 作为 2026-12 中国市场估算参考。非官方定价，促销与盒装/散片差异较大。",
+    "summary": "16C/32T · 最高 5.7GHz · AM5",
+    "perfTag": "游戏 99 · 生产力 93",
+    "status": "current",
+    "specs": {
+     "cores": "16C/32T",
+     "threads": 32,
+     "baseClockGhz": 4.3,
+     "boostClockGhz": 5.7,
+     "cacheTotalMb": 144,
+     "tdpW": 170,
+     "socket": "AM5",
+     "memorySupport": "DDR5-5600 官方 / 6000 甜点",
+     "pcie": "PCIe 5.0",
+     "integratedGraphics": "Radeon Graphics（2CU，可点亮/硬解，不适合游戏）",
+     "npuTops": 0,
+     "coolerIncluded": false,
+     "launch": "2025-03"
+    },
+    "specRows": [
+     {
+      "label": "核心 / 线程",
+      "value": "16C/32T"
+     },
+     {
+      "label": "线程数",
+      "value": "32"
+     },
+     {
+      "label": "基础频率",
+      "value": "4.3 GHz"
+     },
+     {
+      "label": "最高频率",
+      "value": "5.7 GHz"
+     },
+     {
+      "label": "cacheTotalMb",
+      "value": "144 mm"
+     },
+     {
+      "label": "功耗",
+      "value": "170 W"
+     },
+     {
+      "label": "插槽",
+      "value": "AM5"
+     },
+     {
+      "label": "内存支持",
+      "value": "DDR5-5600 官方 / 6000 甜点"
+     },
+     {
+      "label": "PCIe",
+      "value": "PCIe 5.0"
+     },
+     {
+      "label": "核显",
+      "value": "Radeon Graphics（2CU，可点亮/硬解，不适合游戏）"
+     },
+     {
+      "label": "NPU 算力",
+      "value": "0"
+     },
+     {
+      "label": "上市时间",
+      "value": "2025-03"
+     }
+    ],
+    "compat": {
+     "socket": "AM5",
+     "memoryType": "DDR5",
+     "motherboardChipsets": [
+      "X870E",
+      "X870",
+      "B850",
+      "B650",
+      "A620"
+     ],
+     "tdp": 170,
+     "coolerRequired": true,
+     "recommendedCoolerTdpW": 170,
+     "recommendedPsuWatts": 650,
+     "pcieGen": 5,
+     "note": "AM5 与 B850 / X870 等主板匹配；AM5 官方支持周期据 IT168 引述延长至 2029 年。高功耗型号建议 360 水冷或高端双塔，并确认机箱限高。"
+    },
+    "metrics": {
+     "gaming1080p": 100,
+     "gaming1440p": 99,
+     "productivity": 93,
+     "npuTops": 0
+    },
+    "score": 97,
+    "perfNote": "16 核 + 144MB 缓存；1440p 游戏参照 9800X3D=100，生产力参照 270K Plus=100。游戏接近 9800X3D，多核明显更强。",
+    "why": "把 16 核生产力与 X3D 高帧游戏合在一颗 AM5 CPU 上。比 9950X 贵约 1,100 元，换来更强的游戏帧率与帧时间；适合 2K/4K 高刷 + 剪辑/渲染的双修主机。",
+    "sources": [
+     {
+      "title": "AMD Ryzen 9 9950X3D 历史价格与购买建议 — 什么值得买",
+      "url": "https://wiki.smzdm.com/ju/s25j64j/",
+      "publishedAt": "2026-12"
+     },
+     {
+      "title": "AMD Ryzen 9 9950X3D 产品页",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d.html",
+      "publishedAt": "n.d."
+     },
+     {
+      "title": "IT168：2026 年 12 月桌面 CPU 价格参考",
+      "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml",
+      "publishedAt": "2026-12-14"
+     }
+    ],
+    "accent": "#ff7a45",
+    "icon": "cpu",
+    "isReference": true
+   },
+   {
+    "id": "cpu-amd-ryzen9-9950x",
+    "name": "AMD Ryzen 9 9950X",
+    "shortName": "Ryzen 9 9950X",
+    "brand": "AMD",
+    "group": "cpu",
+    "priceCny": 3499,
+    "priceRangeCny": [
+     3399,
+     3699
+    ],
+    "priceConfidence": "high",
+    "priceNote": "IT168 2026-12-14 价格参考 ¥3,499（盒装；京东/天猫/ZOL 页面参考，不含主板、内存、散热）。价格为中国市场估算参考，非官方定价。",
+    "summary": "16C/32T · 最高 5.7GHz · AM5",
+    "perfTag": "游戏 89 · 生产力 94",
+    "status": "current",
+    "specs": {
+     "cores": "16C/32T",
+     "threads": 32,
+     "baseClockGhz": 4.3,
+     "boostClockGhz": 5.7,
+     "cacheTotalMb": 80,
+     "tdpW": 170,
+     "socket": "AM5",
+     "memorySupport": "DDR5-5600 官方 / 6000 甜点",
+     "pcie": "PCIe 5.0",
+     "integratedGraphics": "Radeon Graphics（2CU，可点亮/硬解，不适合游戏）",
+     "npuTops": 0,
+     "coolerIncluded": false,
+     "launch": "2024-08"
+    },
+    "specRows": [
+     {
+      "label": "核心 / 线程",
+      "value": "16C/32T"
+     },
+     {
+      "label": "线程数",
+      "value": "32"
+     },
+     {
+      "label": "基础频率",
+      "value": "4.3 GHz"
+     },
+     {
+      "label": "最高频率",
+      "value": "5.7 GHz"
+     },
+     {
+      "label": "cacheTotalMb",
+      "value": "80 mm"
+     },
+     {
+      "label": "功耗",
+      "value": "170 W"
+     },
+     {
+      "label": "插槽",
+      "value": "AM5"
+     },
+     {
+      "label": "内存支持",
+      "value": "DDR5-5600 官方 / 6000 甜点"
+     },
+     {
+      "label": "PCIe",
+      "value": "PCIe 5.0"
+     },
+     {
+      "label": "核显",
+      "value": "Radeon Graphics（2CU，可点亮/硬解，不适合游戏）"
+     },
+     {
+      "label": "NPU 算力",
+      "value": "0"
+     },
+     {
+      "label": "上市时间",
+      "value": "2024-08"
+     }
+    ],
+    "compat": {
+     "socket": "AM5",
+     "memoryType": "DDR5",
+     "motherboardChipsets": [
+      "X870E",
+      "X870",
+      "B850",
+      "B650",
+      "A620"
+     ],
+     "tdp": 170,
+     "coolerRequired": true,
+     "recommendedCoolerTdpW": 170,
+     "recommendedPsuWatts": 650,
+     "pcieGen": 5,
+     "note": "AM5 与 B850 / X870 等主板匹配；AM5 官方支持周期据 IT168 引述延长至 2029 年。高功耗型号建议 360 水冷或高端双塔，并确认机箱限高。"
+    },
+    "metrics": {
+     "gaming1080p": 90,
+     "gaming1440p": 89,
+     "productivity": 94,
+     "npuTops": 0
+    },
+    "score": 91,
+    "perfNote": "16 核 32 线程纯生产力取向；1440p 游戏参照 9800X3D=100，生产力参照 270K Plus=100。游戏帧数不如同价 X3D，但渲染/编译/虚拟机更强。",
+    "why": "预算 3,500 元档的 16 核生产力首选：渲染、编译、多开虚拟机比 9800X3D 更划算。纯游戏用户选 9800X3D 或加钱上 9950X3D；需要 360 水冷/高端双塔。",
+    "sources": [
+     {
+      "title": "IT168：2026 年 12 月桌面 CPU 价格参考（9950X ¥3,499）",
+      "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml",
+      "publishedAt": "2026-12-14"
+     },
+     {
+      "title": "AMD Ryzen 9 9950X 产品页",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x.html",
+      "publishedAt": "n.d."
+     }
+    ],
+    "accent": "#ff9a4d",
+    "icon": "cpu",
+    "isReference": true
+   },
+   {
+    "id": "cpu-intel-ultra9-285k",
+    "name": "Intel Core Ultra 9 285K",
+    "shortName": "Ultra 9 285K",
+    "brand": "Intel",
+    "group": "cpu",
+    "priceCny": 4699,
+    "priceRangeCny": [
+     4499,
+     4899
+    ],
+    "priceConfidence": "high",
+    "priceNote": "IT168 2026-12-14 价格参考 ¥4,699（盒装；京东/天猫/ZOL 页面参考，不含主板、内存、散热）。价格为中国市场估算参考，非官方定价。",
+    "summary": "24C（8P+16E） · 最高 5.7GHz · LGA1851 · NPU 13 TOPS",
+    "perfTag": "游戏 90 · 生产力 97",
+    "status": "current",
+    "specs": {
+     "cores": "24C（8P+16E）",
+     "threads": 24,
+     "boostClockGhz": 5.7,
+     "cacheTotalMb": 36,
+     "basePowerW": 125,
+     "maxTurboPowerW": 250,
+     "socket": "LGA1851",
+     "memorySupport": "DDR5-6400（200S Plus 平台最高 7200）",
+     "pcie": "PCIe 5.0",
+     "integratedGraphics": "Intel Graphics（Xe-LPG，可点亮/硬解）",
+     "npuTops": 13,
+     "coolerIncluded": false,
+     "launch": "2024-10"
+    },
+    "specRows": [
+     {
+      "label": "核心 / 线程",
+      "value": "24C（8P+16E）"
+     },
+     {
+      "label": "线程数",
+      "value": "24"
+     },
+     {
+      "label": "最高频率",
+      "value": "5.7 GHz"
+     },
+     {
+      "label": "cacheTotalMb",
+      "value": "36 mm"
+     },
+     {
+      "label": "基础功耗",
+      "value": "125 W"
+     },
+     {
+      "label": "最大睿频功耗",
+      "value": "250 W"
+     },
+     {
+      "label": "插槽",
+      "value": "LGA1851"
+     },
+     {
+      "label": "内存支持",
+      "value": "DDR5-6400（200S Plus 平台最高 7200）"
+     },
+     {
+      "label": "PCIe",
+      "value": "PCIe 5.0"
+     },
+     {
+      "label": "核显",
+      "value": "Intel Graphics（Xe-LPG，可点亮/硬解）"
+     },
+     {
+      "label": "NPU 算力",
+      "value": "13"
+     },
+     {
+      "label": "上市时间",
+      "value": "2024-10"
+     }
+    ],
+    "compat": {
+     "socket": "LGA1851",
+     "memoryType": "DDR5",
+     "motherboardChipsets": [
+      "Z890",
+      "B860",
+      "H810"
+     ],
+     "tdp": 250,
+     "coolerRequired": true,
+     "recommendedCoolerTdpW": 250,
+     "recommendedPsuWatts": 650,
+     "pcieGen": 5,
+     "note": "需搭配 Z890 / B860 / H810；200S Plus / 部分 9000 系需更新 BIOS。LGA1851 与下一代 Nova Lake 的 LGA1954 不兼容。"
+    },
+    "metrics": {
+     "gaming1080p": 91,
+     "gaming1440p": 90,
+     "productivity": 97,
+     "npuTops": 13
+    },
+    "score": 92,
+    "perfNote": "24 核（8P+16E）；1440p 游戏参照 9800X3D=100，生产力参照 270K Plus=100。多核强、游戏略逊 X3D；LGA1851 无后续 CPU 升级路线。",
+    "why": "Intel 在售旗舰：24 核、5.7GHz、36MB L3 与 13 TOPS NPU。适合视频剪辑、3D 渲染、编译与直播推流等重多核负载；游戏帧数不如 9800X3D/9950X3D，平台也已到生命末期，适合一次到位的生产力主机。",
+    "sources": [
+     {
+      "title": "IT168：2026 年 12 月桌面 CPU 价格参考（285K ¥4,699）",
+      "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml",
+      "publishedAt": "2026-12-14"
+     },
+     {
+      "title": "Intel Core Ultra 处理器产品页",
+      "url": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+      "publishedAt": "n.d."
+     }
+    ],
+    "accent": "#5f86ff",
+    "icon": "cpu",
+    "isReference": true
+   },
+   {
+    "id": "cpu-intel-ultra7-265k",
+    "name": "Intel Core Ultra 7 265K",
+    "shortName": "Ultra 7 265K",
+    "brand": "Intel",
+    "group": "cpu",
+    "priceCny": 1899,
+    "priceRangeCny": [
+     1810,
+     1969
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "IT168 2026-12-14 参考区间 ¥1,810–1,969（盒装），本站取 ¥1,899。价格为中国市场估算参考，非官方定价，会波动。",
+    "summary": "20C（8P+12E） · 最高 5.5GHz · LGA1851 · NPU 13 TOPS",
+    "perfTag": "游戏 87 · 生产力 86",
+    "status": "current",
+    "specs": {
+     "cores": "20C（8P+12E）",
+     "threads": 20,
+     "boostClockGhz": 5.5,
+     "cacheTotalMb": 30,
+     "basePowerW": 125,
+     "maxTurboPowerW": 250,
+     "socket": "LGA1851",
+     "memorySupport": "DDR5-6400（200S Plus 平台最高 7200）",
+     "pcie": "PCIe 5.0",
+     "integratedGraphics": "Intel Graphics（Xe-LPG，可点亮/硬解）",
+     "npuTops": 13,
+     "coolerIncluded": false,
+     "launch": "2024-10"
+    },
+    "specRows": [
+     {
+      "label": "核心 / 线程",
+      "value": "20C（8P+12E）"
+     },
+     {
+      "label": "线程数",
+      "value": "20"
+     },
+     {
+      "label": "最高频率",
+      "value": "5.5 GHz"
+     },
+     {
+      "label": "cacheTotalMb",
+      "value": "30 mm"
+     },
+     {
+      "label": "基础功耗",
+      "value": "125 W"
+     },
+     {
+      "label": "最大睿频功耗",
+      "value": "250 W"
+     },
+     {
+      "label": "插槽",
+      "value": "LGA1851"
+     },
+     {
+      "label": "内存支持",
+      "value": "DDR5-6400（200S Plus 平台最高 7200）"
+     },
+     {
+      "label": "PCIe",
+      "value": "PCIe 5.0"
+     },
+     {
+      "label": "核显",
+      "value": "Intel Graphics（Xe-LPG，可点亮/硬解）"
+     },
+     {
+      "label": "NPU 算力",
+      "value": "13"
+     },
+     {
+      "label": "上市时间",
+      "value": "2024-10"
+     }
+    ],
+    "compat": {
+     "socket": "LGA1851",
+     "memoryType": "DDR5",
+     "motherboardChipsets": [
+      "Z890",
+      "B860",
+      "H810"
+     ],
+     "tdp": 250,
+     "coolerRequired": true,
+     "recommendedCoolerTdpW": 250,
+     "recommendedPsuWatts": 650,
+     "pcieGen": 5,
+     "note": "需搭配 Z890 / B860 / H810；200S Plus / 部分 9000 系需更新 BIOS。LGA1851 与下一代 Nova Lake 的 LGA1954 不兼容。"
+    },
+    "metrics": {
+     "gaming1080p": 88,
+     "gaming1440p": 87,
+     "productivity": 86,
+     "npuTops": 13
+    },
+    "score": 87,
+    "perfNote": "20 核（8P+12E）；游戏与生产力均略低于 270K Plus，但价格更低。需 AK620 G2 级双塔应对 250W MTP。",
+    "why": "比 270K Plus 便宜的 20 核 Intel 平台选择：剪辑、多开、直播都够用，带 13 TOPS NPU 与核显。游戏略逊于 X3D，LGA1851 无后续升级；适合预算 2,000 元内的 Intel 生产力方案。",
+    "sources": [
+     {
+      "title": "IT168：2026 年 12 月桌面 CPU 价格参考（265K ¥1,810–1,969）",
+      "url": "https://cpu.it168.com/a2026/1214/6963/000006963405.shtml",
+      "publishedAt": "2026-12-14"
+     },
+     {
+      "title": "ZOL：微星酷睿 Ultra 7 主板套装促销（265K 价格参考）",
+      "url": "https://jd.zol.com.cn/1285/12852219.html",
+      "publishedAt": "2026-12-17"
+     }
+    ],
+    "accent": "#6f9dff",
+    "icon": "cpu",
+    "isReference": true
+   },
    {
     "id": "cpu-intel-ultra7-270k-plus",
     "name": "Intel Core Ultra 7 270K Plus",
@@ -394,7 +1015,7 @@
    {
     "id": "cpu-amd-ryzen7-9800x3d",
     "name": "AMD Ryzen 7 9800X3D",
-    "shortName": "7 9800X3D",
+    "shortName": "Ryzen 7 9800X3D",
     "brand": "AMD",
     "group": "cpu",
     "priceCny": 3299,
@@ -523,7 +1144,7 @@
    {
     "id": "cpu-amd-ryzen5-9600x",
     "name": "AMD Ryzen 5 9600X",
-    "shortName": "5 9600X",
+    "shortName": "Ryzen 5 9600X",
     "brand": "AMD",
     "group": "cpu",
     "priceCny": 1169,
@@ -2229,6 +2850,84 @@
     "accent": "#00b894",
     "icon": "ssd",
     "isReference": true
+   },
+   {
+    "id": "show-kioxia-eg8",
+    "name": "KIOXIA EG8 PCIe 5.0 QLC 客户端 SSD（2TB）",
+    "shortName": "KIOXIA EG8 2TB",
+    "brand": "KIOXIA",
+    "group": "ssd",
+    "priceCny": null,
+    "priceRangeCny": null,
+    "priceConfidence": "tbd",
+    "priceNote": "CES 2027 新品，官方人民币价格待公布；预计 2027 Q1 随 OEM 整机出货。当前不计入选装合计。",
+    "summary": "PCIe 5.0 QLC · 读取 10.3GB/s · 无 DRAM（HMB）",
+    "perfTag": "PCIe 5.0",
+    "status": "ces-2027",
+    "specs": {
+     "capacityGb": 2048,
+     "formFactor": "M.2 2280",
+     "interface": "PCIe 5.0 x4 / NVMe 2.0d",
+     "sequentialReadMbS": 10300,
+     "sequentialWriteMbS": 10000,
+     "nand": "BiCS FLASH 第 8 代 QLC",
+     "dram": "无（HMB 主机内存缓冲）",
+     "warrantyYears": null
+    },
+    "specRows": [
+     {
+      "label": "容量",
+      "value": "2048 GB"
+     },
+     {
+      "label": "板型",
+      "value": "M.2 2280"
+     },
+     {
+      "label": "接口",
+      "value": "PCIe 5.0 x4 / NVMe 2.0d"
+     },
+     {
+      "label": "顺序读取",
+      "value": "10300 MB/s"
+     },
+     {
+      "label": "顺序写入",
+      "value": "10000 MB/s"
+     },
+     {
+      "label": "NAND",
+      "value": "BiCS FLASH 第 8 代 QLC"
+     },
+     {
+      "label": "独立缓存",
+      "value": "无（HMB 主机内存缓冲）"
+     }
+    ],
+    "compat": {
+     "interface": "M.2 2280 PCIe 5.0 x4",
+     "requiresM2Slot": "M.2 2280（建议 PCIe 5.0 插槽；插 PCIe 4.0 会降速）",
+     "pcieGen": 5,
+     "note": "CES 2027 新品；QLC + 无独立 DRAM，定位 OEM 与高性价比大容量，不代表持续写入强于 TLC 旗舰；价格待公布。"
+    },
+    "metrics": {
+     "gaming1080p": 90,
+     "gaming1440p": 90,
+     "productivity": 95
+    },
+    "score": 95,
+    "perfNote": "厂商标称顺序读写；不是本站实测。",
+    "why": "CES 2027 存储看点：PCIe 5.0 + QLC 做到 10.3GB/s 级顺序读取，主打每瓦性能与 TCO，预计 2027 Q1 进入 OEM 整机；消费级零售价格待公布。",
+    "sources": [
+     {
+      "title": "Kioxia Develops EG8 Series PCIe 5.0 Client SSDs — TechPowerUp",
+      "url": "https://www.techpowerup.com/355872/kioxia-develops-eg8-series-pcie-5-0-client-ssds-featuring-bics-flash-generation-8-qlc-flash-memory",
+      "publishedAt": "2026-12-16"
+     }
+    ],
+    "accent": "#2de2e6",
+    "icon": "ssd",
+    "isReference": true
    }
   ],
   "cooler": [
@@ -3267,6 +3966,335 @@
     "accent": "#ff9f43",
     "icon": "monitor",
     "isReference": true
+   },
+   {
+    "id": "show-rog-pg32ucdn",
+    "name": "ROG Swift OLED PG32UCDN 31.5 英寸 4K 三模 OLED",
+    "shortName": "ROG PG32UCDN",
+    "brand": "ASUS ROG",
+    "group": "monitor",
+    "priceCny": null,
+    "priceRangeCny": null,
+    "priceConfidence": "tbd",
+    "priceNote": "CES 2027 新品，官方人民币价格待公布；当前不计入选装合计。官方定价后更新为参考价。",
+    "summary": "31.5 英寸 4K 360Hz 三模 QD-OLED · 1800nit",
+    "perfTag": "4K 360Hz",
+    "status": "ces-2027",
+    "specs": {
+     "sizeInch": 31.5,
+     "resolution": "3840×2160（4K）",
+     "refreshHz": "360（4K）/ 520（QHD）/ 680（FHD）",
+     "panel": "4K Tandem RGB QD-OLED",
+     "responseMs": 0.03,
+     "hdr": "DisplayHDR True Black 600",
+     "tripleMode": "4K 360Hz / QHD 520Hz / FHD 680Hz",
+     "brightness": "峰值最高 1800nit",
+     "ports": "DP 2.1 / HDMI 2.1 / USB-C 98W PD",
+     "features": "ThermalBridge / BlackShield Film / OLED Care Pro"
+    },
+    "specRows": [
+     {
+      "label": "尺寸",
+      "value": "31.5 英寸"
+     },
+     {
+      "label": "分辨率",
+      "value": "3840×2160（4K）"
+     },
+     {
+      "label": "刷新率",
+      "value": "360（4K）/ 520（QHD）/ 680（FHD）"
+     },
+     {
+      "label": "面板",
+      "value": "4K Tandem RGB QD-OLED"
+     },
+     {
+      "label": "响应时间",
+      "value": "0.03"
+     },
+     {
+      "label": "HDR",
+      "value": "DisplayHDR True Black 600"
+     },
+     {
+      "label": "tripleMode",
+      "value": "4K 360Hz / QHD 520Hz / FHD 680Hz"
+     },
+     {
+      "label": "brightness",
+      "value": "峰值最高 1800nit"
+     },
+     {
+      "label": "接口",
+      "value": "DP 2.1 / HDMI 2.1 / USB-C 98W PD"
+     },
+     {
+      "label": "features",
+      "value": "ThermalBridge / BlackShield Film / OLED Care Pro"
+     }
+    ],
+    "compat": {
+     "connector": "DisplayPort 2.1 / HDMI 2.1 / USB-C 98W",
+     "gpuRequirement": "4K 360Hz 需 DP 2.1 或 HDMI 2.1 与相应线材/显卡输出",
+     "note": "CES 2027 新品；价格待公布；预计 2027 Q1 上市。"
+    },
+    "metrics": {
+     "gaming1080p": 100,
+     "gaming1440p": 100,
+     "productivity": 88
+    },
+    "score": 96,
+    "perfNote": "面板规格优先，不是实测评分。",
+    "why": "CES 2027 的 OLED 天花板：4K 360Hz / QHD 520Hz / FHD 680Hz 三模、1800nit 峰值与 98W USB-C，适合一台通吃 3A、电竞与创作的高端用户。",
+    "sources": [
+     {
+      "title": "ROG Announces Next-Gen OLED Gaming Monitors for CES 2027 — ASUS Pressroom",
+      "url": "https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027/",
+      "publishedAt": "2026-12-22"
+     }
+    ],
+    "accent": "#c9ff45",
+    "icon": "monitor",
+    "isReference": true
+   },
+   {
+    "id": "show-rog-xg32ucdmg",
+    "name": "ROG Strix OLED XG32UCDMG 31.5 英寸 4K 240Hz 三模 OLED",
+    "shortName": "ROG XG32UCDMG",
+    "brand": "ASUS ROG",
+    "group": "monitor",
+    "priceCny": null,
+    "priceRangeCny": null,
+    "priceConfidence": "tbd",
+    "priceNote": "CES 2027 新品，官方人民币价格待公布；当前不计入选装合计。官方定价后更新为参考价。",
+    "summary": "31.5 英寸 4K 240Hz 三模 QD-OLED · 1800nit",
+    "perfTag": "4K 240Hz",
+    "status": "ces-2027",
+    "specs": {
+     "sizeInch": 31.5,
+     "resolution": "3840×2160（4K）",
+     "refreshHz": "240（4K）/ 360（QHD）/ 480（FHD）",
+     "panel": "4K Tandem RGB QD-OLED",
+     "responseMs": 0.03,
+     "hdr": "DisplayHDR True Black 600",
+     "tripleMode": "4K 240Hz / QHD 360Hz / FHD 480Hz",
+     "brightness": "峰值最高 1800nit",
+     "ports": "DP 2.1 / HDMI 2.1 / USB-C",
+     "features": "BlackShield Film / ThermalBridge / OLED Care Pro / ROG Gaming AI"
+    },
+    "specRows": [
+     {
+      "label": "尺寸",
+      "value": "31.5 英寸"
+     },
+     {
+      "label": "分辨率",
+      "value": "3840×2160（4K）"
+     },
+     {
+      "label": "刷新率",
+      "value": "240（4K）/ 360（QHD）/ 480（FHD）"
+     },
+     {
+      "label": "面板",
+      "value": "4K Tandem RGB QD-OLED"
+     },
+     {
+      "label": "响应时间",
+      "value": "0.03"
+     },
+     {
+      "label": "HDR",
+      "value": "DisplayHDR True Black 600"
+     },
+     {
+      "label": "tripleMode",
+      "value": "4K 240Hz / QHD 360Hz / FHD 480Hz"
+     },
+     {
+      "label": "brightness",
+      "value": "峰值最高 1800nit"
+     },
+     {
+      "label": "接口",
+      "value": "DP 2.1 / HDMI 2.1 / USB-C"
+     },
+     {
+      "label": "features",
+      "value": "BlackShield Film / ThermalBridge / OLED Care Pro / ROG Gaming AI"
+     }
+    ],
+    "compat": {
+     "connector": "DisplayPort 2.1 / HDMI 2.1",
+     "gpuRequirement": "4K 240Hz 需 DP 2.1 / HDMI 2.1 与相应线材",
+     "note": "CES 2027 新品；价格待公布；预计 2027 Q1 上市。"
+    },
+    "metrics": {
+     "gaming1080p": 95,
+     "gaming1440p": 96,
+     "productivity": 85
+    },
+    "score": 92,
+    "perfNote": "面板规格优先，不是实测评分。",
+    "why": "比 PG32UCDN 低一档的 4K 240Hz 三模 OLED，更主流的 32 英寸高刷旗舰，面向 4K 游戏与主机玩家。",
+    "sources": [
+     {
+      "title": "ROG Announces Next-Gen OLED Gaming Monitors for CES 2027 — ASUS Pressroom",
+      "url": "https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027/",
+      "publishedAt": "2026-12-22"
+     }
+    ],
+    "accent": "#ffb347",
+    "icon": "monitor",
+    "isReference": true
+   },
+   {
+    "id": "show-rog-pg27aqwpr-w",
+    "name": "ROG Swift OLED PG27AQWPR-W 26.5 英寸 QD-OLED",
+    "shortName": "ROG PG27AQWPR-W",
+    "brand": "ASUS ROG",
+    "group": "monitor",
+    "priceCny": null,
+    "priceRangeCny": null,
+    "priceConfidence": "tbd",
+    "priceNote": "CES 2027 新品，官方人民币价格待公布；当前不计入选装合计。官方定价后更新为参考价。",
+    "summary": "26.5 英寸 QHD QD-OLED · TrueBlack Glossy 2.0 抗反射",
+    "perfTag": "QHD 抗反射",
+    "status": "ces-2027",
+    "specs": {
+     "sizeInch": 26.5,
+     "resolution": "2560×1440（QHD）",
+     "panel": "QD-OLED",
+     "surface": "TrueBlack Glossy 2.0，反射较上代降低约 70%",
+     "hdr": "峰值最高 1800nit（系列口径）",
+     "refreshHz": "以官方后续规格为准（同系列最高 750Hz 三模）",
+     "features": "OLED Care Pro / ROG Gaming AI / ThermalBridge"
+    },
+    "specRows": [
+     {
+      "label": "尺寸",
+      "value": "26.5 英寸"
+     },
+     {
+      "label": "分辨率",
+      "value": "2560×1440（QHD）"
+     },
+     {
+      "label": "面板",
+      "value": "QD-OLED"
+     },
+     {
+      "label": "表面",
+      "value": "TrueBlack Glossy 2.0，反射较上代降低约 70%"
+     },
+     {
+      "label": "HDR",
+      "value": "峰值最高 1800nit（系列口径）"
+     },
+     {
+      "label": "刷新率",
+      "value": "以官方后续规格为准（同系列最高 750Hz 三模）"
+     },
+     {
+      "label": "features",
+      "value": "OLED Care Pro / ROG Gaming AI / ThermalBridge"
+     }
+    ],
+    "compat": {
+     "connector": "DP / HDMI（以官方为准）",
+     "gpuRequirement": "2K 高刷需 DP 1.4 以上 + DSC 或 HDMI 2.1；以官方规格为准",
+     "note": "CES 2027 新品；价格与完整刷新率待公布。"
+    },
+    "metrics": {
+     "gaming1080p": 92,
+     "gaming1440p": 93,
+     "productivity": 85
+    },
+    "score": 90,
+    "perfNote": "面板规格优先，不是实测评分。",
+    "why": "“更亮、更抗反射”的 26.5 英寸 QHD QD-OLED，TrueBlack Glossy 2.0 将反射降低约 70%，瞄准第一次从 IPS 升级 OLED 的玩家。",
+    "sources": [
+     {
+      "title": "ROG Announces Next-Gen OLED Gaming Monitors for CES 2027 — ASUS Pressroom",
+      "url": "https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027/",
+      "publishedAt": "2026-12-22"
+     }
+    ],
+    "accent": "#7ee8ff",
+    "icon": "monitor",
+    "isReference": true
+   },
+   {
+    "id": "show-rog-xg27aqdng-gen2",
+    "name": "ROG Strix OLED XG27AQDNG Gen2（XG27AQDNGR）26.5 英寸 QHD 三模 OLED",
+    "shortName": "ROG XG27AQDNG Gen2",
+    "brand": "ASUS ROG",
+    "group": "monitor",
+    "priceCny": null,
+    "priceRangeCny": null,
+    "priceConfidence": "tbd",
+    "priceNote": "CES 2027 新品，官方人民币价格待公布；当前不计入选装合计。官方定价后更新为参考价。",
+    "summary": "26.5 英寸 QHD 三模 QD-OLED · 最高 750Hz",
+    "perfTag": "QHD 750Hz",
+    "status": "ces-2027",
+    "specs": {
+     "sizeInch": 26.5,
+     "resolution": "2560×1440（QHD）",
+     "panel": "QD-OLED，BlackShield Film",
+     "tripleMode": "最高 750Hz（三模）",
+     "refreshHz": "最高 750（三模）",
+     "features": "OLED Care Pro / ROG Gaming AI / ThermalBridge / GameVisual 2.0"
+    },
+    "specRows": [
+     {
+      "label": "尺寸",
+      "value": "26.5 英寸"
+     },
+     {
+      "label": "分辨率",
+      "value": "2560×1440（QHD）"
+     },
+     {
+      "label": "面板",
+      "value": "QD-OLED，BlackShield Film"
+     },
+     {
+      "label": "tripleMode",
+      "value": "最高 750Hz（三模）"
+     },
+     {
+      "label": "刷新率",
+      "value": "最高 750（三模）"
+     },
+     {
+      "label": "features",
+      "value": "OLED Care Pro / ROG Gaming AI / ThermalBridge / GameVisual 2.0"
+     }
+    ],
+    "compat": {
+     "connector": "DP / HDMI（以官方为准）",
+     "gpuRequirement": "750Hz 三模需相应显卡与线材；以官方规格为准",
+     "note": "CES 2027 新品；价格待公布。"
+    },
+    "metrics": {
+     "gaming1080p": 100,
+     "gaming1440p": 100,
+     "productivity": 82
+    },
+    "score": 94,
+    "perfNote": "面板规格优先，不是实测评分。",
+    "why": "把 QD-OLED 高刷推到三模最高 750Hz 的 26.5 英寸机型，面向极致 FPS 玩家。",
+    "sources": [
+     {
+      "title": "ROG Announces Next-Gen OLED Gaming Monitors for CES 2027 — ASUS Pressroom",
+      "url": "https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027/",
+      "publishedAt": "2026-12-22"
+     }
+    ],
+    "accent": "#ff5f8a",
+    "icon": "monitor",
+    "isReference": true
    }
   ],
   "keyboard": [
@@ -3648,6 +4676,84 @@
    "estimatedPeakWatts": 630,
    "totalCny": 29308,
    "order": 4
+  },
+  {
+   "id": "build-amd-4k-flagship",
+   "name": "480Hz 双修旗舰",
+   "fullName": "480Hz 双修旗舰 · 9950X3D + RTX 5070 Ti",
+   "useCase": "2K 480Hz 高帧游戏 + 4K 剪辑、渲染、直播；预算充足的双修用户",
+   "tag": "480Hz 双修旗舰",
+   "items": {
+    "cpu": "cpu-amd-ryzen9-9950x3d",
+    "motherboard": "mb-msi-mag-b850-tomahawk-max-wifi",
+    "memory": "ram-lexar-thor-64gb-6000",
+    "ssd": "ssd-zhitai-tipro9000-2tb",
+    "gpu": "gpu-nvidia-rtx-5070-ti",
+    "case": "case-lianli-lancool-216",
+    "psu": "psu-superflower-leadex3-1000",
+    "cooler": "cooler-deepcool-ak620-g2-digital",
+    "monitor": "monitor-lg-27gx790a",
+    "keyboard": "periph-asus-rog-scope-ii-98-wireless",
+    "mouse": "periph-logitech-mx-master-3s",
+    "headset": "periph-hyperx-cloud-iii"
+   },
+   "notes": "9950X3D（170W）+ 5070 Ti（300W）+ 80W = 550W 峰值；1000W 电源余量 1.82×。AK620 G2 标称 260W 可压 170W，若长期满载建议升级 360 水冷；64GB 内存与 PCIe 5.0 SSD 面向本地 AI/4K 剪辑。",
+   "targetResolution": "2560×1440 480Hz OLED / 4K 创作",
+   "estimatedPeakWatts": 550,
+   "totalCny": 31368,
+   "order": 5
+  },
+  {
+   "id": "build-intel-creator-flagship",
+   "name": "Ultra 9 创作旗舰",
+   "fullName": "Ultra 9 创作旗舰 · 285K + RTX 5070 Ti",
+   "useCase": "4K 多轨剪辑、3D 渲染、编译与本地 AI；兼顾 2K 高刷游戏",
+   "tag": "Ultra 9 创作旗舰",
+   "items": {
+    "cpu": "cpu-intel-ultra9-285k",
+    "motherboard": "mb-asus-tuf-z890-plus-wifi",
+    "memory": "ram-lexar-thor-64gb-6000",
+    "ssd": "ssd-zhitai-tipro9000-2tb",
+    "gpu": "gpu-nvidia-rtx-5070-ti",
+    "case": "case-lianli-lancool-216",
+    "psu": "psu-superflower-leadex3-1000",
+    "cooler": "cooler-deepcool-ak620-g2-digital",
+    "monitor": "monitor-lg-27gx790a",
+    "keyboard": "periph-asus-rog-scope-ii-98-wireless",
+    "mouse": "periph-logitech-mx-master-3s",
+    "headset": "periph-hyperx-cloud-iii"
+   },
+   "notes": "285K 满载 MTP 250W + 5070 Ti 300W + 80W = 630W 峰值，1000W 电源余量 1.59×。AK620 G2 标称 260W 恰覆盖 250W，长时间满载建议加强机箱风道或升级水冷；LGA1851 无后续 CPU 升级路线。",
+   "targetResolution": "2560×1440 480Hz OLED / 4K 创作",
+   "estimatedPeakWatts": 630,
+   "totalCny": 31918,
+   "order": 6
+  },
+  {
+   "id": "build-amd-dual-x3d",
+   "name": "双 X3D 旗舰",
+   "fullName": "双 X3D 旗舰 · 9950X3D2 + RTX 5070 Ti",
+   "useCase": "追求 192MB 缓存与 16 核的顶配双修主机；2K 480Hz 游戏 + 重生产力",
+   "tag": "双 X3D 旗舰",
+   "items": {
+    "cpu": "cpu-amd-ryzen9-9950x3d2",
+    "motherboard": "mb-msi-mag-b850-tomahawk-max-wifi",
+    "memory": "ram-lexar-thor-64gb-6000",
+    "ssd": "ssd-zhitai-tipro9000-2tb",
+    "gpu": "gpu-nvidia-rtx-5070-ti",
+    "case": "case-lianli-lancool-216",
+    "psu": "psu-superflower-leadex3-1000",
+    "cooler": "cooler-deepcool-ak620-g2-digital",
+    "monitor": "monitor-lg-27gx790a",
+    "keyboard": "periph-asus-rog-scope-ii-98-wireless",
+    "mouse": "periph-logitech-mx-master-3s",
+    "headset": "periph-hyperx-cloud-iii"
+   },
+   "notes": "9950X3D2（200W）+ 5070 Ti（300W）+ 80W = 580W 峰值，1000W 余量 1.72×。AMD 官方建议 360 水冷；本预设用 AK620 G2 仅作为价格/兼容占位，正式装机强烈建议换 360 水冷（需确认机箱支持）。",
+   "targetResolution": "2560×1440 480Hz OLED / 4K 创作",
+   "estimatedPeakWatts": 580,
+   "totalCny": 33768,
+   "order": 7
   }
  ],
  "defaultPreset": "build-intel-1080p-value",

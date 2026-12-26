@@ -170,10 +170,15 @@ try {
 
   // ---- Builder ----
   await c.goto(BASE + '#/build', '.builder-layout');
-  const b0 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, activePreset: document.querySelector('.preset-btn.is-active')?.innerText, optSelected: document.querySelectorAll('.opt-card.is-selected').length, totalOpts: document.querySelectorAll('.opt-card').length, groups: document.querySelectorAll('.build-group').length, groupsSelection: document.querySelector('.bg-selected .v')?.innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), title: document.title, scrollW: document.documentElement.scrollWidth, innerW: innerWidth})`);
+  const b0 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, activePreset: document.querySelector('.preset-btn.is-active')?.innerText, optSelected: document.querySelectorAll('.opt-card.is-selected').length, totalOpts: document.querySelectorAll('.opt-card').length, groups: document.querySelectorAll('.build-group').length, groupsSelection: document.querySelector('.bg-selected .v')?.innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), title: document.title, scrollW: document.documentElement.scrollWidth, innerW: innerWidth, cpus: [...document.querySelectorAll('[data-set-part="cpu"] .opt-name')].map(e=>e.innerText), cesBadges: document.querySelectorAll('.opt-show').length, notice: document.querySelector('.builder-notice')?.innerText.slice(0,180)})`);
   log('builder-default', b0);
   ok(/13,873/.test(b0.total), 'default build total should be ¥13,873');
   ok(b0.pill.includes('可点亮'), 'default build should be valid');
+  ok(b0.cpus.some((x) => /Ryzen 9 9950X3D2/.test(x)), 'CPU list should include Ryzen 9 9950X3D2');
+  ok(b0.cpus.some((x) => /Ryzen 9 9950X/.test(x)), 'CPU list should include Ryzen 9 9950X');
+  ok(b0.cpus.some((x) => /Ultra 9 285K/.test(x)), 'CPU list should include Core Ultra 9 285K');
+  ok(b0.cesBadges >= 5, 'CES 2027 new parts should be marked in the builder');
+  ok(/CES 2027 新品/.test(b0.notice || ''), 'builder should show the CES 2027 new-product notice');
   await c.screenshot(path.join(SHOTS, 'builder-top.png'));
   await c.screenshot(path.join(SHOTS, 'builder-full.png'), { fullPage: true });
 
@@ -192,6 +197,32 @@ try {
   ok(b2.pill.includes('冲突'), 'incompatible CPU should show conflict state');
   ok(b2.errors.some((e) => /插槽/.test(e)), 'conflict should explain socket mismatch');
   await c.screenshot(path.join(SHOTS, 'builder-conflict.png'));
+
+  // flagship presets: Ryzen 9 / Ultra 9 + CES 2027 new part with TBD price
+  await c.click('[data-preset="build-amd-4k-flagship"]');
+  await c.sleep(450);
+  const b3 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, cpu: document.querySelector('[data-set-part="cpu"].is-selected .opt-name')?.innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText)})`);
+  log('builder-ryzen9-flagship', b3);
+  ok(/31,368/.test(b3.total), '9950X3D flagship preset total should be ¥31,368');
+  ok(b3.pill.includes('可点亮'), 'Ryzen 9 flagship preset should be valid');
+  ok(/Ryzen 9 9950X3D/.test(b3.cpu || ''), 'flagship preset should select Ryzen 9 9950X3D');
+  await c.screenshot(path.join(SHOTS, 'builder-ryzen9.png'));
+
+  await c.click('[data-preset="build-intel-creator-flagship"]');
+  await c.sleep(450);
+  const b4 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, cpu: document.querySelector('[data-set-part="cpu"].is-selected .opt-name')?.innerText})`);
+  log('builder-ultra9-flagship', b4);
+  ok(/31,918/.test(b4.total), 'Ultra 9 flagship preset total should be ¥31,918');
+  ok(/Ultra 9 285K/.test(b4.cpu || ''), 'Ultra 9 preset should select Core Ultra 9 285K');
+
+  // CES 2027 new monitor: selectable, compatible, price pending & excluded from sum
+  await c.click('[data-set-part="monitor"][data-part-id="show-rog-pg32ucdn"]');
+  await c.sleep(450);
+  const b5 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, label: document.querySelector('.summary-total .label')?.innerText, pill: document.querySelector('.state-pill')?.innerText, warnings: [...document.querySelectorAll('.summary-card .compat-item.is-warn')].map(e=>e.innerText).join(' '), selected: document.querySelector('[data-set-part="monitor"].is-selected .opt-name')?.innerText, selectionRows: [...document.querySelectorAll('.sel-mini-row')].map(e=>e.innerText)})`);
+  log('builder-ces-monitor', b5);
+  ok(/26,919/.test(b5.total), 'TBD CES monitor should be excluded from known total');
+  ok(/待公布/.test(b5.label || '') && /CES 2027 新品/.test(b5.warnings || ''), 'summary should flag the TBD CES 2027 part');
+  ok(/ROG PG32UCDN/.test(b5.selected || ''), 'CES ROG monitor should be selectable');
 
   await c.click('[data-preset="build-intel-1080p-value"]');
   await c.sleep(350);

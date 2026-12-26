@@ -13,7 +13,7 @@ import {
 const PICK_KEY = 'cf27:picked';
 const BUILDER_KEY = 'cf27:builder';
 const DEFAULT_BUDGET = 15000;
-const BUDGET_OPTIONS = [0, 8000, 10000, 15000, 20000, 30000];
+const BUDGET_OPTIONS = [0, 8000, 10000, 15000, 20000, 30000, 40000];
 const QUICK_BUNDLES = [
   { id: 'mobile', label: '移动创作', ids: ['hp-elitebook-x-g3i', 'lg-gram-pro-ai-2027', 'show-rog-pg27aqwpr-w'] },
   { id: 'gaming', label: '游戏旗舰', ids: ['asus-rog-zephyrus-2027', 'gigabyte-aorus-master-2027', 'show-rog-pg32ucdmg'] },
@@ -179,11 +179,15 @@ function syncUrl(state) {
    -------------------------------------------------------------------------- */
 
 function partOptionCard(group, p, selected, state) {
+  const isCes = p.status === 'ces-2027' || p.priceCny == null;
+  const priceHTML = p.priceCny != null
+    ? `${formatCny(p.priceCny)}<small>CNY</small>`
+    : `待公布<small>CES 2027</small>`;
   return `<button type="button" class="opt-card ${selected ? 'is-selected' : ''}" data-set-part="${esc(group)}" data-part-id="${esc(p.id)}" aria-pressed="${selected}" title="${esc(p.name)}">
-    <span class="opt-top"><span class="opt-brand">${esc(p.brand || '')}</span></span>
+    <span class="opt-top"><span class="opt-brand">${esc(p.brand || '')}</span>${isCes ? '<span class="opt-show">CES 2027 新品</span>' : ''}</span>
     <span class="opt-name">${esc(p.shortName || p.name)}</span>
     <span class="opt-spec">${esc(p.summary)}</span>
-    <span class="opt-bottom"><span class="opt-price">${formatCny(p.priceCny)}<small>CNY</small></span><span class="opt-perf">${esc(p.perfTag || '')}</span></span>
+    <span class="opt-bottom"><span class="opt-price">${priceHTML}</span><span class="opt-perf">${esc(p.perfTag || '')}</span></span>
   </button>`;
 }
 
@@ -283,6 +287,7 @@ function summaryDiyHTML(state, ev) {
   if (ev.budget) {
     if (ev.budget.over > 0) budgetState = `<span class="budget-state is-over">超出预算 ${formatCny(ev.budget.over)}</span>`;
     else budgetState = `<span class="budget-state is-under">预算内，余 ${formatCny(ev.budget.under)}</span>`;
+    if (ev.tbdCount) budgetState += `<span class="budget-state">（仅按已定价项比较）</span>`;
   } else {
     budgetState = '<span class="budget-state">不限预算</span>';
   }
@@ -296,6 +301,9 @@ function summaryDiyHTML(state, ev) {
   } else {
     compatHTML = `<div class="compat-item is-ok" style="margin-top:10px">${icon('circleCheck', 12)}<span>已通过 ${ev.checks.filter((c) => c.status === 'pass').length} 项兼容校验；点击下方查看明细。</span></div>`;
   }
+  if (ev.tbdCount) {
+    compatHTML += `<div class="compat-item is-warn" style="margin-top:7px">${icon('alert', 12)}<span><b>${ev.tbdCount} 项 CES 2027 新品价格待公布：</b>${esc(ev.tbdParts.map((x) => x.name).join('、'))}。已加入选装并参与兼容/性能估算，但暂不计入合计与预算比较；官方定价后更新为参考价。</span></div>`;
+  }
 
   const checksDetail = ev.checks.length
     ? `<details class="compat-details"><summary>查看全部兼容校验（${ev.checks.length} 项）</summary><div class="compat-list">${ev.checks.map((c) => `<div class="compat-item ${c.status === 'fail' ? 'is-bad' : c.status === 'warn' ? 'is-warn' : 'is-ok'}">${icon(c.status === 'pass' ? 'check' : c.status === 'warn' ? 'alert' : 'x', 11)}<span>${esc(c.detail)}</span></div>`).join('')}</div></details>`
@@ -304,12 +312,12 @@ function summaryDiyHTML(state, ev) {
   const fpsCell = (label, val) => `<div class="fps-cell"><div class="k">${label}</div><div class="v">${val == null ? '—' : '≈ ' + val}<small> FPS</small></div></div>`;
 
   const miniList = selectedParts.length
-    ? `<div class="selection-mini"><h3><span>已选配件</span><span>${selectedParts.length} 件</span></h3>${selectedParts.map(({ g, p }) => `<div class="sel-mini-row"><span class="nm">${esc(p.shortName || p.name)}</span><span class="pr">${formatCny(p.priceCny)}</span></div>`).join('')}</div>`
+    ? `<div class="selection-mini"><h3><span>已选配件</span><span>${selectedParts.length} 件</span></h3>${selectedParts.map(({ g, p }) => `<div class="sel-mini-row"><span class="nm">${esc(p.shortName || p.name)}${p.priceCny == null ? ' · CES 2027 新品' : ''}</span><span class="pr">${p.priceCny == null ? '待公布' : formatCny(p.priceCny)}</span></div>`).join('')}</div>`
     : '<div class="selection-mini"><h3><span>已选配件</span><span>0 件</span></h3><div class="sel-mini-empty">还没有选择配件。从「灵感配置」开始，或在左侧逐项挑选。</div></div>';
 
   return `<div class="summary-card">
     <div class="summary-head"><div><div class="k">BUILD SUMMARY</div><h2>配置摘要</h2></div>${statePill(ev)}</div>
-    <div class="summary-total"><div class="label">估算整机参考价<small>CNY · 2026-12 含税参考</small></div><div class="amount">${formatCny(ev.totalCny, { decimals: Number.isInteger(ev.totalCny) ? 0 : 2 })}<small>CNY</small></div></div>
+    <div class="summary-total"><div class="label">${ev.tbdCount ? '已知价合计（不含待公布新品）' : '估算整机参考价'}<small>CNY · 2026-12 含税参考</small></div><div class="amount">${formatCny(ev.totalCny, { decimals: Number.isInteger(ev.totalCny) ? 0 : 2 })}<small>CNY</small></div></div>
     <div class="summary-budget"><label for="budget-none">预算</label><div class="budget-chips" role="group" aria-label="预算筛选">${BUDGET_OPTIONS.map((b) => `<button type="button" class="chip ${state.budget === b ? 'is-active' : ''}" data-budget="${b}" aria-pressed="${state.budget === b}">${b === 0 ? '不限' : formatCny(b)}</button>`).join('')}</div></div>
     <div style="margin-top:7px;display:flex;justify-content:flex-end">${budgetState}</div>
     <div class="summary-metrics">
@@ -324,7 +332,7 @@ function summaryDiyHTML(state, ev) {
     ${compatHTML}
     ${checksDetail}
     <div class="summary-actions"><button type="button" class="btn btn--primary btn--sm" data-build-action="share">${icon('link', 14)} 复制配置链接</button><button type="button" class="btn btn--ghost btn--sm" data-build-action="copy-config">${icon('list', 14)} 复制清单</button></div>
-    <div class="summary-foot">价格不含运费、装机服务、操作系统与延保。总价为所选配件 2026-12 中国市场估算参考，非官方定价；内存与显卡波动最大。${ev.budget && ev.budget.over > 0 ? '当前配置超出预算，可尝试降一档显卡、改用 32GB 内存或先不搭配外设。' : ''}</div>
+    <div class="summary-foot">价格不含运费、装机服务、操作系统与延保。总价为所选配件 2026-12 中国市场估算参考，非官方定价；内存与显卡波动最大。${ev.tbdCount ? 'CES 2027 新品价格待公布，未计入合计；发布/定价后同步。' : ''}${ev.budget && ev.budget.over > 0 ? '当前配置超出预算，可尝试降一档显卡、改用 32GB 内存或先不搭配外设。' : ''}</div>
   </div>${miniList}`;
 }
 
@@ -391,6 +399,8 @@ function pageHTML(state) {
   const tabCount = tabDiy ? ev.selectedCount : state.picked.length;
   const mainHTML = tabDiy ? buildGroupsHTML(state) : productPickerHTML(state);
   const summaryHTML = tabDiy ? summaryDiyHTML(state, ev) : summaryProductsHTML(state);
+  const cesParts = partsData.groupOrder.flatMap((g) => partsData.parts[g] || []).filter((p) => p.status === 'ces-2027');
+  const noticeHTML = tabDiy ? `<div class="builder-notice">${icon('sparkles', 15)}<div><b>CES 2027 新品入装通道已开启</b><span>${cesParts.length} 项可确认兼容性的 CES 2027 新品已加入对应槽位（${esc(cesParts.map((p) => p.shortName || p.name).join('、'))}）。它们标有「CES 2027 新品」，价格待公布、暂不计入合计；官方发布/定价后同步参考价，即可计入预算。后续有官方规格的 CES 新品也按同一结构加入，无需改前端。</span></div></div>` : '';
   return `<div class="page-head build-page-head"><div class="container page-head-inner">
       <div><nav class="breadcrumb" aria-label="面包屑"><a href="#/">首页</a><span class="sep">/</span><span class="current">模拟选装</span></nav>
         <h1>把 2027 的配置，<br><span class="lime" style="color:var(--lime)">先装进预算。</span></h1>
@@ -403,6 +413,7 @@ function pageHTML(state) {
       </div></div>
     </div></div>
     <div class="container" style="padding-top:22px;padding-bottom:72px">
+      ${noticeHTML}
       <div id="builder-toolbar">${toolbarHTML(state)}</div>
       <div class="builder-layout"><div class="builder-main" id="builder-main">${mainHTML}</div><aside class="build-summary" aria-label="配置摘要">${summaryHTML}</aside></div>
     </div>`;
@@ -465,6 +476,9 @@ export function renderBuilder(params) {
           currentState.mode = 'diy';
           currentState.selection = selectionFromPreset(preset, getData().parts);
           currentState.activePreset = preset.id;
+          // Fit the sample budget to the chosen preset (smallest option >= total), so exploring
+          // flagship presets doesn't start with a misleading "over budget" warning.
+          currentState.budget = BUDGET_OPTIONS.find((b) => b >= preset.totalCny) ?? 0;
           repaint();
           toast(`已载入「${preset.name}」：${formatCny(preset.totalCny)} · 全套含显示器与外设`);
           return;

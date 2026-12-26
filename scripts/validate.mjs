@@ -74,13 +74,23 @@ try {
     if (REQUIRED_GROUPS.includes(g)) must(arr.length >= 1, `required group ${g} is empty`);
     for (const p of arr) {
       must(!partIds.has(p.id), `duplicate part ${p.id}`); partIds.add(p.id);
-      must(typeof p.priceCny === 'number' && p.priceCny >= 0, `part ${p.id} needs numeric priceCny`);
+      if (p.status === 'ces-2027') {
+        must(p.priceCny === null || (typeof p.priceCny === 'number' && p.priceCny >= 0), `CES part ${p.id} price must be null (TBD) or a number`);
+        must(p.priceNote, `CES part ${p.id} needs priceNote`);
+      } else {
+        must(typeof p.priceCny === 'number' && p.priceCny >= 0, `part ${p.id} needs numeric priceCny`);
+      }
       must(p.specs && p.compat, `part ${p.id} needs specs & compat`);
       must(Array.isArray(p.sources) && p.sources.length >= 1, `part ${p.id} needs source`);
       must((p.sources || []).every((s) => isHttp(s.url)), `part ${p.id} source URL invalid`);
     }
   }
-  must(parts.presets.length === 5, 'expected 5 presets');
+  must(parts.presets.length === 8, 'expected 8 presets');
+  must((parts.parts.cpu || []).length >= 8, 'expected a full CPU line-up (Ryzen 9 / Ultra 9 included)');
+  must((parts.parts.cpu || []).some((c) => /Ryzen 9/i.test(c.name)), 'missing Ryzen 9 CPU');
+  must((parts.parts.cpu || []).some((c) => /Ultra 9/i.test(c.name)), 'missing Core Ultra 9 CPU');
+  must((parts.parts.monitor || []).some((p) => p.status === 'ces-2027'), 'missing CES 2027 monitor parts');
+  must((parts.parts.ssd || []).some((p) => p.status === 'ces-2027'), 'missing CES 2027 SSD parts');
   for (const preset of parts.presets) {
     const sel = selectionFromPreset(preset, parts);
     const ev = evaluateBuild(sel, parts, null);

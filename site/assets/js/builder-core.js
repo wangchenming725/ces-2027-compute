@@ -253,11 +253,13 @@ export function evaluateBuild(selection, partsData, budget = null) {
   let totalCny = 0;
   let pricedCount = 0;
   let selectedCount = 0;
+  const tbdParts = [];
   for (const g of ALL_GROUPS) {
     const p = parts[g];
     if (!p || p === IGPU) continue;
     selectedCount += 1;
     if (p.priceCny != null) { totalCny += Number(p.priceCny); pricedCount += 1; }
+    else tbdParts.push({ group: g, id: p.id, name: p.shortName || p.name });
   }
 
   // --- Performance estimates -------------------------------------------------
@@ -313,6 +315,8 @@ export function evaluateBuild(selection, partsData, budget = null) {
     igpu,
     selectedCount,
     pricedCount,
+    tbdCount: tbdParts.length,
+    tbdParts,
     totalCny: Math.round(totalCny * 100) / 100,
     missing,
     checks,

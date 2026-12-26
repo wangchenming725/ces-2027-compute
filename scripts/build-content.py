@@ -539,7 +539,7 @@ SPEC_LABELS = {
 def part_rows(specs: dict) -> list[dict]:
     rows = []
     for k, v in specs.items():
-        if k in ("note", "coolerIncluded", "rgb"):
+        if v is None or k in ("note", "coolerIncluded", "rgb"):
             continue
         if isinstance(v, list):
             v = " / ".join(str(x) for x in v)
@@ -567,7 +567,7 @@ def part_rows(specs: dict) -> list[dict]:
         elif k == "sizeInch":
             v = f"{v} 英寸"
         elif k == "refreshHz":
-            v = f"{v} Hz"
+            v = f"{v} Hz" if isinstance(v, (int, float)) else str(v)
         elif k == "warrantyYears":
             v = f"{v} 年"
         rows.append({"label": SPEC_LABELS.get(k, k), "value": str(v)})
@@ -575,10 +575,15 @@ def part_rows(specs: dict) -> list[dict]:
 
 
 def part_summary(typ: str, specs: dict, part: dict) -> tuple[str, str, str]:
-    """Returns (shortName, summary, perfTag)."""
+    """Returns (shortName, summary, perfTag). Explicit per-part overrides win."""
+    if part.get("shortName") or part.get("summary") or part.get("perfTag"):
+        short = part.get("shortName") or part.get("name", "")
+        summary = part.get("summary") or ""
+        perf = part.get("perfTag") or ""
+        return short, summary, perf
     s = specs
     if typ == "cpu":
-        short = part["name"].replace("Intel Core ", "").replace("AMD Ryzen ", "")
+        short = part["name"].replace("Intel Core ", "").replace("AMD ", "")
         fps = part.get("performance", {}).get("metrics", {})
         summary = f"{s.get('cores','')} · 最高 {s.get('boostClockGhz','')}GHz · {s.get('socket','')}"
         perf = f"游戏 {fps.get('gaming1440p','—')} · 生产力 {fps.get('productivity','—')}"
@@ -705,13 +710,16 @@ def build_parts(comp: dict) -> dict:
             grouped[group].append(row)
     presets_src = comp.get("meta", {}).get("buildTemplates", [])
     presets = []
-    order = ["build-intel-1080p-value", "build-amd-compact", "build-intel-2k", "build-amd-2k-highfps", "build-intel-ai-creator"]
+    order = ["build-intel-1080p-value", "build-amd-compact", "build-intel-2k", "build-amd-2k-highfps", "build-intel-ai-creator", "build-amd-4k-flagship", "build-intel-creator-flagship", "build-amd-dual-x3d"]
     names = {
         "build-intel-1080p-value": "1080p 入门",
         "build-amd-compact": "紧凑 mATX",
         "build-intel-2k": "2K 均衡",
         "build-amd-2k-highfps": "2K 高帧",
         "build-intel-ai-creator": "本地 AI 创作",
+        "build-amd-4k-flagship": "480Hz 双修旗舰",
+        "build-intel-creator-flagship": "Ultra 9 创作旗舰",
+        "build-amd-dual-x3d": "双 X3D 旗舰",
     }
     by_id = {p["id"]: p for arr in grouped.values() for p in arr}
     for ps in presets_src:
