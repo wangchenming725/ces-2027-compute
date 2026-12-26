@@ -53,10 +53,26 @@ try {
   const b = await c.evaluate(`({total: document.querySelector('.summary-total .amount').innerText, pill: document.querySelector('.state-pill').innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), title: document.title})`);
   console.log('ONLINE BUILD', JSON.stringify(b));
   ok(/13,873/.test(b.total) && b.pill.includes('可点亮'), 'builder default');
+  const cpus = await c.evaluate(`([...document.querySelectorAll('[data-set-part="cpu"] .opt-name')].map(e=>e.innerText))`);
+  console.log('ONLINE CPUS', JSON.stringify(cpus));
+  ok(cpus.some((x) => /Ryzen 9 9950X3D2/.test(x)), 'Ryzen 9 9950X3D2 CPU present');
+  ok(cpus.some((x) => /Ryzen 9 9950X3D/.test(x)), 'Ryzen 9 9950X3D CPU present');
+  ok(cpus.some((x) => /Ultra 9 285K/.test(x)), 'Ultra 9 285K CPU present');
+  const ces = await c.evaluate(`({badges: document.querySelectorAll('.opt-show').length, notice: document.querySelector('.builder-notice')?.innerText.slice(0,180)})`);
+  console.log('ONLINE CES PARTS', JSON.stringify(ces));
+  ok(ces.badges >= 5 && /CES 2027 新品/.test(ces.notice || ''), 'CES 2027 new parts visible');
   await c.click('[data-preset="build-amd-2k-highfps"]');
   const b2 = await c.evaluate(`({total: document.querySelector('.summary-total .amount').innerText, pill: document.querySelector('.state-pill').innerText})`);
   console.log('ONLINE BUILD PRESET', JSON.stringify(b2));
   ok(/26,056/.test(b2.total) && b2.pill.includes('可点亮'), 'builder AMD preset');
+  await c.click('[data-preset="build-amd-4k-flagship"]');
+  const b3 = await c.evaluate(`({total: document.querySelector('.summary-total .amount').innerText, pill: document.querySelector('.state-pill').innerText, cpu: document.querySelector('[data-set-part="cpu"].is-selected .opt-name')?.innerText})`);
+  console.log('ONLINE RYZEN9 PRESET', JSON.stringify(b3));
+  ok(/31,368/.test(b3.total) && b3.pill.includes('可点亮') && /Ryzen 9 9950X3D/.test(b3.cpu || ''), 'Ryzen 9 flagship preset');
+  await c.click('[data-set-part="monitor"][data-part-id="show-rog-pg32ucdn"]');
+  const b4 = await c.evaluate(`({total: document.querySelector('.summary-total .amount').innerText, label: document.querySelector('.summary-total .label')?.innerText, warning: [...document.querySelectorAll('.summary-card .compat-item.is-warn')].map(e=>e.innerText).join(' ')})`);
+  console.log('ONLINE CES MONITOR', JSON.stringify(b4));
+  ok(/26,369/.test(b4.total) && /待公布/.test(b4.label || '') && /CES 2027 新品/.test(b4.warning || ''), 'CES TBD monitor handling');
   await c.screenshot(path.resolve('shots/live-builder.png'));
 
   await c.goto(BASE + '#/article/dram-price-crisis', '.article-body');
