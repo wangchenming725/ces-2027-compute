@@ -58,6 +58,10 @@ try {
   ok(cpus.some((x) => /Ryzen 9 9950X3D2/.test(x)), 'Ryzen 9 9950X3D2 CPU present');
   ok(cpus.some((x) => /Ryzen 9 9950X3D/.test(x)), 'Ryzen 9 9950X3D CPU present');
   ok(cpus.some((x) => /Ultra 9 285K/.test(x)), 'Ultra 9 285K CPU present');
+  ok(cpus.some((x) => /Ryzen 5 7500F/.test(x)), 'entry Ryzen 5 7500F CPU present');
+  const gpus = await c.evaluate(`([...document.querySelectorAll('[data-set-part="gpu"] .opt-name')].map(e=>e.innerText))`);
+  console.log('ONLINE GPUS', JSON.stringify(gpus));
+  ok(gpus.some((x) => /RTX 5090/.test(x)) && gpus.some((x) => /RX 9060 XT/.test(x)) && gpus.some((x) => /RTX 5060 Ti/.test(x)), 'full GPU line-up present');
   const ces = await c.evaluate(`({badges: document.querySelectorAll('.opt-show').length, notice: document.querySelector('.builder-notice')?.innerText.slice(0,180)})`);
   console.log('ONLINE CES PARTS', JSON.stringify(ces));
   ok(ces.badges >= 5 && /CES 2027 新品/.test(ces.notice || ''), 'CES 2027 new parts visible');
@@ -73,6 +77,11 @@ try {
   const b4 = await c.evaluate(`({total: document.querySelector('.summary-total .amount').innerText, label: document.querySelector('.summary-total .label')?.innerText, warning: [...document.querySelectorAll('.summary-card .compat-item.is-warn')].map(e=>e.innerText).join(' ')})`);
   console.log('ONLINE CES MONITOR', JSON.stringify(b4));
   ok(/26,369/.test(b4.total) && /待公布/.test(b4.label || '') && /CES 2027 新品/.test(b4.warning || ''), 'CES TBD monitor handling');
+
+  await c.click('[data-preset="build-rtx-5090-flagship"]');
+  const b5 = await c.evaluate(`({total: document.querySelector('.summary-total .amount').innerText, pill: document.querySelector('.state-pill').innerText, gpu: document.querySelector('[data-set-part="gpu"].is-selected .opt-name')?.innerText, psu: document.querySelector('[data-set-part="psu"].is-selected .opt-name')?.innerText, cooler: document.querySelector('[data-set-part="cooler"].is-selected .opt-name')?.innerText, gameIndex: document.querySelector('.summary-metrics .sm-cell .v')?.innerText})`);
+  console.log('ONLINE RTX 5090 PRESET', JSON.stringify(b5));
+  ok(/49,113/.test(b5.total) && b5.pill.includes('可点亮') && /RTX 5090/.test(b5.gpu || '') && /1200W/.test(b5.psu || '') && /360 PRO/.test(b5.cooler || ''), 'RTX 5090 flagship preset live');
   await c.screenshot(path.resolve('shots/live-builder.png'));
 
   await c.goto(BASE + '#/article/dram-price-crisis', '.article-body');
