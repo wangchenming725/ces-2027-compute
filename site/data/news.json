@@ -1,9 +1,37 @@
 {
- "total": 30,
- "asOf": "2026-12-27T20:55:54.787Z",
+ "total": 31,
+ "asOf": "2026-12-27T22:55:26.716Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-cc5c3c6c14",
+   "title": "Akko 预告将于 2027 年在全球推出集成 AI 功能的 65% 薄键帽机械键盘",
+   "originalTitle": "Akko Teases 65% Low-Profile Mechanical Keyboard with AI Integrations for Global Launch in 2027",
+   "originalSummary": "With CES 2027 fast approaching, it's not a surprise to see brands starting to show off new products planned for launch in 2027, and Akko is no different. The peripherals maker known for its mechanical keyboards recently published a teaser on X revealing a new keyboard called the Linx68. Akko already launched the Linx68 in July 2026 in China , but it appears to be planning an international launch for the new keyboard as well as packing a few new tricks up its sleeve for that launch. The Linx68 has a fairly standard ",
+   "summary": "随着2027年国际消费类电子产品展览会（CES）的临近，各大品牌纷纷开始展示计划于2027年发布的新产品，这并不令人意外，而艾可（Akko）也不例外。这家以机械键盘闻名的外设制造商最近在X上发布了一段预告片，展示了一款名为Linx68的新键盘。Akko 已于 2026 年 7 月在中国推出了 Linx68，但该公司似乎正计划在全球范围内推出这款新键盘，并为此次发布准备了一些新花样。",
+   "keyPoints": [],
+   "category": "展会",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-27T22:24:24.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "Akko Teases 65% Low-Profile Mechanical Keyboard with AI Integrations for Global Launch in 2027",
+     "url": "https://www.techpowerup.com/356165/akko-teases-65-low-profile-mechanical-keyboard-with-ai-integrations-for-global-launch-in-2027",
+     "publishedAt": "2026-12-27T22:24:24.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "展会",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
   {
    "id": "auto-d78023d041",
    "title": "威刚预览传输速度达 28.5 GB/s 的 PCIe 6.0 SSD 和 SSD 支持的本地 AI",
