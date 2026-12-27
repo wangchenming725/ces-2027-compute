@@ -1,9 +1,37 @@
 {
- "total": 28,
- "asOf": "2026-12-26T22:53:39.259Z",
+ "total": 29,
+ "asOf": "2026-12-27T01:28:11.482Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-0248873803",
+   "title": "Mechrevo的CES预告片暗示将推出新款水冷游戏笔记本电脑",
+   "originalTitle": "Mechrevo's CES Teaser Hints at a New Water-Cooled Gaming Laptop",
+   "originalSummary": "Chinese brand Machrevo posted a CES 2027 teaser showing the back of a gaming laptop with pink and cyan lighting along its rear edge. There are no name or specs in the teaser, but Weibo tech blogger Gucheng Hardware thinks it's the water-cooled 2027 Yaoshi 16 Ultra. He analyzed the image and said the port layout has changed, and in the teaser, you can make out what look like Ethernet, HDMI, USB-A, and USB-C ports on the back. There are two round connectors there as well, which might be for the water cooler, but the ",
+   "summary": "中国品牌MACHREVO发布了一段CES 2027预告片，展示了一款游戏笔记本电脑的背面，其后缘带有粉色和青色灯光。预告片中没有提及名称或规格，但微博科技博主古城硬件认为这是水冷版2027款耀世16 Ultra。他分析了这张图片，并表示端口布局发生了变化。在预告片中，您可以看到背面上看起来像以太网、HDMI、USB-A和USB-C端口的接口。那里还有两个圆形接口，",
+   "keyPoints": [],
+   "category": "显示",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-26T23:31:54.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "Mechrevo's CES Teaser Hints at a New Water-Cooled Gaming Laptop",
+     "url": "https://www.techpowerup.com/356143/mechrevos-ces-teaser-hints-at-a-new-water-cooled-gaming-laptop",
+     "publishedAt": "2026-12-26T23:31:54.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显示",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
   {
    "id": "auto-48de503552",
    "title": "威刚CES 2027：PCIe 6.0企业级SSD首秀，16GB显存也能跑5倍体积大模型",
