@@ -1,9 +1,37 @@
 {
- "total": 29,
- "asOf": "2026-12-27T10:54:20.080Z",
+ "total": 30,
+ "asOf": "2026-12-27T13:15:40.970Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-d78023d041",
+   "title": "威刚预览传输速度达 28.5 GB/s 的 PCIe 6.0 SSD 和 SSD 支持的本地 AI",
+   "originalTitle": "ADATA previews PCIe 6.0 SSD reaching 28.5 GB/s and SSD-backed local AI",
+   "originalSummary": "ADATA’s enterprise brand TRUSTA plans to show a PCIe 6.0 SSD at CES 2027, alongside a liquid-cooled E1.S drive and a local-AI system that uses SSD storage as an extension for model data.",
+   "summary": "ADATA 的企业品牌 TRUSTA 计划在 CES 2027 上展示一款 PCIe 6.0 固态硬盘，以及一款液冷 E1.S 硬盘和一款使用固态硬盘存储作为模型数据扩展的本地 AI 系统。",
+   "keyPoints": [],
+   "category": "显示",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-27T12:47:00.000Z",
+   "sources": [
+    {
+     "name": "Guru3D",
+     "title": "ADATA previews PCIe 6.0 SSD reaching 28.5 GB/s and SSD-backed local AI",
+     "url": "https://www.guru3d.com/story/adata-previews-pcie-60-ssd-reaching-285-gb-s-and-ssdbacked-local-ai/",
+     "publishedAt": "2026-12-27T12:47:00.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显示",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
   {
    "id": "auto-0248873803",
    "title": "Mechrevo的CES预告片暗示将推出新款水冷游戏笔记本电脑",
