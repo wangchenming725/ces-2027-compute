@@ -1,6 +1,6 @@
 {
- "total": 36,
- "asOf": "2026-12-28T17:13:12.486Z",
+ "total": 37,
+ "asOf": "2026-12-28T19:16:46.739Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
@@ -29,6 +29,34 @@
     "CES 2027"
    ],
    "translation": "original"
+  },
+  {
+   "id": "auto-92597c9a50",
+   "title": "华擎在 2027 年 CES 展会前发布 480Hz OLED 和 520Hz IPS 电竞显示器",
+   "originalTitle": "ASRock unveils 480Hz OLED and 520Hz IPS gaming monitors ahead of CES 2027",
+   "originalSummary": "ASRock has announced two new gaming monitors ahead of CES 2027, including a 32-inch Tandem WOLED model capable of running at up to 480Hz and a 27-inch IPS display that can reach 520Hz. The post ASRock unveils 480Hz OLED and 520Hz IPS gaming monitors ahead of CES 2027 first appeared on KitGuru .",
+   "summary": "华擎在CES 2027展会前发布了两款新电竞显示器，包括一款32英寸Tandem WOLED型号，刷新率最高可达480Hz，以及一款27英寸IPS显示器，刷新率可达520Hz。文章《华擎在2027年CES展会前发布480Hz OLED和520Hz IPS游戏显示器》最初发表于KitGuru。",
+   "keyPoints": [],
+   "category": "显示",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-28T14:00:01.000Z",
+   "sources": [
+    {
+     "name": "KitGuru",
+     "title": "ASRock unveils 480Hz OLED and 520Hz IPS gaming monitors ahead of CES 2027",
+     "url": "https://www.kitguru.net/peripherals/monitors/matthew-wilson/asrock-unveils-480hz-oled-and-520hz-ips-gaming-monitors-ahead-of-ces-2027/",
+     "publishedAt": "2026-12-28T14:00:01.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显示",
+    "CES 2027"
+   ],
+   "translation": "machine"
   },
   {
    "id": "auto-84f2635801",
