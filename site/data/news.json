@@ -1,9 +1,61 @@
 {
- "total": 32,
- "asOf": "2026-12-28T07:52:46.888Z",
+ "total": 34,
+ "asOf": "2026-12-28T09:28:49.815Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-11ac768225",
+   "title": "机械革命预热旗舰轻薄游戏本，搭载 GeForce RTX 5090 笔记本电脑 GPU",
+   "summary": "IT之家 12 月 28 日消息，继此前展示的 集成尾灯的游戏本 后，机械革命 (Mechrevo) 近日接连对即将在 CES 2027 上公布的 PC 新品进行预热。 左：25 日；中：26 日；右：28 日 而在今日，机械革命预告了一款 搭载 NVIDIA（英伟达）GeForce RTX 5090 笔记本电脑 GPU 的旗舰级轻薄游戏本 。 IT之家注意到，市面上的轻薄游戏本此前多止步于 GeForce RTX 5070 笔记本电脑 GPU，除经典的雷蛇灵刃、微星绝影两大系列以及华硕 ROG 的幻以外， 少有采用更大封装 GPU 的款式 。机械革命将为这一赛道引入更多竞争。 此外，机械革命还预热了一款 疑似带屏外接水冷 的产品：26 日图片中屏幕右上方显示有“2027 耀世 16 Ultra”字样。",
+   "keyPoints": [],
+   "category": "显卡",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-28T08:15:04.000Z",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "机械革命预热旗舰轻薄游戏本，搭载 GeForce RTX 5090 笔记本电脑 GPU",
+     "url": "https://www.ithome.com/1/048/509.htm",
+     "publishedAt": "2026-12-28T08:15:04.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显卡",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
+  {
+   "id": "auto-0d6c76584a",
+   "title": "三星显示预告CES 2027新品：首款 1100 Hz QD-OLED 显示器面板将亮相",
+   "summary": "12月27日，三星显示发布公告，宣布将在明年1月于拉斯维加斯举行的 CES 2027 上展出多款全新 QD-OLED 显示器面板，包括首款支持 1100 Hz 刷新率的 27英寸产品，以及 1475万像素的 31.5英寸 5K 产品。 刷新率最高的就是这颗 27英寸 QD-OLED，它支持分辨率与刷新率双模式切换，高分辨率模式下为 600 Hz，高刷新率模式下可达 1100 Hz，而目前 OLED 显示器面板的纪录还是 720 Hz。刷新率越高，每秒能呈现的画面越多，在 FPS、赛车这类拼瞬间反应的游戏里，更早捕捉到对手动向往往就意味着胜势。 同场展出的还有 OLED 首创三模式技术的 31.5英寸 4K (3840 × 2160) 面板，默认 4K 360 Hz，高刷新率模式下可切换 520 Hz 或 680 Hz；面向职业电竞的 24.5英寸 560 Hz 也在名单之列。这批电竞面板均支持 VESA 的 DisplayHDR True Black 600 认证，是自发光显示器面板首次达到这一等级。 分辨率担当则是 31.5英寸 5K (5120 × 2880) 面板，像素密度 180 PPI，三星称其为迄今分辨率最高的 ",
+   "keyPoints": [],
+   "category": "显示",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-28T01:40:47.000Z",
+   "sources": [
+    {
+     "name": "超能网",
+     "title": "三星显示预告CES 2027新品：首款 1100 Hz QD-OLED 显示器面板将亮相",
+     "url": "https://www.expreview.com/119589.html",
+     "publishedAt": "2026-12-28T01:40:47.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显示",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
   {
    "id": "auto-f4080ba171",
    "title": "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述",
