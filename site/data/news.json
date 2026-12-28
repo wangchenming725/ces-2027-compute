@@ -1,9 +1,37 @@
 {
- "total": 37,
- "asOf": "2026-12-28T19:16:46.739Z",
+ "total": 38,
+ "asOf": "2026-12-28T21:00:20.799Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-0190979e9f",
+   "title": "华硕预告将在CES上发布新款无线ROG HE游戏键盘",
+   "originalTitle": "ASUS Teases New Wireless ROG HE Gaming Keyboard for CES Launch",
+   "originalSummary": "After proving that it could make a reasonably popular Hall effect gaming keyboard with the launch of the ROG Falchion Ace HFX gaming keyboard in 2025, the brand is apparently planning to release an update to the Hall effect keyboard at CES 2027. By the looks of things, the new Falchion HE keyboard will largely stick to the same form factor as the older model, that is to say a compact 65% layout, but it also looks like it will have several functionality updates that will make it more convenient and competitive with ",
+   "summary": "2025 年，该品牌推出了 ROG Falchion Ace HFX 游戏键盘，证明了自己有能力打造一款颇受欢迎的霍尔效应游戏键盘。如今，该品牌显然计划在 2027 年的 CES 上发布霍尔效应键盘的升级版。从目前的情况来看，新款 Falchion HE 键盘将基本沿用旧款的造型，即紧凑的 65% 布局，但它似乎也会在功能上进行多项更新，从而",
+   "keyPoints": [],
+   "category": "展会",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-28T19:25:10.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "ASUS Teases New Wireless ROG HE Gaming Keyboard for CES Launch",
+     "url": "https://www.techpowerup.com/356191/asus-teases-new-wireless-rog-he-gaming-keyboard-for-ces-launch",
+     "publishedAt": "2026-12-28T19:25:10.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "展会",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
   {
    "id": "auto-f6e0561c8e",
    "title": "TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热",
