@@ -1,9 +1,37 @@
 {
- "total": 34,
- "asOf": "2026-12-28T09:28:49.815Z",
+ "total": 35,
+ "asOf": "2026-12-28T11:12:34.499Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-84f2635801",
+   "title": "华硕从其CES 2027 ROG预告片中删除了下一代显卡",
+   "originalTitle": "ASUS Removes Next-Generation Graphics Cards From Its CES 2027 ROG Teaser",
+   "originalSummary": "ASUS has revised the wording of its ROG CES 2027 announcement. The original release referred to “next-generation graphics cards and power solutions. ” The current version instead promises “innovative graphics card and power solutions.",
+   "summary": "华硕修改了其ROG CES 2027公告的措辞。最初的发布稿中提到“下一代显卡和电源解决方案”。而当前版本则承诺“创新的显卡和电源解决方案”。",
+   "keyPoints": [],
+   "category": "显卡",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-28T10:14:00.000Z",
+   "sources": [
+    {
+     "name": "Guru3D",
+     "title": "ASUS Removes Next-Generation Graphics Cards From Its CES 2027 ROG Teaser",
+     "url": "https://www.guru3d.com/story/asus-removes-nextgeneration-graphics-cards-from-its-ces-2027-rog-teaser/",
+     "publishedAt": "2026-12-28T10:14:00.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显卡",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
   {
    "id": "auto-11ac768225",
    "title": "机械革命预热旗舰轻薄游戏本，搭载 GeForce RTX 5090 笔记本电脑 GPU",
