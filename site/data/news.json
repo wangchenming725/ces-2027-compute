@@ -1,9 +1,35 @@
 {
- "total": 31,
- "asOf": "2026-12-28T01:38:23.839Z",
+ "total": 32,
+ "asOf": "2026-12-28T03:11:38.858Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-f4080ba171",
+   "title": "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述",
+   "summary": "IT之家 12 月 28 日消息，参考台媒 UNIKO's Hardware 的发现和 Wayback Machine 的记录，华硕 (ASUS) 已于协调世界时 12 月 15 日 08:00:02 到 12 月 16 日 02:31:50 期间修改了玩家国度 (ROG) 的 CES 2027 预热新闻稿， 调整了部分表述 。 原始： This year's lineup will feature next-generation graphics cards and power solutions…… 今（此处指 2027）年的展品阵容将包括新一代的显卡和电源解决方案…… 当前： This year's lineup will feature innovative graphics card and power solutions…… 今年的展品阵容将包括创新的显卡和电源解决方案…… 可以看到， 华硕在相关文段中以“创新的”这个形容词替代“新一代的” 。 从目前的情况来看，NVIDIA（英伟达）、AMD（超威）、Intel（英特尔） 三家都不会在 2027 年初推出新一代消费级图形显卡架构 。华硕的原始表述更可能指向其作为",
+   "keyPoints": [],
+   "category": "显卡",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-28T01:18:59.000Z",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述",
+     "url": "https://www.ithome.com/1/048/299.htm",
+     "publishedAt": "2026-12-28T01:18:59.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显卡",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
   {
    "id": "auto-cc5c3c6c14",
    "title": "Akko 预告将于 2027 年在全球推出集成 AI 功能的 65% 薄键帽机械键盘",
