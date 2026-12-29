@@ -1,9 +1,35 @@
 {
- "total": 40,
- "asOf": "2026-12-29T11:10:44.096Z",
+ "total": 41,
+ "asOf": "2026-12-29T13:27:13.214Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-ebd30c2572",
+   "title": "机械革命官宣 CES 2027 展出采用维信诺 ViP OLED 显示面板的产品",
+   "summary": "IT之家 12 月 29 日消息，机械革命 (Mechrevo) 今日宣布将在 CES 2027 展出采用维信诺 ViP OLED 显示面板的产品。 此前有消息传出，维信诺向机械革命交付了合肥 V3 (Gen6) 生产线制造的 16\" 2.8K 240Hz 笔电 ViP OLED 面板 。维信诺还将向机械革命供应来自合肥 V5 (Gen8.6) 生产线制造的 ViP OLED 产品。 ViP OLED 属于无精细金属掩膜（FMM-less）家族中的光刻图案化技术路线， 开口率可达 69% ，功耗降低至多 38%，理论上结合叠层技术后亮度可提升 4 倍、寿命可提升 6 倍，还能提供更低的视角色偏、更广的色域覆盖。",
+   "keyPoints": [],
+   "category": "显示",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-29T11:19:39.000Z",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "机械革命官宣 CES 2027 展出采用维信诺 ViP OLED 显示面板的产品",
+     "url": "https://www.ithome.com/1/049/357.htm",
+     "publishedAt": "2026-12-29T11:19:39.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显示",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
   {
    "id": "auto-765438c180",
    "title": "曝英特尔计划 2028 年推出 Xe5 数据中心推理 GPU，采用 Intel 18A-P 工艺",
