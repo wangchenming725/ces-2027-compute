@@ -1376,6 +1376,7 @@ kbd {
 .bg-title h3 { font-family: var(--font-display); font-size: 17px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .bg-title .tag-req { font-family: var(--font-mono); font-size: 7.5px; letter-spacing: 0.06em; color: var(--lime); border: 1px solid rgba(201, 255, 69, 0.25); border-radius: 3px; padding: 2px 5px; font-weight: 500; }
 .bg-title .tag-req--opt { color: var(--muted); border-color: var(--line); }
+.bg-title .tag-count { font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.04em; color: var(--dim); border: 1px solid var(--line); border-radius: 3px; padding: 2px 5px; font-weight: 400; white-space: nowrap; }
 .bg-title p { font-size: 10.5px; color: var(--dim); margin-top: 2px; line-height: 1.5; }
 .bg-selected { text-align: right; flex: none; max-width: 230px; }
 .bg-selected .k { font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.06em; color: var(--dim); display: block; }

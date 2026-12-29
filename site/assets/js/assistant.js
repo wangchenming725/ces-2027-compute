@@ -164,13 +164,16 @@ function detectBrand(q) {
    -------------------------------------------------------------------------- */
 
 function introAnswer() {
+  const d = getData();
+  const partCount = Object.values(d.parts.parts || {}).flat().length;
+  const partAsOf = d.parts.dataCutoff || d.site.dataCutoff;
   return {
     html: `<p><strong>我是「前沿助手」</strong>——这个站点里的 AI 问答层。</p>
-      <p>默认在浏览器内检索本站的 <strong>28 个 CES 2027 产品 / 平台</strong>、新闻流和 <strong>31 个选装参考件</strong>，再按产品、价格、对比、选装、日程等意图生成带来源的回答。这个过程<strong>不联网、不发送问题</strong>。</p>
+      <p>默认在浏览器内检索本站的 <strong>${esc(d.products.total)} 个 CES 2027 产品 / 平台</strong>、新闻流和 <strong>${partCount} 个选装参考件</strong>，再按产品、价格、对比、选装、日程等意图生成带来源的回答。这个过程<strong>不联网、不发送问题</strong>。</p>
       <ul>
         <li><strong>联网增强（默认关闭）</strong>：开启后会把问题和检索到的站内上下文交给在线模型润色；如果配置了 DeepSeek API Key，会优先走 DeepSeek 官方接口，否则尝试免费备用模型，失败则自动回退本地。</li>
         <li><strong>能做什么</strong>：查产品参数与价格、比较两款产品、按预算推荐配置、解释行情、列新品、看 CES 日程。</li>
-        <li><strong>边界</strong>：资料截至 2026-12-26；本站没有收录的新品或实时价格，我会直接说没有，而不是编造。</li>
+        <li><strong>边界</strong>：产品/新闻资料截至 2026-12-26，选装与价格参考更新至 ${esc(partAsOf)}；本站没有收录的新品或实时价格，我会直接说没有，而不是编造。</li>
       </ul>
       <p>你可以直接问：<em>“HP EliteBook X G3i 的 NPU 是多少？”</em> 或 <em>“预算 1.5 万，2K 游戏机怎么配？”</em></p>`,
     citations: [{ label: '模拟选装', href: '#/build', local: true }, { label: '方法与来源', href: '#/about', local: true }],
@@ -510,7 +513,7 @@ function generalAnswer(q) {
     const knownText = results.map((r) => r.doc.lowerText + ' ' + r.doc.lowerTitle).join(' ');
     if (modelTokens.some((t) => !knownText.includes(t))) {
       return {
-        html: `<p>截至 ${esc(dateLong(getData().site.dataCutoff))}，本站<strong>没有收录 ${esc(modelTokens.join('、'))} 的 CES 2027 发布信息</strong>，也没有可靠来源支撑它的规格或价格；我不会替它编一个数字。</p><p>目前选装器收录的在售参考显卡是 Arc B580、RTX 5060、RX 9070 XT 与 RTX 5070 Ti。如果你问的是 CES 2027 有没有新一代显卡，公开信息仍不确定——NVIDIA 与 AMD 的重心在 AI 服务器，当前没有确认的新一代游戏 GPU 发布。</p>`,
+        html: `<p>截至 ${esc(dateLong(getData().site.dataCutoff))}，本站<strong>没有收录 ${esc(modelTokens.join('、'))} 的 CES 2027 发布信息</strong>，也没有可靠来源支撑它的规格或价格；我不会替它编一个数字。</p><p>目前选装器收录的在售参考显卡包括：${esc(pricedGpuList())}。如果你问的是 CES 2027 有没有新一代显卡，公开信息仍不确定——NVIDIA 与 AMD 的重心在 AI 服务器，当前没有确认的新一代游戏 GPU 发布。</p>`,
         citations: [{ label: '显卡行情分析', href: '#/news/gpu-price-divergence', local: true }, { label: '浏览产品库', href: '#/products', local: true }],
         contextDocs: searchDocs('显卡 行情 RTX 5070 Ti', { types: ['news'], limit: 1 }).map((x) => x.doc),
       };
@@ -550,9 +553,17 @@ function generalAnswer(q) {
   };
 }
 
+function pricedGpuList() {
+  const gpus = getData().parts.parts.gpu || [];
+  return gpus
+    .filter((p) => p.status === 'current' && p.priceCny != null)
+    .map((p) => p.shortName || p.name)
+    .join('、');
+}
+
 function unknownModelAnswer(tokens) {
   return {
-    html: `<p>截至 ${esc(dateLong(getData().site.dataCutoff))}，本站<strong>没有收录 ${esc(tokens.join('、').toUpperCase())} 的 CES 2027 发布信息</strong>，也没有可靠来源支撑它的规格或价格；我不会替它编一个数字。</p><p>目前选装器收录的在售参考显卡是 Arc B580、RTX 5060、RX 9070 XT 与 RTX 5070 Ti。如果你问的是 CES 2027 有没有新一代显卡，公开信息仍不确定——NVIDIA 与 AMD 的重心在 AI 服务器，当前没有确认的新一代游戏 GPU 发布。</p>`,
+    html: `<p>截至 ${esc(dateLong(getData().site.dataCutoff))}，本站<strong>没有收录 ${esc(tokens.join('、').toUpperCase())} 的 CES 2027 发布信息</strong>，也没有可靠来源支撑它的规格或价格；我不会替它编一个数字。</p><p>目前选装器收录的在售参考显卡包括：${esc(pricedGpuList())}。如果你问的是 CES 2027 有没有新一代显卡，公开信息仍不确定——NVIDIA 与 AMD 的重心在 AI 服务器，当前没有确认的新一代游戏 GPU 发布。</p>`,
     citations: [{ label: '显卡行情分析', href: '#/news/gpu-price-divergence', local: true }, { label: '浏览产品库', href: '#/products', local: true }],
     contextDocs: searchDocs('显卡 行情 RTX 5070 Ti', { types: ['news'], limit: 1 }).map((x) => x.doc),
   };

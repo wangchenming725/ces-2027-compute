@@ -1,29 +1,29 @@
 {
  "meta": {
   "project": "CES 2027 电脑组件与选装模拟器",
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-29",
   "region": "中国大陆（CNY）",
   "currency": "CNY",
-  "priceDisclaimer": "价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动",
-  "priceMethod": "以 2026-12 京东自营/天猫/ZOL/慢慢买/超能网等公开页面可见的到手价、参考价或活动价为锚点，取常见成交区间中位并取整（个别保留小数）；不含运费、装机服务费、操作系统与延保。促销、地区仓、PLUS/国补、散片/盒装会造成 ±10%–30% 甚至更大差异；内存与显卡受行情影响最大，请在页面实时复核。标为 estimate 的条目为区间推断，不是页面直接报价。",
+  "priceDisclaimer": "价格为 2026-12 中国市场估算/含税参考（新增选装件核对于 2026-12-29），非官方定价，会波动",
+  "priceMethod": "以 2026-12 京东自营/天猫/ZOL/慢慢买/超能网等公开页面可见的到手价、参考价或活动价为锚点，取常见成交区间中位并取整（个别保留小数）；不含运费、装机服务费、操作系统与延保。促销、地区仓、PLUS/国补、散片/盒装会造成 ±10%–30% 甚至更大差异；内存与显卡受行情影响最大，请在页面实时复核。标为 estimate 的条目为区间推断，不是页面直接报价。 2026-12-29 扩充：新增 79 款在售参考件，价格优先取 ZOL 中关村在线 2026-12 报价库、IT168 显示器导购等同日公开页面；缺乏直接报价的条目按同档行情推算并标为 estimate/低置信度。",
   "taxNote": "含税参考（中国大陆零售含 13% 增值税口径）；不构成购买邀约。",
   "statusMeaning": {
-   "current": "2026-12-26 已在售、可作为装机选件的参考件（在售参考件）。",
+   "current": "2026-12-26 已在售、或 2026-12-29 补入的在售参考件（可作为装机选件的参考件）。",
    "showcase": "CES 2027 展出/发布或可靠前瞻的新品，价格通常未公布，仅作展示，不进入一键预算与兼容校验。"
   },
   "counts": {
    "cpu": 13,
-   "motherboard": 4,
-   "memory": 3,
-   "ssd": 4,
-   "gpu": 9,
-   "case": 2,
-   "psu": 4,
-   "cooler": 3,
-   "monitor": 8,
-   "peripheral": 3,
-   "currentTotal": 48,
-   "showcaseTotal": 18
+   "motherboard": 12,
+   "memory": 11,
+   "ssd": 12,
+   "gpu": 13,
+   "case": 11,
+   "psu": 11,
+   "cooler": 11,
+   "monitor": 16,
+   "peripheral": 33,
+   "currentTotal": 138,
+   "showcaseTotal": 13
   },
   "compatibilityRules": [
    "CPU.socket 必须等于 motherboard.socket：LGA1851 仅配 Z890；AM5 仅配 B850。",
@@ -1553,6 +1553,568 @@
      "accent": "#6b7cff",
      "alt": "铭瑄 MS-Terminator Z890-C WIFI 主板图标"
     }
+   },
+   {
+    "id": "mb-msi-mag-b850m-mortar-max-wifi",
+    "name": "MSI MAG B850M MORTAR MAX WIFI",
+    "brand": "MSI",
+    "type": "motherboard",
+    "category": "主板",
+    "shortName": "MSI MAG B850M MORTAR MAX",
+    "summary": "AMD B850 · mATX · Wi-Fi 7 · 3× M.2",
+    "perfTag": "3× M.2",
+    "priceCny": 1349,
+    "priceRangeCny": [
+     1299,
+     1399
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "chipset": "AMD B850",
+     "socket": "AM5",
+     "formFactor": "mATX",
+     "memoryType": "DDR5",
+     "memorySlots": 4,
+     "maxMemoryGb": 256,
+     "pcieX16": "PCIe 5.0 x16",
+     "m2Slots": 3,
+     "m2Pcie5Slots": 1,
+     "lan": "2.5GbE",
+     "wifi": "Wi-Fi 7",
+     "usb": "USB 20Gbps / USB-C（以官方为准）"
+    },
+    "compatibility": {
+     "socket": "AM5",
+     "memoryType": "DDR5",
+     "formFactor": "mATX",
+     "supportedCpuSeries": [
+      "Ryzen 7000",
+      "Ryzen 9000"
+     ],
+     "gpuSlots": 1,
+     "requiresCaseFormFactors": [
+      "mATX",
+      "ITX"
+     ],
+     "note": "AM5 平台，DDR5 内存；主板板型 mATX，请选择支持该板型的机箱。"
+    },
+    "performance": {
+     "score": 90,
+     "metrics": {
+      "gaming1080p": 90,
+      "gaming1440p": 90,
+      "productivity": 90
+     },
+     "note": "主板指数为供电/扩展/网络/口碑综合估算，非实测。"
+    },
+    "why": "AM5 紧凑迫击炮：14+2+1 路供电、Wi-Fi 7 与 2.5G 网卡，适合 9600X/9700X/9800X3D 搭 mATX 机箱。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：主板 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/motherboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "motherboard",
+     "accent": "#e74c3c",
+     "alt": "MSI MAG B850M MORTAR MAX WIFI 图标"
+    }
+   },
+   {
+    "id": "mb-colorful-battle-ax-b850m-plus-s-wifi7",
+    "name": "七彩虹 BATTLE-AX B850M-PLUS S WIFI7 V14",
+    "brand": "七彩虹",
+    "type": "motherboard",
+    "category": "主板",
+    "shortName": "七彩虹 B850M-PLUS S WIFI7",
+    "summary": "AMD B850 · mATX · Wi-Fi 7 · 2× M.2",
+    "perfTag": "2× M.2",
+    "priceCny": 799,
+    "priceRangeCny": [
+     749,
+     849
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "chipset": "AMD B850",
+     "socket": "AM5",
+     "formFactor": "mATX",
+     "memoryType": "DDR5",
+     "memorySlots": 4,
+     "maxMemoryGb": 192,
+     "pcieX16": "PCIe 5.0 x16",
+     "m2Slots": 2,
+     "m2Pcie5Slots": 1,
+     "lan": "2.5GbE",
+     "wifi": "Wi-Fi 7",
+     "usb": "USB 10Gbps / USB-C（以官方为准）"
+    },
+    "compatibility": {
+     "socket": "AM5",
+     "memoryType": "DDR5",
+     "formFactor": "mATX",
+     "supportedCpuSeries": [
+      "Ryzen 7000",
+      "Ryzen 9000"
+     ],
+     "gpuSlots": 1,
+     "requiresCaseFormFactors": [
+      "mATX",
+      "ITX"
+     ],
+     "note": "AM5 平台，DDR5 内存；主板板型 mATX，请选择支持该板型的机箱。"
+    },
+    "performance": {
+     "score": 78,
+     "metrics": {
+      "gaming1080p": 78,
+      "gaming1440p": 78,
+      "productivity": 78
+     },
+     "note": "主板指数为供电/扩展/网络/口碑综合估算，非实测。"
+    },
+    "why": "¥799 的 AM5 mATX 入口：Wi-Fi 7、2.5G 网卡与 PCIe 5.0 显卡槽，适合 7500F/9600X 的预算主机。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：主板 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/motherboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "motherboard",
+     "accent": "#1abc9c",
+     "alt": "七彩虹 BATTLE-AX B850M-PLUS S WIFI7 V14 图标"
+    }
+   },
+   {
+    "id": "mb-asus-rog-strix-b850-e-gaming-wifi",
+    "name": "ASUS ROG STRIX B850-E GAMING WIFI",
+    "brand": "ASUS ROG",
+    "type": "motherboard",
+    "category": "主板",
+    "shortName": "ROG STRIX B850-E",
+    "summary": "AMD B850 · ATX · Wi-Fi 7 · 4× M.2",
+    "perfTag": "4× M.2",
+    "priceCny": 2799,
+    "priceRangeCny": [
+     2599,
+     2899
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "chipset": "AMD B850",
+     "socket": "AM5",
+     "formFactor": "ATX",
+     "memoryType": "DDR5",
+     "memorySlots": 4,
+     "maxMemoryGb": 256,
+     "pcieX16": "PCIe 5.0 x16",
+     "m2Slots": 4,
+     "m2Pcie5Slots": 2,
+     "lan": "2.5GbE",
+     "wifi": "Wi-Fi 7",
+     "usb": "USB4 / USB 20Gbps（以官方为准）"
+    },
+    "compatibility": {
+     "socket": "AM5",
+     "memoryType": "DDR5",
+     "formFactor": "ATX",
+     "supportedCpuSeries": [
+      "Ryzen 7000",
+      "Ryzen 9000"
+     ],
+     "gpuSlots": 1,
+     "requiresCaseFormFactors": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "note": "AM5 平台，DDR5 内存；主板板型 ATX，请选择支持该板型的机箱。"
+    },
+    "performance": {
+     "score": 95,
+     "metrics": {
+      "gaming1080p": 95,
+      "gaming1440p": 95,
+      "productivity": 95
+     },
+     "note": "主板指数为供电/扩展/网络/口碑综合估算，非实测。"
+    },
+    "why": "AM5 高端 ATX：更强调供电与扩展，4× M.2、2 个 PCIe 5.0 M.2 与 Wi-Fi 7，适合 9950X3D/9950X3D2。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：主板 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/motherboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "motherboard",
+     "accent": "#f39c12",
+     "alt": "ASUS ROG STRIX B850-E GAMING WIFI 图标"
+    }
+   },
+   {
+    "id": "mb-gigabyte-b650m-gaming-wifi",
+    "name": "技嘉 B650M GAMING WIFI",
+    "brand": "GIGABYTE",
+    "type": "motherboard",
+    "category": "主板",
+    "shortName": "技嘉 B650M GAMING WIFI",
+    "summary": "AMD B650 · mATX · Wi-Fi 6E · 2× M.2",
+    "perfTag": "2× M.2",
+    "priceCny": 749,
+    "priceRangeCny": [
+     699,
+     799
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "chipset": "AMD B650",
+     "socket": "AM5",
+     "formFactor": "mATX",
+     "memoryType": "DDR5",
+     "memorySlots": 2,
+     "maxMemoryGb": 96,
+     "pcieX16": "PCIe 4.0 x16",
+     "m2Slots": 2,
+     "m2Pcie5Slots": 0,
+     "lan": "2.5GbE",
+     "wifi": "Wi-Fi 6E",
+     "usb": "USB 10Gbps（以官方为准）"
+    },
+    "compatibility": {
+     "socket": "AM5",
+     "memoryType": "DDR5",
+     "formFactor": "mATX",
+     "supportedCpuSeries": [
+      "Ryzen 7000",
+      "Ryzen 9000"
+     ],
+     "gpuSlots": 1,
+     "requiresCaseFormFactors": [
+      "mATX",
+      "ITX"
+     ],
+     "note": "AM5 平台，DDR5 内存；主板板型 mATX，请选择支持该板型的机箱。"
+    },
+    "performance": {
+     "score": 70,
+     "metrics": {
+      "gaming1080p": 70,
+      "gaming1440p": 70,
+      "productivity": 70
+     },
+     "note": "主板指数为供电/扩展/网络/口碑综合估算，非实测。"
+    },
+    "why": "最低价 AM5 入口之一：2 条 DIMM、PCIe 4.0 显卡槽，适合 7500F/9600X 的轻度游戏主机；装 PCIe 5.0 SSD 会降到 4.0。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：主板 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/motherboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "motherboard",
+     "accent": "#e67e22",
+     "alt": "技嘉 B650M GAMING WIFI 图标"
+    }
+   },
+   {
+    "id": "mb-msi-mag-b860m-mortar-wifi",
+    "name": "MSI MAG B860M MORTAR WIFI",
+    "brand": "MSI",
+    "type": "motherboard",
+    "category": "主板",
+    "shortName": "MSI MAG B860M MORTAR WIFI",
+    "summary": "Intel B860 · mATX · Wi-Fi 7 · 3× M.2",
+    "perfTag": "3× M.2",
+    "priceCny": 1499,
+    "priceRangeCny": [
+     1399,
+     1599
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "chipset": "Intel B860",
+     "socket": "LGA1851",
+     "formFactor": "mATX",
+     "memoryType": "DDR5",
+     "memorySlots": 4,
+     "maxMemoryGb": 256,
+     "pcieX16": "PCIe 5.0 x16",
+     "m2Slots": 3,
+     "m2Pcie5Slots": 1,
+     "lan": "2.5GbE",
+     "wifi": "Wi-Fi 7",
+     "usb": "USB 20Gbps / USB-C（以官方为准）"
+    },
+    "compatibility": {
+     "socket": "LGA1851",
+     "memoryType": "DDR5",
+     "formFactor": "mATX",
+     "supportedCpuSeries": [
+      "Core Ultra 200S",
+      "Core Ultra 200S Plus（需 BIOS 支持）"
+     ],
+     "gpuSlots": 1,
+     "requiresCaseFormFactors": [
+      "mATX",
+      "ITX"
+     ],
+     "note": "LGA1851 平台，DDR5 内存；主板板型 mATX，请选择支持该板型的机箱。"
+    },
+    "performance": {
+     "score": 90,
+     "metrics": {
+      "gaming1080p": 90,
+      "gaming1440p": 90,
+      "productivity": 90
+     },
+     "note": "主板指数为供电/扩展/网络/口碑综合估算，非实测。"
+    },
+    "why": "LGA1851 的 mATX 迫击炮：Wi-Fi 7、2.5G 网卡与 PCIe 5.0 M.2，适合 250K Plus/270K Plus 的紧凑主机。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：主板 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/motherboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "motherboard",
+     "accent": "#e74c3c",
+     "alt": "MSI MAG B860M MORTAR WIFI 图标"
+    }
+   },
+   {
+    "id": "mb-gigabyte-b860m-aorus-pro-wifi7",
+    "name": "技嘉 B860M AORUS PRO WIFI7",
+    "brand": "GIGABYTE",
+    "type": "motherboard",
+    "category": "主板",
+    "shortName": "技嘉 B860M AORUS PRO WIFI7",
+    "summary": "Intel B860 · mATX · Wi-Fi 7 · 3× M.2",
+    "perfTag": "3× M.2",
+    "priceCny": 1599,
+    "priceRangeCny": [
+     1499,
+     1699
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "chipset": "Intel B860",
+     "socket": "LGA1851",
+     "formFactor": "mATX",
+     "memoryType": "DDR5",
+     "memorySlots": 4,
+     "maxMemoryGb": 256,
+     "pcieX16": "PCIe 5.0 x16",
+     "m2Slots": 3,
+     "m2Pcie5Slots": 1,
+     "lan": "2.5GbE",
+     "wifi": "Wi-Fi 7",
+     "usb": "USB 20Gbps / USB-C（以官方为准）"
+    },
+    "compatibility": {
+     "socket": "LGA1851",
+     "memoryType": "DDR5",
+     "formFactor": "mATX",
+     "supportedCpuSeries": [
+      "Core Ultra 200S",
+      "Core Ultra 200S Plus（需 BIOS 支持）"
+     ],
+     "gpuSlots": 1,
+     "requiresCaseFormFactors": [
+      "mATX",
+      "ITX"
+     ],
+     "note": "LGA1851 平台，DDR5 内存；主板板型 mATX，请选择支持该板型的机箱。"
+    },
+    "performance": {
+     "score": 89,
+     "metrics": {
+      "gaming1080p": 89,
+      "gaming1440p": 89,
+      "productivity": 89
+     },
+     "note": "主板指数为供电/扩展/网络/口碑综合估算，非实测。"
+    },
+    "why": "AORUS 入门：12+1+2 相供电与显卡快拆，Wi-Fi 7 + 2.5G 网卡，适合 250K Plus/270K Plus 的中端 Intel 主机。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：主板 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/motherboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "motherboard",
+     "accent": "#f1c40f",
+     "alt": "技嘉 B860M AORUS PRO WIFI7 图标"
+    }
+   },
+   {
+    "id": "mb-gigabyte-z890m-aorus-elite-wifi7",
+    "name": "技嘉 Z890M AORUS ELITE WIFI7",
+    "brand": "GIGABYTE",
+    "type": "motherboard",
+    "category": "主板",
+    "shortName": "技嘉 Z890M AORUS ELITE",
+    "summary": "Intel Z890 · mATX · Wi-Fi 7 · 3× M.2",
+    "perfTag": "3× M.2",
+    "priceCny": 1999,
+    "priceRangeCny": [
+     1899,
+     2099
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "chipset": "Intel Z890",
+     "socket": "LGA1851",
+     "formFactor": "mATX",
+     "memoryType": "DDR5",
+     "memorySlots": 4,
+     "maxMemoryGb": 256,
+     "pcieX16": "PCIe 5.0 x16",
+     "m2Slots": 3,
+     "m2Pcie5Slots": 1,
+     "lan": "2.5GbE",
+     "wifi": "Wi-Fi 7",
+     "usb": "USB4 / USB 20Gbps（以官方为准）"
+    },
+    "compatibility": {
+     "socket": "LGA1851",
+     "memoryType": "DDR5",
+     "formFactor": "mATX",
+     "supportedCpuSeries": [
+      "Core Ultra 200S",
+      "Core Ultra 200S Plus（需 BIOS 支持）"
+     ],
+     "gpuSlots": 1,
+     "requiresCaseFormFactors": [
+      "mATX",
+      "ITX"
+     ],
+     "note": "LGA1851 平台，DDR5 内存；主板板型 mATX，请选择支持该板型的机箱。"
+    },
+    "performance": {
+     "score": 92,
+     "metrics": {
+      "gaming1080p": 92,
+      "gaming1440p": 92,
+      "productivity": 92
+     },
+     "note": "主板指数为供电/扩展/网络/口碑综合估算，非实测。"
+    },
+    "why": "Z890 的 mATX 版本：保留 PCIe 5.0 与 Wi-Fi 7，适合想用 285K/270K Plus 又坚持小机箱的用户。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：主板 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/motherboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "motherboard",
+     "accent": "#e67e22",
+     "alt": "技嘉 Z890M AORUS ELITE WIFI7 图标"
+    }
+   },
+   {
+    "id": "mb-asus-rog-strix-z890-a-gaming-wifi-s",
+    "name": "ASUS ROG STRIX Z890-A GAMING WIFI S 吹雪",
+    "brand": "ASUS ROG",
+    "type": "motherboard",
+    "category": "主板",
+    "shortName": "ROG STRIX Z890-A 吹雪",
+    "summary": "Intel Z890 · ATX · Wi-Fi 7 · 4× M.2",
+    "perfTag": "4× M.2",
+    "priceCny": 3599,
+    "priceRangeCny": [
+     3399,
+     3699
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "chipset": "Intel Z890",
+     "socket": "LGA1851",
+     "formFactor": "ATX",
+     "memoryType": "DDR5",
+     "memorySlots": 4,
+     "maxMemoryGb": 192,
+     "pcieX16": "PCIe 5.0 x16",
+     "m2Slots": 4,
+     "m2Pcie5Slots": 2,
+     "lan": "2.5GbE",
+     "wifi": "Wi-Fi 7",
+     "usb": "USB4 / USB 20Gbps（以官方为准）"
+    },
+    "compatibility": {
+     "socket": "LGA1851",
+     "memoryType": "DDR5",
+     "formFactor": "ATX",
+     "supportedCpuSeries": [
+      "Core Ultra 200S",
+      "Core Ultra 200S Plus（需 BIOS 支持）"
+     ],
+     "gpuSlots": 1,
+     "requiresCaseFormFactors": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "note": "LGA1851 平台，DDR5 内存；主板板型 ATX，请选择支持该板型的机箱。"
+    },
+    "performance": {
+     "score": 96,
+     "metrics": {
+      "gaming1080p": 96,
+      "gaming1440p": 96,
+      "productivity": 96
+     },
+     "note": "主板指数为供电/扩展/网络/口碑综合估算，非实测。"
+    },
+    "why": "Intel 高端白色 ATX：16+1+2+2 相供电、4× M.2、Wi-Fi 7 与 2.5G 网卡，适合 285K/270K Plus 创作旗舰。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：主板 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/motherboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "motherboard",
+     "accent": "#ecf0f1",
+     "alt": "ASUS ROG STRIX Z890-A GAMING WIFI S 吹雪 图标"
+    }
    }
   ],
   "memory": [
@@ -1752,6 +2314,486 @@
      "icon": "memory",
      "accent": "#9b59b6",
      "alt": "雷克沙 64GB DDR5 内存图标"
+    }
+   },
+   {
+    "id": "ram-kingbank-silver-16gb-6000",
+    "name": "金百达 银爵 DDR5-6000 C36 16GB（8GB×2）",
+    "brand": "KINGBANK",
+    "type": "memory",
+    "category": "内存",
+    "shortName": "金百达 银爵 16GB",
+    "summary": "8GB×2 · DDR5-6000 · CL36-36-36-80 · 高 34mm",
+    "perfTag": "16GB",
+    "priceCny": 1699,
+    "priceRangeCny": [
+     1599,
+     1799
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 2026-12 内存行情与同系列 32GB 套条价格推算 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 16,
+     "kit": "8GB×2",
+     "type": "DDR5",
+     "speedMtps": 6000,
+     "latency": "CL36-36-36-80",
+     "voltageV": 1.35,
+     "profile": "Intel XMP 3.0 / AMD EXPO",
+     "heightMm": 34,
+     "rgb": false
+    },
+    "compatibility": {
+     "memoryType": "DDR5",
+     "formFactor": "DIMM（桌面 UDIMM）",
+     "speedSupport": "AM5 甜点 6000（1:1）；更高频率可向下兼容或在 BIOS 开启 EXPO/XMP；Intel 200S Plus 支持更高频率",
+     "slotsNeeded": 2,
+     "maxHeightClearanceMm": 43,
+     "note": "套条 8GB×2，占用 2 条 DIMM；马甲高约 34mm，搭配 43mm 避让的风冷需确认是否干涉。"
+    },
+    "performance": {
+     "score": 74,
+     "metrics": {
+      "gaming1080p": 74,
+      "gaming1440p": 74,
+      "productivity": 74
+     },
+     "note": "内存指数按带宽、时序、容量综合估算；2026-12 价格波动大。"
+    },
+    "why": "16GB 双通道入门套装：价格约为 32GB 套条的一半，适合 1080p 游戏与轻度办公；本地 AI / 4K 剪辑会不够用。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：内存 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/memory/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "memory",
+     "accent": "#2ecc71",
+     "alt": "金百达 银爵 DDR5-6000 C36 16GB（8GB×2） 图标"
+    }
+   },
+   {
+    "id": "ram-kingston-fury-beast-32gb-6000",
+    "name": "金士顿 FURY Beast DDR5-6000 C40 32GB（16GB×2）",
+    "brand": "Kingston",
+    "type": "memory",
+    "category": "内存",
+    "shortName": "金士顿 FURY Beast 32GB",
+    "summary": "16GB×2 · DDR5-6000 · CL40-40-40-80 · 高 34.5mm",
+    "perfTag": "32GB",
+    "priceCny": 3599,
+    "priceRangeCny": [
+     3399,
+     3799
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线内存报价库及 2026-12 内存行情 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 32,
+     "kit": "16GB×2",
+     "type": "DDR5",
+     "speedMtps": 6000,
+     "latency": "CL40-40-40-80",
+     "voltageV": 1.35,
+     "profile": "Intel XMP 3.0 / AMD EXPO",
+     "heightMm": 34.5,
+     "rgb": false
+    },
+    "compatibility": {
+     "memoryType": "DDR5",
+     "formFactor": "DIMM（桌面 UDIMM）",
+     "speedSupport": "AM5 甜点 6000（1:1）；更高频率可向下兼容或在 BIOS 开启 EXPO/XMP；Intel 200S Plus 支持更高频率",
+     "slotsNeeded": 2,
+     "maxHeightClearanceMm": 43,
+     "note": "套条 16GB×2，占用 2 条 DIMM；马甲高约 34.5mm，搭配 43mm 避让的风冷需确认是否干涉。"
+    },
+    "performance": {
+     "score": 88,
+     "metrics": {
+      "gaming1080p": 88,
+      "gaming1440p": 88,
+      "productivity": 88
+     },
+     "note": "内存指数按带宽、时序、容量综合估算；2026-12 价格波动大。"
+    },
+    "why": "金士顿入门 32GB 套条：低矮马甲兼容大多数风冷，C40 时序比 C36 略慢，但品牌与售后更稳。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：内存 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/memory/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "memory",
+     "accent": "#3498db",
+     "alt": "金士顿 FURY Beast DDR5-6000 C40 32GB（16GB×2） 图标"
+    }
+   },
+   {
+    "id": "ram-kingbank-silver-32gb-6400",
+    "name": "金百达 银爵 DDR5-6400 C32 32GB（16GB×2）",
+    "brand": "KINGBANK",
+    "type": "memory",
+    "category": "内存",
+    "shortName": "金百达 银爵 32GB 6400",
+    "summary": "16GB×2 · DDR5-6400 · CL32-39-39-96 · 高 34mm",
+    "perfTag": "32GB",
+    "priceCny": 3699,
+    "priceRangeCny": [
+     3499,
+     3899
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 金百达银爵 6400 公开报价与同系列 6000 套条推算 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 32,
+     "kit": "16GB×2",
+     "type": "DDR5",
+     "speedMtps": 6400,
+     "latency": "CL32-39-39-96",
+     "voltageV": 1.35,
+     "profile": "Intel XMP 3.0 / AMD EXPO",
+     "heightMm": 34,
+     "rgb": false
+    },
+    "compatibility": {
+     "memoryType": "DDR5",
+     "formFactor": "DIMM（桌面 UDIMM）",
+     "speedSupport": "AM5 甜点 6000（1:1）；更高频率可向下兼容或在 BIOS 开启 EXPO/XMP；Intel 200S Plus 支持更高频率",
+     "slotsNeeded": 2,
+     "maxHeightClearanceMm": 43,
+     "note": "套条 16GB×2，占用 2 条 DIMM；马甲高约 34mm，搭配 43mm 避让的风冷需确认是否干涉。"
+    },
+    "performance": {
+     "score": 90,
+     "metrics": {
+      "gaming1080p": 90,
+      "gaming1440p": 90,
+      "productivity": 90
+     },
+     "note": "内存指数按带宽、时序、容量综合估算；2026-12 价格波动大。"
+    },
+    "why": "32GB 高频版本：6400 C32 比现有 6000 C36 更快，适合 Intel 平台；AMD 平台建议降到 6000 运行。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：内存 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/memory/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "memory",
+     "accent": "#2ecc71",
+     "alt": "金百达 银爵 DDR5-6400 C32 32GB（16GB×2） 图标"
+    }
+   },
+   {
+    "id": "ram-gloway-dragon-warrior-32gb-6400",
+    "name": "光威 龙武系列 DDR5-6400 C32 32GB（16GB×2）",
+    "brand": "光威",
+    "type": "memory",
+    "category": "内存",
+    "shortName": "光威 龙武 32GB 6400",
+    "summary": "16GB×2 · DDR5-6400 · CL32-38-38-96 · 高 34mm",
+    "perfTag": "32GB",
+    "priceCny": 3499,
+    "priceRangeCny": [
+     3299,
+     3699
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 ZOL 中关村在线内存报价库及同规格行情 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 32,
+     "kit": "16GB×2",
+     "type": "DDR5",
+     "speedMtps": 6400,
+     "latency": "CL32-38-38-96",
+     "voltageV": 1.35,
+     "profile": "Intel XMP 3.0 / AMD EXPO",
+     "heightMm": 34,
+     "rgb": false
+    },
+    "compatibility": {
+     "memoryType": "DDR5",
+     "formFactor": "DIMM（桌面 UDIMM）",
+     "speedSupport": "AM5 甜点 6000（1:1）；更高频率可向下兼容或在 BIOS 开启 EXPO/XMP；Intel 200S Plus 支持更高频率",
+     "slotsNeeded": 2,
+     "maxHeightClearanceMm": 43,
+     "note": "套条 16GB×2，占用 2 条 DIMM；马甲高约 34mm，搭配 43mm 避让的风冷需确认是否干涉。"
+    },
+    "performance": {
+     "score": 89,
+     "metrics": {
+      "gaming1080p": 89,
+      "gaming1440p": 89,
+      "productivity": 89
+     },
+     "note": "内存指数按带宽、时序、容量综合估算；2026-12 价格波动大。"
+    },
+    "why": "国产性价比 32GB 高频套条：海力士颗粒 + C32 时序，价格比银爵 6400 略低，适合 Intel 平台。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：内存 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/memory/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "memory",
+     "accent": "#16a085",
+     "alt": "光威 龙武系列 DDR5-6400 C32 32GB（16GB×2） 图标"
+    }
+   },
+   {
+    "id": "ram-gskill-trident-z5-royal-32gb-7200",
+    "name": "芝奇 皇家戟 DDR5-7200 C34 32GB（16GB×2）",
+    "brand": "G.SKILL",
+    "type": "memory",
+    "category": "内存",
+    "shortName": "芝奇 皇家戟 32GB 7200",
+    "summary": "16GB×2 · DDR5-7200 · CL34-44-44-96 · 高 44mm",
+    "perfTag": "32GB",
+    "priceCny": 4999,
+    "priceRangeCny": [
+     4699,
+     5299
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线内存报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 32,
+     "kit": "16GB×2",
+     "type": "DDR5",
+     "speedMtps": 7200,
+     "latency": "CL34-44-44-96",
+     "voltageV": 1.35,
+     "profile": "Intel XMP 3.0 / AMD EXPO",
+     "heightMm": 44,
+     "rgb": true
+    },
+    "compatibility": {
+     "memoryType": "DDR5",
+     "formFactor": "DIMM（桌面 UDIMM）",
+     "speedSupport": "AM5 甜点 6000（1:1）；更高频率可向下兼容或在 BIOS 开启 EXPO/XMP；Intel 200S Plus 支持更高频率",
+     "slotsNeeded": 2,
+     "maxHeightClearanceMm": 43,
+     "note": "套条 16GB×2，占用 2 条 DIMM；马甲高约 44mm，搭配 43mm 避让的风冷需确认是否干涉。"
+    },
+    "performance": {
+     "score": 92,
+     "metrics": {
+      "gaming1080p": 92,
+      "gaming1440p": 92,
+      "productivity": 92
+     },
+     "note": "内存指数按带宽、时序、容量综合估算；2026-12 价格波动大。"
+    },
+    "why": "皇家戟高频灯条：7200 C34、镜面导光条，适合 Z890 平台冲高频；44mm 马甲会与 43mm 风冷避让冲突。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：内存 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/memory/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "memory",
+     "accent": "#f39c12",
+     "alt": "芝奇 皇家戟 DDR5-7200 C34 32GB（16GB×2） 图标"
+    }
+   },
+   {
+    "id": "ram-kingston-fury-renegade-48gb-7200",
+    "name": "金士顿 FURY Renegade DDR5-7200 C36 48GB（24GB×2）",
+    "brand": "Kingston",
+    "type": "memory",
+    "category": "内存",
+    "shortName": "金士顿 FURY Renegade 48GB",
+    "summary": "24GB×2 · DDR5-7200 · CL36-44-44-96 · 高 44mm",
+    "perfTag": "48GB",
+    "priceCny": 5999,
+    "priceRangeCny": [
+     5699,
+     6299
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 ZOL 中关村在线内存报价库与 48GB 套条行情 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 48,
+     "kit": "24GB×2",
+     "type": "DDR5",
+     "speedMtps": 7200,
+     "latency": "CL36-44-44-96",
+     "voltageV": 1.35,
+     "profile": "Intel XMP 3.0 / AMD EXPO",
+     "heightMm": 44,
+     "rgb": true
+    },
+    "compatibility": {
+     "memoryType": "DDR5",
+     "formFactor": "DIMM（桌面 UDIMM）",
+     "speedSupport": "AM5 甜点 6000（1:1）；更高频率可向下兼容或在 BIOS 开启 EXPO/XMP；Intel 200S Plus 支持更高频率",
+     "slotsNeeded": 2,
+     "maxHeightClearanceMm": 43,
+     "note": "套条 24GB×2，占用 2 条 DIMM；马甲高约 44mm，搭配 43mm 避让的风冷需确认是否干涉。"
+    },
+    "performance": {
+     "score": 93,
+     "metrics": {
+      "gaming1080p": 93,
+      "gaming1440p": 93,
+      "productivity": 93
+     },
+     "note": "内存指数按带宽、时序、容量综合估算；2026-12 价格波动大。"
+    },
+    "why": "48GB 非对称容量套条：兼顾 32GB 游戏与 64GB 创作的中间档，24GB×2 对 AM5 的内存控制器调校要求更高。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：内存 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/memory/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "memory",
+     "accent": "#3498db",
+     "alt": "金士顿 FURY Renegade DDR5-7200 C36 48GB（24GB×2） 图标"
+    }
+   },
+   {
+    "id": "ram-gskill-trident-z5-royal-64gb-6000",
+    "name": "芝奇 皇家戟 DDR5-6000 C30 64GB（32GB×2）",
+    "brand": "G.SKILL",
+    "type": "memory",
+    "category": "内存",
+    "shortName": "芝奇 皇家戟 64GB 6000",
+    "summary": "32GB×2 · DDR5-6000 · CL30-39-39-96 · 高 44mm",
+    "perfTag": "64GB",
+    "priceCny": 7999,
+    "priceRangeCny": [
+     7599,
+     8399
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 ZOL 中关村在线内存报价库与 64GB 套条行情 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 64,
+     "kit": "32GB×2",
+     "type": "DDR5",
+     "speedMtps": 6000,
+     "latency": "CL30-39-39-96",
+     "voltageV": 1.35,
+     "profile": "Intel XMP 3.0 / AMD EXPO",
+     "heightMm": 44,
+     "rgb": true
+    },
+    "compatibility": {
+     "memoryType": "DDR5",
+     "formFactor": "DIMM（桌面 UDIMM）",
+     "speedSupport": "AM5 甜点 6000（1:1）；更高频率可向下兼容或在 BIOS 开启 EXPO/XMP；Intel 200S Plus 支持更高频率",
+     "slotsNeeded": 2,
+     "maxHeightClearanceMm": 43,
+     "note": "套条 32GB×2，占用 2 条 DIMM；马甲高约 44mm，搭配 43mm 避让的风冷需确认是否干涉。"
+    },
+    "performance": {
+     "score": 95,
+     "metrics": {
+      "gaming1080p": 95,
+      "gaming1440p": 95,
+      "productivity": 95
+     },
+     "note": "内存指数按带宽、时序、容量综合估算；2026-12 价格波动大。"
+    },
+    "why": "64GB 灯条：6000 C30 兼顾容量与低时序，适合本地大模型、4K 剪辑与多开虚拟机；需水冷或确认风冷避让。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：内存 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/memory/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "memory",
+     "accent": "#f39c12",
+     "alt": "芝奇 皇家戟 DDR5-6000 C30 64GB（32GB×2） 图标"
+    }
+   },
+   {
+    "id": "ram-corsair-vengeance-64gb-6000",
+    "name": "海盗船 复仇者 DDR5-6000 C30 64GB（32GB×2）",
+    "brand": "CORSAIR",
+    "type": "memory",
+    "category": "内存",
+    "shortName": "海盗船 复仇者 64GB 6000",
+    "summary": "32GB×2 · DDR5-6000 · CL30-36-36-76 · 高 34mm",
+    "perfTag": "64GB",
+    "priceCny": 8299,
+    "priceRangeCny": [
+     7899,
+     8699
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 ZOL 中关村在线内存报价库与 64GB 套条行情 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 64,
+     "kit": "32GB×2",
+     "type": "DDR5",
+     "speedMtps": 6000,
+     "latency": "CL30-36-36-76",
+     "voltageV": 1.35,
+     "profile": "Intel XMP 3.0 / AMD EXPO",
+     "heightMm": 34,
+     "rgb": false
+    },
+    "compatibility": {
+     "memoryType": "DDR5",
+     "formFactor": "DIMM（桌面 UDIMM）",
+     "speedSupport": "AM5 甜点 6000（1:1）；更高频率可向下兼容或在 BIOS 开启 EXPO/XMP；Intel 200S Plus 支持更高频率",
+     "slotsNeeded": 2,
+     "maxHeightClearanceMm": 43,
+     "note": "套条 32GB×2，占用 2 条 DIMM；马甲高约 34mm，搭配 43mm 避让的风冷需确认是否干涉。"
+    },
+    "performance": {
+     "score": 96,
+     "metrics": {
+      "gaming1080p": 96,
+      "gaming1440p": 96,
+      "productivity": 96
+     },
+     "note": "内存指数按带宽、时序、容量综合估算；2026-12 价格波动大。"
+    },
+    "why": "64GB 无灯低矮套条：34mm 高度对风冷友好，6000 C30 适合 AMD 9950X/9950X3D 的创作工作站。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：内存 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/memory/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "memory",
+     "accent": "#e74c3c",
+     "alt": "海盗船 复仇者 DDR5-6000 C30 64GB（32GB×2） 图标"
     }
    }
   ],
@@ -1992,6 +3034,478 @@
      "icon": "ssd",
      "accent": "#2de2e6",
      "alt": "KIOXIA EG8 SSD 图标"
+    }
+   },
+   {
+    "id": "ssd-samsung-990-pro-2tb",
+    "name": "三星 990 PRO 2TB（PCIe 4.0）",
+    "brand": "Samsung",
+    "type": "ssd",
+    "category": "SSD",
+    "shortName": "三星 990 PRO 2TB",
+    "summary": "2TB · PCIe 4 · 读 7450MB/s",
+    "perfTag": "7450MB/s",
+    "priceCny": 1599,
+    "priceRangeCny": [
+     1499,
+     1699
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线固态硬盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 2048,
+     "formFactor": "M.2 2280",
+     "interface": "PCIe 4.0 x4 / NVMe 1.4",
+     "sequentialReadMbS": 7450,
+     "sequentialWriteMbS": 6900,
+     "nand": "三星 TLC（V-NAND）",
+     "dram": "独立 DRAM（LPDDR4）",
+     "tbw": 1200,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "interface": "M.2 2280 PCIe 4.0 x4",
+     "requiresM2Slot": "M.2 2280（PCIe 5.0 插槽可向下兼容 PCIe 4.0）",
+     "pcieGen": 4,
+     "ps5Compatible": true,
+     "note": "M.2 2280 通用；PCIe 5.0 型号建议插在主板 PCIe 5.0 M.2 插槽，否则会降速到 PCIe 4.0。"
+    },
+    "performance": {
+     "score": 90,
+     "metrics": {
+      "gaming1080p": 90,
+      "gaming1440p": 90,
+      "productivity": 90
+     },
+     "note": "SSD 指数按顺序读写、随机性能、DRAM/保修综合估算，非跑分。"
+    },
+    "why": "PCIe 4.0 性能标杆之一：7450MB/s 读、独立 DRAM 与 5 年质保，适合做系统盘与游戏盘。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：固态硬盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/solid_state_drive/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "ssd",
+     "accent": "#3498db",
+     "alt": "三星 990 PRO 2TB（PCIe 4.0） 图标"
+    }
+   },
+   {
+    "id": "ssd-samsung-9100-pro-2tb",
+    "name": "三星 9100 PRO 2TB（PCIe 5.0）",
+    "brand": "Samsung",
+    "type": "ssd",
+    "category": "SSD",
+    "shortName": "三星 9100 PRO 2TB",
+    "summary": "2TB · PCIe 5 · 读 14800MB/s",
+    "perfTag": "14800MB/s",
+    "priceCny": 2399,
+    "priceRangeCny": [
+     2299,
+     2499
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线固态硬盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 2048,
+     "formFactor": "M.2 2280",
+     "interface": "PCIe 5.0 x4 / NVMe 2.0",
+     "sequentialReadMbS": 14800,
+     "sequentialWriteMbS": 13400,
+     "nand": "三星 TLC（V-NAND）",
+     "dram": "独立 DRAM（LPDDR4X）",
+     "tbw": 1200,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "interface": "M.2 2280 PCIe 5.0 x4",
+     "requiresM2Slot": "M.2 2280（PCIe 5.0 插槽可向下兼容 PCIe 4.0）",
+     "pcieGen": 5,
+     "ps5Compatible": true,
+     "note": "M.2 2280 通用；PCIe 5.0 型号建议插在主板 PCIe 5.0 M.2 插槽，否则会降速到 PCIe 4.0。"
+    },
+    "performance": {
+     "score": 97,
+     "metrics": {
+      "gaming1080p": 97,
+      "gaming1440p": 97,
+      "productivity": 97
+     },
+     "note": "SSD 指数按顺序读写、随机性能、DRAM/保修综合估算，非跑分。"
+    },
+    "why": "PCIe 5.0 旗舰：14800MB/s 读、13400MB/s 写，适合 8K/RAW 视频与大型项目；需主板 PCIe 5.0 M.2 才能跑满。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：固态硬盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/solid_state_drive/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "ssd",
+     "accent": "#3498db",
+     "alt": "三星 9100 PRO 2TB（PCIe 5.0） 图标"
+    }
+   },
+   {
+    "id": "ssd-wd-black-sn7100-2tb",
+    "name": "WD_BLACK SN7100 2TB（PCIe 4.0）",
+    "brand": "WD_BLACK",
+    "type": "ssd",
+    "category": "SSD",
+    "shortName": "WD_BLACK SN7100 2TB",
+    "summary": "2TB · PCIe 4 · 读 7250MB/s",
+    "perfTag": "7250MB/s",
+    "priceCny": 929,
+    "priceRangeCny": [
+     899,
+     999
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线固态硬盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 2048,
+     "formFactor": "M.2 2280",
+     "interface": "PCIe 4.0 x4 / NVMe 1.4",
+     "sequentialReadMbS": 7250,
+     "sequentialWriteMbS": 6900,
+     "nand": "西部数据 TLC（BiCS8）",
+     "dram": "无（HMB 主机内存缓冲）",
+     "tbw": 1200,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "interface": "M.2 2280 PCIe 4.0 x4",
+     "requiresM2Slot": "M.2 2280（PCIe 5.0 插槽可向下兼容 PCIe 4.0）",
+     "pcieGen": 4,
+     "ps5Compatible": true,
+     "note": "M.2 2280 通用；PCIe 5.0 型号建议插在主板 PCIe 5.0 M.2 插槽，否则会降速到 PCIe 4.0。"
+    },
+    "performance": {
+     "score": 85,
+     "metrics": {
+      "gaming1080p": 85,
+      "gaming1440p": 85,
+      "productivity": 85
+     },
+     "note": "SSD 指数按顺序读写、随机性能、DRAM/保修综合估算，非跑分。"
+    },
+    "why": "新一代无 DRAM 游戏盘：7250MB/s 读、低功耗与 5 年质保，价格贴近 TiPlus7100，适合预算型 PCIe 4.0 系统盘。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：固态硬盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/solid_state_drive/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "ssd",
+     "accent": "#c0392b",
+     "alt": "WD_BLACK SN7100 2TB（PCIe 4.0） 图标"
+    }
+   },
+   {
+    "id": "ssd-lexar-ares-2tb",
+    "name": "雷克沙 ARES 2TB（PCIe 4.0）",
+    "brand": "Lexar",
+    "type": "ssd",
+    "category": "SSD",
+    "shortName": "雷克沙 ARES 2TB",
+    "summary": "2TB · PCIe 4 · 读 7400MB/s",
+    "perfTag": "7400MB/s",
+    "priceCny": 949,
+    "priceRangeCny": [
+     899,
+     999
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线固态硬盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 2048,
+     "formFactor": "M.2 2280",
+     "interface": "PCIe 4.0 x4 / NVMe 1.4",
+     "sequentialReadMbS": 7400,
+     "sequentialWriteMbS": 6500,
+     "nand": "长江存储 TLC",
+     "dram": "无（HMB 主机内存缓冲）",
+     "tbw": 1500,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "interface": "M.2 2280 PCIe 4.0 x4",
+     "requiresM2Slot": "M.2 2280（PCIe 5.0 插槽可向下兼容 PCIe 4.0）",
+     "pcieGen": 4,
+     "ps5Compatible": true,
+     "note": "M.2 2280 通用；PCIe 5.0 型号建议插在主板 PCIe 5.0 M.2 插槽，否则会降速到 PCIe 4.0。"
+    },
+    "performance": {
+     "score": 84,
+     "metrics": {
+      "gaming1080p": 84,
+      "gaming1440p": 84,
+      "productivity": 84
+     },
+     "note": "SSD 指数按顺序读写、随机性能、DRAM/保修综合估算，非跑分。"
+    },
+    "why": "国产颗粒高读写盘：7400MB/s 读、1500TBW，无 DRAM 但大容量 SLC 缓存，适合作为游戏仓库盘。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：固态硬盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/solid_state_drive/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "ssd",
+     "accent": "#1abc9c",
+     "alt": "雷克沙 ARES 2TB（PCIe 4.0） 图标"
+    }
+   },
+   {
+    "id": "ssd-kingston-kc3000-2tb",
+    "name": "金士顿 KC3000 2TB（PCIe 4.0）",
+    "brand": "Kingston",
+    "type": "ssd",
+    "category": "SSD",
+    "shortName": "金士顿 KC3000 2TB",
+    "summary": "2TB · PCIe 4 · 读 7000MB/s",
+    "perfTag": "7000MB/s",
+    "priceCny": 1899,
+    "priceRangeCny": [
+     1799,
+     1999
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线固态硬盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 2048,
+     "formFactor": "M.2 2280",
+     "interface": "PCIe 4.0 x4 / NVMe 1.4",
+     "sequentialReadMbS": 7000,
+     "sequentialWriteMbS": 7000,
+     "nand": "TLC",
+     "dram": "独立 DRAM",
+     "tbw": 1600,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "interface": "M.2 2280 PCIe 4.0 x4",
+     "requiresM2Slot": "M.2 2280（PCIe 5.0 插槽可向下兼容 PCIe 4.0）",
+     "pcieGen": 4,
+     "ps5Compatible": true,
+     "note": "M.2 2280 通用；PCIe 5.0 型号建议插在主板 PCIe 5.0 M.2 插槽，否则会降速到 PCIe 4.0。"
+    },
+    "performance": {
+     "score": 90,
+     "metrics": {
+      "gaming1080p": 90,
+      "gaming1440p": 90,
+      "productivity": 90
+     },
+     "note": "SSD 指数按顺序读写、随机性能、DRAM/保修综合估算，非跑分。"
+    },
+    "why": "均衡型 PCIe 4.0 旗舰：7000/7000MB/s、独立 DRAM 与 1600TBW，适合长时间写入与专业创作。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：固态硬盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/solid_state_drive/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "ssd",
+     "accent": "#f1c40f",
+     "alt": "金士顿 KC3000 2TB（PCIe 4.0） 图标"
+    }
+   },
+   {
+    "id": "ssd-kioxia-exceria-pro-se10-2tb",
+    "name": "铠侠 EXCERIA PRO SE10 2TB（PCIe 4.0）",
+    "brand": "KIOXIA",
+    "type": "ssd",
+    "category": "SSD",
+    "shortName": "铠侠 EXCERIA PRO SE10 2TB",
+    "summary": "2TB · PCIe 4 · 读 7300MB/s",
+    "perfTag": "7300MB/s",
+    "priceCny": 1399,
+    "priceRangeCny": [
+     1299,
+     1499
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线固态硬盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 2048,
+     "formFactor": "M.2 2280",
+     "interface": "PCIe 4.0 x4 / NVMe 1.4",
+     "sequentialReadMbS": 7300,
+     "sequentialWriteMbS": 6400,
+     "nand": "铠侠 TLC（BiCS5）",
+     "dram": "独立 DRAM",
+     "tbw": 1600,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "interface": "M.2 2280 PCIe 4.0 x4",
+     "requiresM2Slot": "M.2 2280（PCIe 5.0 插槽可向下兼容 PCIe 4.0）",
+     "pcieGen": 4,
+     "ps5Compatible": true,
+     "note": "M.2 2280 通用；PCIe 5.0 型号建议插在主板 PCIe 5.0 M.2 插槽，否则会降速到 PCIe 4.0。"
+    },
+    "performance": {
+     "score": 88,
+     "metrics": {
+      "gaming1080p": 88,
+      "gaming1440p": 88,
+      "productivity": 88
+     },
+     "note": "SSD 指数按顺序读写、随机性能、DRAM/保修综合估算，非跑分。"
+    },
+    "why": "原厂颗粒 + 独立 DRAM：7300/6400MB/s，1600TBW，适合重视稳定性的系统盘与创作盘。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：固态硬盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/solid_state_drive/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "ssd",
+     "accent": "#e67e22",
+     "alt": "铠侠 EXCERIA PRO SE10 2TB（PCIe 4.0） 图标"
+    }
+   },
+   {
+    "id": "ssd-crucial-t705-2tb",
+    "name": "英睿达 T705 2TB（PCIe 5.0）",
+    "brand": "Crucial",
+    "type": "ssd",
+    "category": "SSD",
+    "shortName": "英睿达 T705 2TB",
+    "summary": "2TB · PCIe 5 · 读 14500MB/s",
+    "perfTag": "14500MB/s",
+    "priceCny": 2099,
+    "priceRangeCny": [
+     1999,
+     2199
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线固态硬盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 2048,
+     "formFactor": "M.2 2280",
+     "interface": "PCIe 5.0 x4 / NVMe 2.0",
+     "sequentialReadMbS": 14500,
+     "sequentialWriteMbS": 12700,
+     "nand": "美光 TLC",
+     "dram": "独立 DRAM（LPDDR4）",
+     "tbw": 1200,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "interface": "M.2 2280 PCIe 5.0 x4",
+     "requiresM2Slot": "M.2 2280（PCIe 5.0 插槽可向下兼容 PCIe 4.0）",
+     "pcieGen": 5,
+     "ps5Compatible": true,
+     "note": "M.2 2280 通用；PCIe 5.0 型号建议插在主板 PCIe 5.0 M.2 插槽，否则会降速到 PCIe 4.0。"
+    },
+    "performance": {
+     "score": 96,
+     "metrics": {
+      "gaming1080p": 96,
+      "gaming1440p": 96,
+      "productivity": 96
+     },
+     "note": "SSD 指数按顺序读写、随机性能、DRAM/保修综合估算，非跑分。"
+    },
+    "why": "PCIe 5.0 性能盘：14500/12700MB/s，价格比三星 9100 PRO 低约 ¥300，适合高端创作主机。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：固态硬盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/solid_state_drive/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "ssd",
+     "accent": "#9b59b6",
+     "alt": "英睿达 T705 2TB（PCIe 5.0） 图标"
+    }
+   },
+   {
+    "id": "ssd-acer-predator-gm7-2tb",
+    "name": "宏碁掠夺者 GM7 2TB（PCIe 4.0）",
+    "brand": "Acer 掠夺者",
+    "type": "ssd",
+    "category": "SSD",
+    "shortName": "宏碁掠夺者 GM7 2TB",
+    "summary": "2TB · PCIe 4 · 读 7200MB/s",
+    "perfTag": "7200MB/s",
+    "priceCny": 879,
+    "priceRangeCny": [
+     849,
+     929
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线固态硬盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "capacityGb": 2048,
+     "formFactor": "M.2 2280",
+     "interface": "PCIe 4.0 x4 / NVMe 1.4",
+     "sequentialReadMbS": 7200,
+     "sequentialWriteMbS": 6500,
+     "nand": "TLC",
+     "dram": "无（HMB 主机内存缓冲）",
+     "tbw": 1200,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "interface": "M.2 2280 PCIe 4.0 x4",
+     "requiresM2Slot": "M.2 2280（PCIe 5.0 插槽可向下兼容 PCIe 4.0）",
+     "pcieGen": 4,
+     "ps5Compatible": true,
+     "note": "M.2 2280 通用；PCIe 5.0 型号建议插在主板 PCIe 5.0 M.2 插槽，否则会降速到 PCIe 4.0。"
+    },
+    "performance": {
+     "score": 82,
+     "metrics": {
+      "gaming1080p": 82,
+      "gaming1440p": 82,
+      "productivity": 82
+     },
+     "note": "SSD 指数按顺序读写、随机性能、DRAM/保修综合估算，非跑分。"
+    },
+    "why": "入门 PCIe 4.0 2TB：7200/6500MB/s，价格是本次 2TB 参考中最低的一档，适合预算优先的游戏盘。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：固态硬盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/solid_state_drive/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "ssd",
+     "accent": "#e74c3c",
+     "alt": "宏碁掠夺者 GM7 2TB（PCIe 4.0） 图标"
     }
    }
   ],
@@ -2428,13 +3942,13 @@
     "brand": "NVIDIA",
     "type": "gpu",
     "category": "显卡",
-    "priceCny": 3399,
+    "priceCny": 2899,
     "priceRangeCny": [
-     2999,
-     4099
+     2699,
+     3399
     ],
-    "priceConfidence": "low",
-    "priceNote": "estimate：SMZDM 2026-12-23 称国内 RTX 5060 已回到“3000 元价位”；ZOL 七彩虹 iGame RTX 5060 活动到手 ¥4999、参考报价 ¥4099，说明 AIB 溢价跨度大。本站取 ¥3399 作双风扇入门款估算。价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。",
+    "priceConfidence": "medium",
+    "priceNote": "2026-12-29 ZOL 中关村在线显卡报价库：七彩虹 RTX 5060 约 ¥2699、微星 GAMING TRIO OC 约 ¥2899；本站取 ¥2899 作为 2026-12 中国市场含税估算参考，非官方建议零售价，促销会波动。",
     "status": "current",
     "specs": {
      "architecture": "Blackwell",
@@ -2470,7 +3984,7 @@
      },
      "note": "1080p 高画质稳定，2K 中画质可玩；DLSS 4 帧生成可提升体验但依赖游戏支持。生产力（NVENC/CUDA）明显强于同价 Arc。"
     },
-    "why": "最便宜的 NVIDIA 现行世代入门卡：驱动、光追、DLSS 与视频编码生态完整；短板是 8GB 显存和 128-bit 位宽，2K 3A 需降材质。适合 1080p/2K 主流网游与轻度 3A。",
+    "why": "2026 年末回到 ¥3000 档的 8GB 入门卡：1080p 高画质网游/3A 与视频硬解够用，但 2K 高纹理与本地 AI 会先撞 8GB 显存；预算允许建议上 5060 Ti 16GB 或 RX 9060 XT 16GB。",
     "sources": [
      {
       "title": "万丽 RTX 5060 OC 8GB 规格（3840 CUDA、614 AI TOPS、145W、GDDR7 128-bit）",
@@ -2493,7 +4007,8 @@
      "icon": "gpu",
      "accent": "#76b900",
      "alt": "NVIDIA GeForce RTX 5060 显卡图标"
-    }
+    },
+    "shortName": "RTX 5060 8GB"
    },
    {
     "id": "gpu-amd-rx-9060-xt-16g",
@@ -2626,6 +4141,274 @@
      "icon": "gpu",
      "accent": "#00a8e8",
      "alt": "Intel Arc B580 显卡图标"
+    }
+   },
+   {
+    "id": "gpu-nvidia-rtx-5070",
+    "name": "NVIDIA GeForce RTX 5070 12GB（公版参考）",
+    "brand": "NVIDIA",
+    "type": "gpu",
+    "category": "显卡",
+    "shortName": "RTX 5070 12GB",
+    "summary": "12GB GDDR7 · 250W · 公版 242mm · 1× 12V-2x6",
+    "perfTag": "游戏 78 · 创作 84",
+    "priceCny": 4599,
+    "priceRangeCny": [
+     4399,
+     4899
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线显卡报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "architecture": "Blackwell",
+     "vramGb": 12,
+     "vramType": "GDDR7",
+     "busWidthBit": 192,
+     "memorySpeedGbps": 28,
+     "cudaCores": 6144,
+     "boostClockMhz": 2512,
+     "tdpW": 250,
+     "aiTops": 988,
+     "lengthMm": 242,
+     "slots": 2,
+     "powerConnector": "1× 12V-2x6",
+     "recommendedPsuWatts": 650,
+     "outputs": "DP 2.1b ×3 / HDMI 2.1b ×1"
+    },
+    "compatibility": {
+     "lengthMm": 242,
+     "tdp": 250,
+     "recommendedPsuWatts": 650,
+     "powerConnector": "1× 12V-2x6",
+     "pcieSlot": "PCIe 5.0 x16",
+     "requiresCaseGpuLengthMm": 242,
+     "note": "长度 242mm、功耗 250W，选机箱时请核对显卡限长，并确保电源满足推荐功率与供电接口。"
+    },
+    "performance": {
+     "score": 80,
+     "metrics": {
+      "gaming1080p": 78,
+      "gaming1440p": 78,
+      "productivity": 84,
+      "aiTops": 988
+     },
+     "note": "GPU 游戏指数以 RTX 5070 Ti=100 为基准；创作指数为站内估算，AI TOPS 为厂商标称。"
+    },
+    "why": "2K 高画质甜品卡：12GB GDDR7、250W 与公版 242mm 短卡身，比 5070 Ti 便宜约 ¥3400，适合 2K 165Hz 级游戏主机。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显卡 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/vga/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "gpu",
+     "accent": "#76b900",
+     "alt": "NVIDIA GeForce RTX 5070 12GB（公版参考） 图标"
+    }
+   },
+   {
+    "id": "gpu-amd-rx-9070-gre-12g",
+    "name": "AMD Radeon RX 9070 GRE 12GB（公版参考）",
+    "brand": "AMD",
+    "type": "gpu",
+    "category": "显卡",
+    "shortName": "RX 9070 GRE 12GB",
+    "summary": "12GB GDDR6 · 220W · 约 280mm · 2× 8-pin",
+    "perfTag": "游戏 76 · 创作 72",
+    "priceCny": 3999,
+    "priceRangeCny": [
+     3799,
+     4199
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "AMD 2026 年中国特供型号与 2026-12 渠道报价推算 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "architecture": "RDNA 4",
+     "vramGb": 12,
+     "vramType": "GDDR6",
+     "busWidthBit": 192,
+     "memorySpeedGbps": 18,
+     "streamProcessors": 3072,
+     "boostClockMhz": 2790,
+     "tdpW": 220,
+     "aiTops": 1175,
+     "lengthMm": 280,
+     "slots": 2,
+     "powerConnector": "2× 8-pin",
+     "recommendedPsuWatts": 650,
+     "outputs": "DP 2.1a ×3 / HDMI 2.1b ×1"
+    },
+    "compatibility": {
+     "lengthMm": 280,
+     "tdp": 220,
+     "recommendedPsuWatts": 650,
+     "powerConnector": "2× 8-pin",
+     "pcieSlot": "PCIe 5.0 x16",
+     "requiresCaseGpuLengthMm": 280,
+     "note": "长度 280mm、功耗 220W，选机箱时请核对显卡限长，并确保电源满足推荐功率与供电接口。"
+    },
+    "performance": {
+     "score": 75,
+     "metrics": {
+      "gaming1080p": 76,
+      "gaming1440p": 76,
+      "productivity": 72,
+      "aiTops": 1175
+     },
+     "note": "GPU 游戏指数以 RTX 5070 Ti=100 为基准；创作指数为站内估算，AI TOPS 为厂商标称。"
+    },
+    "why": "¥3999 档的 2K 光栅甜点：12GB 显存、220W 双 8-pin 供电，适合 9070 XT 预算不足但与 5070 形成竞争的配置。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显卡 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/vga/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "gpu",
+     "accent": "#ed1c24",
+     "alt": "AMD Radeon RX 9070 GRE 12GB（公版参考） 图标"
+    }
+   },
+   {
+    "id": "gpu-msi-rtx-5060-ti-8g-gaming-trio",
+    "name": "微星 GeForce RTX 5060 Ti 8G GAMING TRIO OC",
+    "brand": "MSI",
+    "type": "gpu",
+    "category": "显卡",
+    "shortName": "RTX 5060 Ti 8GB",
+    "summary": "8GB GDDR7 · 180W · 约 327mm · 1× 8-pin",
+    "perfTag": "游戏 62 · 创作 58",
+    "priceCny": 3599,
+    "priceRangeCny": [
+     3399,
+     3819
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线显卡报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "architecture": "Blackwell",
+     "vramGb": 8,
+     "vramType": "GDDR7",
+     "busWidthBit": 128,
+     "memorySpeedGbps": 28,
+     "cudaCores": 4608,
+     "boostClockMhz": 2572,
+     "tdpW": 180,
+     "aiTops": 759,
+     "lengthMm": 327,
+     "slots": 3,
+     "powerConnector": "1× 8-pin",
+     "recommendedPsuWatts": 600,
+     "outputs": "DP 2.1b ×3 / HDMI 2.1b ×1"
+    },
+    "compatibility": {
+     "lengthMm": 327,
+     "tdp": 180,
+     "recommendedPsuWatts": 600,
+     "powerConnector": "1× 8-pin",
+     "pcieSlot": "PCIe 5.0 x16",
+     "requiresCaseGpuLengthMm": 327,
+     "note": "长度 327mm、功耗 180W，选机箱时请核对显卡限长，并确保电源满足推荐功率与供电接口。"
+    },
+    "performance": {
+     "score": 61,
+     "metrics": {
+      "gaming1080p": 62,
+      "gaming1440p": 62,
+      "productivity": 58,
+      "aiTops": 759
+     },
+     "note": "GPU 游戏指数以 RTX 5070 Ti=100 为基准；创作指数为站内估算，AI TOPS 为厂商标称。"
+    },
+    "why": "8GB 版 5060 Ti：比 16GB 版便宜约 ¥500，1080p/2K 多数游戏够用，但高纹理与本地 AI 场景会先撞显存墙。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显卡 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/vga/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "gpu",
+     "accent": "#e74c3c",
+     "alt": "微星 GeForce RTX 5060 Ti 8G GAMING TRIO OC 图标"
+    }
+   },
+   {
+    "id": "gpu-intel-arc-b570-10g",
+    "name": "Intel Arc B570 10GB（公版参考）",
+    "brand": "Intel",
+    "type": "gpu",
+    "category": "显卡",
+    "shortName": "Arc B570 10GB",
+    "summary": "10GB GDDR6 · 150W · 约 250mm · 1× 8-pin",
+    "perfTag": "游戏 36 · 创作 38",
+    "priceCny": 2299,
+    "priceRangeCny": [
+     2099,
+     2499
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 同代 Arc B580 报价与 B570 规格推算 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "architecture": "Battlemage（Xe2）",
+     "vramGb": 10,
+     "vramType": "GDDR6",
+     "busWidthBit": 160,
+     "memorySpeedGbps": 19,
+     "xeCores": 18,
+     "boostClockMhz": 2500,
+     "tdpW": 150,
+     "aiTops": 228,
+     "lengthMm": 250,
+     "slots": 2,
+     "powerConnector": "1× 8-pin",
+     "recommendedPsuWatts": 550,
+     "outputs": "DP 2.1 ×3 / HDMI 2.1 ×1"
+    },
+    "compatibility": {
+     "lengthMm": 250,
+     "tdp": 150,
+     "recommendedPsuWatts": 550,
+     "powerConnector": "1× 8-pin",
+     "pcieSlot": "PCIe 5.0 x16",
+     "requiresCaseGpuLengthMm": 250,
+     "note": "长度 250mm、功耗 150W，选机箱时请核对显卡限长，并确保电源满足推荐功率与供电接口。"
+    },
+    "performance": {
+     "score": 37,
+     "metrics": {
+      "gaming1080p": 36,
+      "gaming1440p": 36,
+      "productivity": 38,
+      "aiTops": 228
+     },
+     "note": "GPU 游戏指数以 RTX 5070 Ti=100 为基准；创作指数为站内估算，AI TOPS 为厂商标称。"
+    },
+    "why": "¥2299 档的 10GB 入门卡：150W 单 8-pin 供电，适合 1080p 网游/轻度 3A 与视频插帧；驱动兼容性需按游戏复核。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显卡 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/vga/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "gpu",
+     "accent": "#0071c5",
+     "alt": "Intel Arc B570 10GB（公版参考） 图标"
     }
    }
   ],
@@ -2769,6 +4552,620 @@
      "icon": "case",
      "accent": "#95a5a6",
      "alt": "先马平头哥 M2 机箱图标"
+    }
+   },
+   {
+    "id": "case-aigo-yogo-m2",
+    "name": "爱国者 YOGO M2 mATX 机箱",
+    "brand": "aigo 爱国者",
+    "type": "case",
+    "category": "机箱",
+    "shortName": "爱国者 YOGO M2",
+    "summary": "支持 mATX/ITX · 显卡 ≤330mm · 风冷 ≤160mm",
+    "perfTag": "GPU ≤330mm",
+    "priceCny": 169,
+    "priceRangeCny": [
+     149,
+     189
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线机箱报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "formFactor": "mATX 紧凑机箱",
+     "dimensionsMm": "375×210×380",
+     "gpuLengthMax": 330,
+     "coolerHeightMax": 160,
+     "psuLengthMax": 160,
+     "radiatorSupport": "前部/顶部 240（以官方为准）",
+     "fansIncluded": "以商品页为准",
+     "frontPanel": "网孔",
+     "sidePanel": "钢化玻璃"
+    },
+    "compatibility": {
+     "formFactorSupport": [
+      "mATX",
+      "ITX"
+     ],
+     "gpuLengthMax": 330,
+     "coolerHeightMax": 160,
+     "psuLengthMaxMm": 160,
+     "motherboardFormFactors": [
+      "mATX",
+      "ITX"
+     ],
+     "note": "支持 mATX/ITX 主板；显卡限长 330mm、风冷限高 160mm、电源限长 160mm，装前请复核显卡越肩/厚度。"
+    },
+    "performance": {
+     "score": 66,
+     "metrics": {
+      "gaming1080p": 66,
+      "gaming1440p": 66,
+      "productivity": 66
+     },
+     "note": "机箱指数按空间、风道、预装风扇与易用性综合估算，非实测温度。"
+    },
+    "why": "¥169 的 mATX 小箱：显卡限长 330mm、风冷限高 160mm，可装 240 水冷；装不了 ATX 主板与 360 冷排。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：机箱 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/case/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "case",
+     "accent": "#7f8c8d",
+     "alt": "爱国者 YOGO M2 mATX 机箱 图标"
+    }
+   },
+   {
+    "id": "case-huntkey-s920-blizzard-white",
+    "name": "航嘉 S920 暴风雪 白色 海景房机箱",
+    "brand": "航嘉",
+    "type": "case",
+    "category": "机箱",
+    "shortName": "航嘉 S920 暴风雪 白",
+    "summary": "支持 ATX/mATX/ITX · 显卡 ≤400mm · 风冷 ≤168mm",
+    "perfTag": "GPU ≤400mm",
+    "priceCny": 359,
+    "priceRangeCny": [
+     329,
+     389
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线机箱报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "formFactor": "ATX 海景房",
+     "dimensionsMm": "420×280×427",
+     "gpuLengthMax": 400,
+     "coolerHeightMax": 168,
+     "psuLengthMax": 180,
+     "radiatorSupport": "顶部 360 / 前部 240（以官方为准）",
+     "fansIncluded": "以商品页为准",
+     "frontPanel": "全景玻璃",
+     "sidePanel": "双面钢化玻璃"
+    },
+    "compatibility": {
+     "formFactorSupport": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "gpuLengthMax": 400,
+     "coolerHeightMax": 168,
+     "psuLengthMaxMm": 180,
+     "motherboardFormFactors": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "note": "支持 ATX/mATX/ITX 主板；显卡限长 400mm、风冷限高 168mm、电源限长 180mm，装前请复核显卡越肩/厚度。"
+    },
+    "performance": {
+     "score": 83,
+     "metrics": {
+      "gaming1080p": 83,
+      "gaming1440p": 83,
+      "productivity": 83
+     },
+     "note": "机箱指数按空间、风道、预装风扇与易用性综合估算，非实测温度。"
+    },
+    "why": "白色海景房：支持 ATX 主板与顶部 360 冷排，显卡限长 400mm；玻璃前面板风道依赖侧部/底部进风。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：机箱 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/case/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "case",
+     "accent": "#ecf0f1",
+     "alt": "航嘉 S920 暴风雪 白色 海景房机箱 图标"
+    }
+   },
+   {
+    "id": "case-huntkey-gx780r",
+    "name": "航嘉 GX780R 魔戒 宽体中塔机箱",
+    "brand": "航嘉",
+    "type": "case",
+    "category": "机箱",
+    "shortName": "航嘉 GX780R 魔戒",
+    "summary": "支持 ATX/mATX/ITX · 显卡 ≤400mm · 风冷 ≤165mm",
+    "perfTag": "GPU ≤400mm",
+    "priceCny": 299,
+    "priceRangeCny": [
+     279,
+     329
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线机箱报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "formFactor": "ATX 宽体中塔",
+     "dimensionsMm": "440×220×460",
+     "gpuLengthMax": 400,
+     "coolerHeightMax": 165,
+     "psuLengthMax": 180,
+     "radiatorSupport": "顶部 360 / 前部 360（以官方为准）",
+     "fansIncluded": "后 1×120mm（以商品页为准）",
+     "frontPanel": "网孔",
+     "sidePanel": "钢化玻璃"
+    },
+    "compatibility": {
+     "formFactorSupport": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "gpuLengthMax": 400,
+     "coolerHeightMax": 165,
+     "psuLengthMaxMm": 180,
+     "motherboardFormFactors": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "note": "支持 ATX/mATX/ITX 主板；显卡限长 400mm、风冷限高 165mm、电源限长 180mm，装前请复核显卡越肩/厚度。"
+    },
+    "performance": {
+     "score": 80,
+     "metrics": {
+      "gaming1080p": 80,
+      "gaming1440p": 80,
+      "productivity": 80
+     },
+     "note": "机箱指数按空间、风道、预装风扇与易用性综合估算，非实测温度。"
+    },
+    "why": "¥299 的宽体中塔：220mm 宽体、支持顶置/前置 360 水冷，显卡限长 400mm，是预算 360 水冷方案的入门底座。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：机箱 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/case/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "case",
+     "accent": "#7f8c8d",
+     "alt": "航嘉 GX780R 魔戒 宽体中塔机箱 图标"
+    }
+   },
+   {
+    "id": "case-jonsbo-x400",
+    "name": "乔思伯 X400 ATX 海景房机箱",
+    "brand": "JONSBO 乔思伯",
+    "type": "case",
+    "category": "机箱",
+    "shortName": "乔思伯 X400",
+    "summary": "支持 ATX/mATX/ITX · 显卡 ≤427mm · 风冷 ≤169mm",
+    "perfTag": "GPU ≤427mm",
+    "priceCny": 599,
+    "priceRangeCny": [
+     549,
+     649
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线机箱报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "formFactor": "ATX 海景房",
+     "dimensionsMm": "455×235×450",
+     "gpuLengthMax": 427,
+     "coolerHeightMax": 169,
+     "psuLengthMax": 200,
+     "radiatorSupport": "顶部 360 / 侧部 360（以官方为准）",
+     "fansIncluded": "以商品页为准",
+     "frontPanel": "全景玻璃",
+     "sidePanel": "双面钢化玻璃"
+    },
+    "compatibility": {
+     "formFactorSupport": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "gpuLengthMax": 427,
+     "coolerHeightMax": 169,
+     "psuLengthMaxMm": 200,
+     "motherboardFormFactors": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "note": "支持 ATX/mATX/ITX 主板；显卡限长 427mm、风冷限高 169mm、电源限长 200mm，装前请复核显卡越肩/厚度。"
+    },
+    "performance": {
+     "score": 88,
+     "metrics": {
+      "gaming1080p": 88,
+      "gaming1440p": 88,
+      "productivity": 88
+     },
+     "note": "机箱指数按空间、风道、预装风扇与易用性综合估算，非实测温度。"
+    },
+    "why": "¥599 的海景房：427mm 显卡限长与 169mm 风冷限高，支持 360 冷排，兼容主流三风扇显卡与双塔风冷。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：机箱 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/case/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "case",
+     "accent": "#95a5a6",
+     "alt": "乔思伯 X400 ATX 海景房机箱 图标"
+    }
+   },
+   {
+    "id": "case-lianli-o11d-evo-white",
+    "name": "联力 包豪斯 O11D EVO 白色 双仓机箱",
+    "brand": "LIAN LI",
+    "type": "case",
+    "category": "机箱",
+    "shortName": "联力 O11D EVO 白色",
+    "summary": "支持 ATX/mATX/ITX · 显卡 ≤426mm · 风冷 ≤167mm",
+    "perfTag": "GPU ≤426mm",
+    "priceCny": 1049,
+    "priceRangeCny": [
+     999,
+     1149
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线机箱报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "formFactor": "ATX 双仓海景房",
+     "dimensionsMm": "465×285×459",
+     "gpuLengthMax": 426,
+     "coolerHeightMax": 167,
+     "psuLengthMax": 210,
+     "radiatorSupport": "顶部 360 / 侧部 360 / 底部 360（以官方为准）",
+     "fansIncluded": "以商品页为准",
+     "frontPanel": "双面玻璃",
+     "sidePanel": "钢化玻璃"
+    },
+    "compatibility": {
+     "formFactorSupport": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "gpuLengthMax": 426,
+     "coolerHeightMax": 167,
+     "psuLengthMaxMm": 210,
+     "motherboardFormFactors": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "note": "支持 ATX/mATX/ITX 主板；显卡限长 426mm、风冷限高 167mm、电源限长 210mm，装前请复核显卡越肩/厚度。"
+    },
+    "performance": {
+     "score": 94,
+     "metrics": {
+      "gaming1080p": 94,
+      "gaming1440p": 94,
+      "productivity": 94
+     },
+     "note": "机箱指数按空间、风道、预装风扇与易用性综合估算，非实测温度。"
+    },
+    "why": "经典双仓海景房：三面 360 冷排位、426mm 显卡限长与优秀理线空间，适合高端水冷展示机。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：机箱 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/case/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "case",
+     "accent": "#ecf0f1",
+     "alt": "联力 包豪斯 O11D EVO 白色 双仓机箱 图标"
+    }
+   },
+   {
+    "id": "case-asus-tuf-gt502",
+    "name": "华硕 TUF GAMING GT502 双仓机箱",
+    "brand": "ASUS TUF",
+    "type": "case",
+    "category": "机箱",
+    "shortName": "华硕 TUF GT502",
+    "summary": "支持 ATX/mATX/ITX · 显卡 ≤400mm · 风冷 ≤163mm",
+    "perfTag": "GPU ≤400mm",
+    "priceCny": 1099,
+    "priceRangeCny": [
+     1049,
+     1149
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线机箱报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "formFactor": "ATX 双仓",
+     "dimensionsMm": "446×285×452",
+     "gpuLengthMax": 400,
+     "coolerHeightMax": 163,
+     "psuLengthMax": 200,
+     "radiatorSupport": "顶部 360 / 后部 120（以官方为准）",
+     "fansIncluded": "以商品页为准",
+     "frontPanel": "网孔",
+     "sidePanel": "双面钢化玻璃"
+    },
+    "compatibility": {
+     "formFactorSupport": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "gpuLengthMax": 400,
+     "coolerHeightMax": 163,
+     "psuLengthMaxMm": 200,
+     "motherboardFormFactors": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "note": "支持 ATX/mATX/ITX 主板；显卡限长 400mm、风冷限高 163mm、电源限长 200mm，装前请复核显卡越肩/厚度。"
+    },
+    "performance": {
+     "score": 90,
+     "metrics": {
+      "gaming1080p": 90,
+      "gaming1440p": 90,
+      "productivity": 90
+     },
+     "note": "机箱指数按空间、风道、预装风扇与易用性综合估算，非实测温度。"
+    },
+    "why": "TUF 双仓海景房：免工具双面侧透、顶部 360 冷排位，显卡限长 400mm、风冷限高 163mm，兼顾展示与散热。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：机箱 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/case/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "case",
+     "accent": "#f1c40f",
+     "alt": "华硕 TUF GAMING GT502 双仓机箱 图标"
+    }
+   },
+   {
+    "id": "case-asus-proart-pa602",
+    "name": "华硕 ProArt PA602 全塔创作机箱",
+    "brand": "ASUS ProArt",
+    "type": "case",
+    "category": "机箱",
+    "shortName": "华硕 ProArt PA602",
+    "summary": "支持 EATX/ATX/mATX/ITX · 显卡 ≤450mm · 风冷 ≤190mm",
+    "perfTag": "GPU ≤450mm",
+    "priceCny": 1499,
+    "priceRangeCny": [
+     1399,
+     1599
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线机箱报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "formFactor": "全塔 EATX",
+     "dimensionsMm": "593×245×560",
+     "gpuLengthMax": 450,
+     "coolerHeightMax": 190,
+     "psuLengthMax": 210,
+     "radiatorSupport": "前部 420 / 顶部 360（以官方为准）",
+     "fansIncluded": "前 2×200mm + 后 1×140mm",
+     "frontPanel": "网孔",
+     "sidePanel": "钢化玻璃"
+    },
+    "compatibility": {
+     "formFactorSupport": [
+      "EATX",
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "gpuLengthMax": 450,
+     "coolerHeightMax": 190,
+     "psuLengthMaxMm": 210,
+     "motherboardFormFactors": [
+      "EATX",
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "note": "支持 EATX/ATX/mATX/ITX 主板；显卡限长 450mm、风冷限高 190mm、电源限长 210mm，装前请复核显卡越肩/厚度。"
+    },
+    "performance": {
+     "score": 96,
+     "metrics": {
+      "gaming1080p": 96,
+      "gaming1440p": 96,
+      "productivity": 96
+     },
+     "note": "机箱指数按空间、风道、预装风扇与易用性综合估算，非实测温度。"
+    },
+    "why": "创作者全塔：450mm 显卡限长、190mm 风冷限高与 2×200mm 前置大风扇，可容纳旗舰显卡与 420 冷排；体积与价格都是高端档。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：机箱 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/case/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "case",
+     "accent": "#bdc3c7",
+     "alt": "华硕 ProArt PA602 全塔创作机箱 图标"
+    }
+   },
+   {
+    "id": "case-phanteks-p500a",
+    "name": "Phanteks 追风者 P500A 中塔机箱",
+    "brand": "Phanteks",
+    "type": "case",
+    "category": "机箱",
+    "shortName": "Phanteks P500A",
+    "summary": "支持 EATX/ATX/mATX/ITX · 显卡 ≤435mm · 风冷 ≤190mm",
+    "perfTag": "GPU ≤435mm",
+    "priceCny": 579,
+    "priceRangeCny": [
+     549,
+     599
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线机箱报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "formFactor": "中塔 EATX",
+     "dimensionsMm": "510×240×505",
+     "gpuLengthMax": 435,
+     "coolerHeightMax": 190,
+     "psuLengthMax": 210,
+     "radiatorSupport": "前部 360 / 顶部 360（以官方为准）",
+     "fansIncluded": "以商品页为准",
+     "frontPanel": "网孔",
+     "sidePanel": "钢化玻璃"
+    },
+    "compatibility": {
+     "formFactorSupport": [
+      "EATX",
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "gpuLengthMax": 435,
+     "coolerHeightMax": 190,
+     "psuLengthMaxMm": 210,
+     "motherboardFormFactors": [
+      "EATX",
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "note": "支持 EATX/ATX/mATX/ITX 主板；显卡限长 435mm、风冷限高 190mm、电源限长 210mm，装前请复核显卡越肩/厚度。"
+    },
+    "performance": {
+     "score": 91,
+     "metrics": {
+      "gaming1080p": 91,
+      "gaming1440p": 91,
+      "productivity": 91
+     },
+     "note": "机箱指数按空间、风道、预装风扇与易用性综合估算，非实测温度。"
+    },
+    "why": "网孔前板 + 大空间：支持 EATX、435mm 显卡与 190mm 风冷，¥599 档兼顾风道与兼容性的稳妥选择。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：机箱 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/case/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "case",
+     "accent": "#16a085",
+     "alt": "Phanteks 追风者 P500A 中塔机箱 图标"
+    }
+   },
+   {
+    "id": "case-huntkey-s980-tornado-evo",
+    "name": "航嘉 S980 龙卷风 EVO 战神 海景房机箱",
+    "brand": "航嘉",
+    "type": "case",
+    "category": "机箱",
+    "shortName": "航嘉 S980 龙卷风 EVO",
+    "summary": "支持 ATX/mATX/ITX · 显卡 ≤400mm · 风冷 ≤168mm",
+    "perfTag": "GPU ≤400mm",
+    "priceCny": 339,
+    "priceRangeCny": [
+     319,
+     369
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线机箱报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "formFactor": "ATX 海景房",
+     "dimensionsMm": "440×280×435",
+     "gpuLengthMax": 400,
+     "coolerHeightMax": 168,
+     "psuLengthMax": 180,
+     "radiatorSupport": "顶部 360 / 侧部 240（以官方为准）",
+     "fansIncluded": "以商品页为准",
+     "frontPanel": "全景玻璃",
+     "sidePanel": "双面钢化玻璃"
+    },
+    "compatibility": {
+     "formFactorSupport": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "gpuLengthMax": 400,
+     "coolerHeightMax": 168,
+     "psuLengthMaxMm": 180,
+     "motherboardFormFactors": [
+      "ATX",
+      "mATX",
+      "ITX"
+     ],
+     "note": "支持 ATX/mATX/ITX 主板；显卡限长 400mm、风冷限高 168mm、电源限长 180mm，装前请复核显卡越肩/厚度。"
+    },
+    "performance": {
+     "score": 82,
+     "metrics": {
+      "gaming1080p": 82,
+      "gaming1440p": 82,
+      "productivity": 82
+     },
+     "note": "机箱指数按空间、风道、预装风扇与易用性综合估算，非实测温度。"
+    },
+    "why": "¥339 的无立柱海景房：ATX 主板、顶置 360 冷排与 400mm 显卡限长，适合预算有限但想要展示效果的主机。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：机箱 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/case/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "case",
+     "accent": "#34495e",
+     "alt": "航嘉 S980 龙卷风 EVO 战神 海景房机箱 图标"
     }
    }
   ],
@@ -3028,6 +5425,433 @@
      "accent": "#c0392b",
      "alt": "微星 MAG A650BN 650W 电源图标"
     }
+   },
+   {
+    "id": "psu-huntkey-wd650k-atx31",
+    "name": "航嘉 WD650K 650W 金牌电源（ATX 3.1）",
+    "brand": "航嘉",
+    "type": "psu",
+    "category": "电源",
+    "shortName": "航嘉 WD650K 650W",
+    "summary": "650W · 80 PLUS Gold · 非模组 · 原生 12V-2x6",
+    "perfTag": "650W",
+    "priceCny": 499,
+    "priceRangeCny": [
+     449,
+     529
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线电源报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "wattage": 650,
+     "efficiency": "80 PLUS Gold",
+     "standard": "ATX 3.1 / PCIe 5.1",
+     "modular": "非模组",
+     "native12v2x6": true,
+     "pcie8pinCount": 2,
+     "eps8pinCount": 1,
+     "lengthMm": 140,
+     "fanMm": 120,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "wattage": 650,
+     "atxStandard": "ATX 3.1",
+     "connectors": "1× 12V-2x6 + 2× PCIe 8-pin + 1× EPS 8-pin",
+     "gpuSupport": "RTX 5060 / 5060 Ti / Arc B580 / RX 9060 XT",
+     "maxGpuRecPsuWatts": 650,
+     "note": "650W 带原生 12V-2x6，可为 5060/5060 Ti 等单 8-pin 或新接口显卡供电；建议搭配 65–180W TDP 显卡。"
+    },
+    "performance": {
+     "score": 80,
+     "metrics": {
+      "gaming1080p": 80,
+      "gaming1440p": 80,
+      "productivity": 80
+     },
+     "note": "电源指数按额定功率、效率认证、接口与质保综合估算，非实测效率或纹波。"
+    },
+    "why": "¥499 的金牌 650W：比现有铜牌 A650BN 贵 ¥200，换来金牌效率、原生 12V-2x6 与更稳的余量，适合 RTX 5060/5060 Ti 新装机。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：电源 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/power/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "psu",
+     "accent": "#7ee8ff",
+     "alt": "航嘉 WD650K 650W 金牌电源（ATX 3.1） 图标"
+    }
+   },
+   {
+    "id": "psu-segotep-gm750w",
+    "name": "鑫谷 GM750W 750W 金牌全模组电源",
+    "brand": "鑫谷",
+    "type": "psu",
+    "category": "电源",
+    "shortName": "鑫谷 GM750W",
+    "summary": "750W · 80 PLUS Gold · 全模组 · 原生 12V-2x6",
+    "perfTag": "750W",
+    "priceCny": 559,
+    "priceRangeCny": [
+     519,
+     599
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线电源报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "wattage": 750,
+     "efficiency": "80 PLUS Gold",
+     "standard": "ATX 3.0 / PCIe 5.0",
+     "modular": "全模组",
+     "native12v2x6": true,
+     "pcie8pinCount": 2,
+     "eps8pinCount": 2,
+     "lengthMm": 140,
+     "fanMm": 120,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "wattage": 750,
+     "atxStandard": "ATX 3.0",
+     "connectors": "1× 12V-2x6 + 2× PCIe 8-pin + 2× EPS 8-pin",
+     "gpuSupport": "RTX 5070 / 5070 Ti / RX 9070 / 9070 GRE",
+     "maxGpuRecPsuWatts": 750,
+     "note": "750W 全模组带 12V-2x6：可覆盖 250W 级显卡与 200W 级 CPU；对 RTX 5090 仍需 1000W 以上。"
+    },
+    "performance": {
+     "score": 87,
+     "metrics": {
+      "gaming1080p": 87,
+      "gaming1440p": 87,
+      "productivity": 87
+     },
+     "note": "电源指数按额定功率、效率认证、接口与质保综合估算，非实测效率或纹波。"
+    },
+    "why": "¥559 的 750W 全模组：原生 12V-2x6 与双 EPS，适合 5070/9070 GRE 档中端主机，是 650W 到 850W 之间的性价比档。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：电源 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/power/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "psu",
+     "accent": "#7ee8ff",
+     "alt": "鑫谷 GM750W 750W 金牌全模组电源 图标"
+    }
+   },
+   {
+    "id": "psu-greatwall-x7-750",
+    "name": "长城 X7 750W 金牌全模组电源",
+    "brand": "长城",
+    "type": "psu",
+    "category": "电源",
+    "shortName": "长城 X7 750W",
+    "summary": "750W · 80 PLUS Gold · 全模组 · 原生 12V-2x6",
+    "perfTag": "750W",
+    "priceCny": 599,
+    "priceRangeCny": [
+     579,
+     629
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线电源报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "wattage": 750,
+     "efficiency": "80 PLUS Gold",
+     "standard": "ATX 3.0 / PCIe 5.0",
+     "modular": "全模组",
+     "native12v2x6": true,
+     "pcie8pinCount": 2,
+     "eps8pinCount": 2,
+     "lengthMm": 140,
+     "fanMm": 120,
+     "warrantyYears": 7
+    },
+    "compatibility": {
+     "wattage": 750,
+     "atxStandard": "ATX 3.0",
+     "connectors": "1× 12V-2x6 + 2× PCIe 8-pin + 2× EPS 8-pin",
+     "gpuSupport": "RTX 5070 / 5070 Ti / RX 9070 XT",
+     "maxGpuRecPsuWatts": 750,
+     "note": "750W 全模组，原生 12V-2x6，双 EPS 8-pin；可覆盖 5070 Ti 推荐功率，但整机余量需按 CPU/GPU 估算。"
+    },
+    "performance": {
+     "score": 89,
+     "metrics": {
+      "gaming1080p": 89,
+      "gaming1440p": 89,
+      "productivity": 89
+     },
+     "note": "电源指数按额定功率、效率认证、接口与质保综合估算，非实测效率或纹波。"
+    },
+    "why": "长城 X7 750W：金牌全模组 + 原生 12V-2x6，¥599 与鑫谷 GM750W 接近，提供 7 年质保与更保守的渠道覆盖面。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：电源 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/power/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "psu",
+     "accent": "#7ee8ff",
+     "alt": "长城 X7 750W 金牌全模组电源 图标"
+    }
+   },
+   {
+    "id": "psu-seasonic-focus-gx-850",
+    "name": "海韵 FOCUS GX-850 850W 金牌全模组电源",
+    "brand": "Seasonic 海韵",
+    "type": "psu",
+    "category": "电源",
+    "shortName": "海韵 FOCUS GX-850",
+    "summary": "850W · 80 PLUS Gold · 全模组 · 原生 12V-2x6",
+    "perfTag": "850W",
+    "priceCny": 1079,
+    "priceRangeCny": [
+     999,
+     1149
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线电源报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "wattage": 850,
+     "efficiency": "80 PLUS Gold",
+     "standard": "ATX 3.1 / PCIe 5.1",
+     "modular": "全模组",
+     "native12v2x6": true,
+     "pcie8pinCount": 3,
+     "eps8pinCount": 2,
+     "lengthMm": 140,
+     "fanMm": 120,
+     "warrantyYears": 10
+    },
+    "compatibility": {
+     "wattage": 850,
+     "atxStandard": "ATX 3.1",
+     "connectors": "1× 12V-2x6 + 3× PCIe 8-pin + 2× EPS 8-pin",
+     "gpuSupport": "RTX 5070 Ti / 5080 / RX 9070 XT",
+     "maxGpuRecPsuWatts": 850,
+     "note": "850W 全模组，10 年质保；适合 5070 Ti/9070 XT 高端双 8-pin 或 12V-2x6 显卡，整机峰值建议不超过 680W。"
+    },
+    "performance": {
+     "score": 95,
+     "metrics": {
+      "gaming1080p": 95,
+      "gaming1440p": 95,
+      "productivity": 95
+     },
+     "note": "电源指数按额定功率、效率认证、接口与质保综合估算，非实测效率或纹波。"
+    },
+    "why": "海韵 850W 金牌全模组：比振华 LEADEX III 850W 贵约 ¥280，换来更高品牌溢价与 10 年质保；适合注重售后的 5070 Ti 主机。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：电源 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/power/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "psu",
+     "accent": "#7ee8ff",
+     "alt": "海韵 FOCUS GX-850 850W 金牌全模组电源 图标"
+    }
+   },
+   {
+    "id": "psu-greatwall-julong-1250",
+    "name": "长城 巨龙 1250W 金牌全模组电源",
+    "brand": "长城",
+    "type": "psu",
+    "category": "电源",
+    "shortName": "长城 巨龙 1250W",
+    "summary": "1250W · 80 PLUS Gold · 全模组 · 原生 12V-2x6",
+    "perfTag": "1250W",
+    "priceCny": 999,
+    "priceRangeCny": [
+     949,
+     1099
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线电源报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "wattage": 1250,
+     "efficiency": "80 PLUS Gold",
+     "standard": "ATX 3.1 / PCIe 5.1",
+     "modular": "全模组",
+     "native12v2x6": true,
+     "pcie8pinCount": 4,
+     "eps8pinCount": 2,
+     "lengthMm": 150,
+     "fanMm": 140,
+     "warrantyYears": 5
+    },
+    "compatibility": {
+     "wattage": 1250,
+     "atxStandard": "ATX 3.1",
+     "connectors": "1× 12V-2x6 + 4× PCIe 8-pin + 2× EPS 8-pin",
+     "gpuSupport": "RTX 5090 / 5080 / 5070 Ti",
+     "maxGpuRecPsuWatts": 1250,
+     "note": "1250W 大功率全模组：为 RTX 5090 与高功耗 CPU 留出余量；长度 150mm，可进大多数中塔机箱。"
+    },
+    "performance": {
+     "score": 94,
+     "metrics": {
+      "gaming1080p": 94,
+      "gaming1440p": 94,
+      "productivity": 94
+     },
+     "note": "电源指数按额定功率、效率认证、接口与质保综合估算，非实测效率或纹波。"
+    },
+    "why": "¥999 的 1250W 金牌全模组：比 1200W 旗舰便宜约 ¥500，适合 RTX 5090 或双显卡扩展的预算型旗舰平台。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：电源 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/power/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "psu",
+     "accent": "#7ee8ff",
+     "alt": "长城 巨龙 1250W 金牌全模组电源 图标"
+    }
+   },
+   {
+    "id": "psu-seasonic-focus-gx-1000",
+    "name": "海韵 FOCUS GX-1000 1000W 金牌全模组电源",
+    "brand": "Seasonic 海韵",
+    "type": "psu",
+    "category": "电源",
+    "shortName": "海韵 FOCUS GX-1000",
+    "summary": "1000W · 80 PLUS Gold · 全模组 · 原生 12V-2x6",
+    "perfTag": "1000W",
+    "priceCny": 1299,
+    "priceRangeCny": [
+     1199,
+     1399
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线电源报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "wattage": 1000,
+     "efficiency": "80 PLUS Gold",
+     "standard": "ATX 3.1 / PCIe 5.1",
+     "modular": "全模组",
+     "native12v2x6": true,
+     "pcie8pinCount": 4,
+     "eps8pinCount": 2,
+     "lengthMm": 140,
+     "fanMm": 120,
+     "warrantyYears": 10
+    },
+    "compatibility": {
+     "wattage": 1000,
+     "atxStandard": "ATX 3.1",
+     "connectors": "1× 12V-2x6 + 4× PCIe 8-pin + 2× EPS 8-pin",
+     "gpuSupport": "RTX 5080 / 5090 / 5070 Ti",
+     "maxGpuRecPsuWatts": 1000,
+     "note": "1000W 全模组，4× PCIe 8-pin + 12V-2x6，10 年质保；满足 5080/5090 推荐功率并保留瞬态余量。"
+    },
+    "performance": {
+     "score": 98,
+     "metrics": {
+      "gaming1080p": 98,
+      "gaming1440p": 98,
+      "productivity": 98
+     },
+     "note": "电源指数按额定功率、效率认证、接口与质保综合估算，非实测效率或纹波。"
+    },
+    "why": "海韵 1000W 金牌全模组：¥1299 位于长城巨龙 1250W 与 ROG 1200W 白金之间，适合 5080/5090 长线平台。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：电源 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/power/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "psu",
+     "accent": "#7ee8ff",
+     "alt": "海韵 FOCUS GX-1000 1000W 金牌全模组电源 图标"
+    }
+   },
+   {
+    "id": "psu-asus-rog-strix-platinum-1200",
+    "name": "华硕 ROG STRIX 白金雷鹰 1200W 全模组电源",
+    "brand": "ASUS ROG",
+    "type": "psu",
+    "category": "电源",
+    "shortName": "ROG STRIX 白金雷鹰 1200W",
+    "summary": "1200W · 80 PLUS Platinum · 全模组 · 原生 12V-2x6",
+    "perfTag": "1200W",
+    "priceCny": 1799,
+    "priceRangeCny": [
+     1699,
+     1899
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线电源报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "wattage": 1200,
+     "efficiency": "80 PLUS Platinum",
+     "standard": "ATX 3.1 / PCIe 5.1",
+     "modular": "全模组",
+     "native12v2x6": true,
+     "pcie8pinCount": 4,
+     "eps8pinCount": 2,
+     "lengthMm": 160,
+     "fanMm": 135,
+     "warrantyYears": 10
+    },
+    "compatibility": {
+     "wattage": 1200,
+     "atxStandard": "ATX 3.1",
+     "connectors": "1× 12V-2x6 + 4× PCIe 8-pin + 2× EPS 8-pin",
+     "gpuSupport": "RTX 5090 / 5080 / 5070 Ti",
+     "maxGpuRecPsuWatts": 1200,
+     "note": "1200W 白金牌全模组：全日系电容、ATX 3.1 与 10 年质保；160mm 机身，装小机箱前需核对电源限长。"
+    },
+    "performance": {
+     "score": 99,
+     "metrics": {
+      "gaming1080p": 99,
+      "gaming1440p": 99,
+      "productivity": 99
+     },
+     "note": "电源指数按额定功率、效率认证、接口与质保综合估算，非实测效率或纹波。"
+    },
+    "why": "ROG 白金牌 1200W：比振华 LEADEX VIII PRO 1200W 贵约 ¥300，换来 ROG 信仰灯效、白金效率与 10 年质保，是旗舰展示机的高端选择。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：电源 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/power/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "psu",
+     "accent": "#f1c40f",
+     "alt": "华硕 ROG STRIX 白金雷鹰 1200W 全模组电源 图标"
+    }
    }
   ],
   "cooler": [
@@ -3249,6 +6073,567 @@
      "icon": "cooler",
      "accent": "#3498db",
      "alt": "利民 PA120 SE 双塔风冷图标"
+    }
+   },
+   {
+    "id": "cooler-thermalright-ax120r-se",
+    "name": "利民 AX120 R SE 单塔风冷散热器",
+    "brand": "利民",
+    "type": "cooler",
+    "category": "散热器",
+    "shortName": "利民 AX120 R SE",
+    "summary": "单塔风冷 · 高 148mm · 解热 180W",
+    "perfTag": "风冷 / 180W",
+    "priceCny": 89,
+    "priceRangeCny": [
+     79,
+     99
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线散热器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "type": "单塔风冷",
+     "fans": "1×120mm",
+     "heightMm": 148,
+     "tdpRatingW": 180,
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "ramClearanceMm": 60,
+     "heatpipes": "4×6mm",
+     "noise": "约 25 dBA（以官方为准）"
+    },
+    "compatibility": {
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "heightMm": 148,
+     "maxTdpW": 180,
+     "ramClearanceMm": 60,
+     "note": "风冷高度 148mm、内存避让 60mm；请同时核对机箱风冷限高与内存马甲高度。"
+    },
+    "performance": {
+     "score": 70,
+     "metrics": {
+      "gaming1080p": 70,
+      "gaming1440p": 70,
+      "productivity": 70
+     },
+     "note": "散热指数按解热能力、冷排/热管规模与噪音综合估算，非实测；实际温度还取决于机箱风道、硅脂与 CPU 负载。"
+    },
+    "why": "¥89 的单塔风冷：4 热管、180W 解热，适配 7500F/9600X/9500F 等 65W 级 CPU；压不住 9950X3D2 这类 200W 旗舰。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：散热器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/cooling_product/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "cooler",
+     "accent": "#9b8cff",
+     "alt": "利民 AX120 R SE 单塔风冷散热器 图标"
+    }
+   },
+   {
+    "id": "cooler-thermalright-ak120-se",
+    "name": "利民 AK120 SE 单塔风冷散热器",
+    "brand": "利民",
+    "type": "cooler",
+    "category": "散热器",
+    "shortName": "利民 AK120 SE",
+    "summary": "单塔风冷 · 高 155mm · 解热 210W",
+    "perfTag": "风冷 / 210W",
+    "priceCny": 109,
+    "priceRangeCny": [
+     99,
+     129
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线散热器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "type": "单塔风冷",
+     "fans": "1×120mm",
+     "heightMm": 155,
+     "tdpRatingW": 210,
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "ramClearanceMm": 50,
+     "heatpipes": "5×6mm",
+     "noise": "约 25 dBA（以官方为准）"
+    },
+    "compatibility": {
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "heightMm": 155,
+     "maxTdpW": 210,
+     "ramClearanceMm": 50,
+     "note": "风冷高度 155mm、内存避让 50mm；请同时核对机箱风冷限高与内存马甲高度。"
+    },
+    "performance": {
+     "score": 76,
+     "metrics": {
+      "gaming1080p": 76,
+      "gaming1440p": 76,
+      "productivity": 76
+     },
+     "note": "散热指数按解热能力、冷排/热管规模与噪音综合估算，非实测；实际温度还取决于机箱风道、硅脂与 CPU 负载。"
+    },
+    "why": "¥109 的单塔升级：5 热管、210W 解热，比 AX120R SE 多压一档；适合 9700X/250K Plus 级别 CPU。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：散热器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/cooling_product/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "cooler",
+     "accent": "#9b8cff",
+     "alt": "利民 AK120 SE 单塔风冷散热器 图标"
+    }
+   },
+   {
+    "id": "cooler-pccooler-rt620-argb",
+    "name": "超频三 RT620 ARGB 双塔风冷散热器",
+    "brand": "超频三",
+    "type": "cooler",
+    "category": "散热器",
+    "shortName": "超频三 RT620 ARGB",
+    "summary": "双塔风冷 · 高 157mm · 解热 230W",
+    "perfTag": "风冷 / 230W",
+    "priceCny": 194,
+    "priceRangeCny": [
+     179,
+     209
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线散热器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "type": "双塔风冷",
+     "fans": "2×120mm",
+     "heightMm": 157,
+     "tdpRatingW": 230,
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "ramClearanceMm": 45,
+     "heatpipes": "6×6mm",
+     "noise": "以官方为准"
+    },
+    "compatibility": {
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "heightMm": 157,
+     "maxTdpW": 230,
+     "ramClearanceMm": 45,
+     "note": "风冷高度 157mm、内存避让 45mm；请同时核对机箱风冷限高与内存马甲高度。"
+    },
+    "performance": {
+     "score": 82,
+     "metrics": {
+      "gaming1080p": 82,
+      "gaming1440p": 82,
+      "productivity": 82
+     },
+     "note": "散热指数按解热能力、冷排/热管规模与噪音综合估算，非实测；实际温度还取决于机箱风道、硅脂与 CPU 负载。"
+    },
+    "why": "¥194 的双塔 ARGB：6 热管、230W 解热，适合 9700X/270K Plus 等中高端 CPU，ARGB 可同步主板灯效。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：散热器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/cooling_product/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "cooler",
+     "accent": "#9b8cff",
+     "alt": "超频三 RT620 ARGB 双塔风冷散热器 图标"
+    }
+   },
+   {
+    "id": "cooler-deepcool-frost-tower",
+    "name": "九州风神 大霜塔 双塔风冷散热器",
+    "brand": "九州风神",
+    "type": "cooler",
+    "category": "散热器",
+    "shortName": "九州风神 大霜塔",
+    "summary": "双塔风冷 · 高 157mm · 解热 240W",
+    "perfTag": "风冷 / 240W",
+    "priceCny": 219,
+    "priceRangeCny": [
+     199,
+     239
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线散热器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "type": "双塔风冷",
+     "fans": "2×120mm",
+     "heightMm": 157,
+     "tdpRatingW": 240,
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "ramClearanceMm": 45,
+     "heatpipes": "6×6mm",
+     "noise": "以官方为准"
+    },
+    "compatibility": {
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "heightMm": 157,
+     "maxTdpW": 240,
+     "ramClearanceMm": 45,
+     "note": "风冷高度 157mm、内存避让 45mm；请同时核对机箱风冷限高与内存马甲高度。"
+    },
+    "performance": {
+     "score": 84,
+     "metrics": {
+      "gaming1080p": 84,
+      "gaming1440p": 84,
+      "productivity": 84
+     },
+     "note": "散热指数按解热能力、冷排/热管规模与噪音综合估算，非实测；实际温度还取决于机箱风道、硅脂与 CPU 负载。"
+    },
+    "why": "经典大霜塔：双塔六热管、240W 解热，¥219 是双塔风冷的中端锚点；适合 9700X/270K Plus 的静音风冷方案。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：散热器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/cooling_product/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "cooler",
+     "accent": "#9b8cff",
+     "alt": "九州风神 大霜塔 双塔风冷散热器 图标"
+    }
+   },
+   {
+    "id": "cooler-thermalright-aqua-elite-360",
+    "name": "利民 AQUA ELITE 360 BLACK ARGB 一体式水冷",
+    "brand": "利民",
+    "type": "cooler",
+    "category": "散热器",
+    "shortName": "利民 AQUA ELITE 360",
+    "summary": "360 一体式水冷 · 高 56mm · 解热 260W",
+    "perfTag": "360 / 260W",
+    "priceCny": 399,
+    "priceRangeCny": [
+     379,
+     429
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线散热器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "type": "360 一体式水冷",
+     "fans": "3×120mm",
+     "heightMm": 56,
+     "tdpRatingW": 260,
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "ramClearanceMm": 60,
+     "radiatorMm": 360,
+     "noise": "以官方为准"
+    },
+    "compatibility": {
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "heightMm": 56,
+     "maxTdpW": 260,
+     "ramClearanceMm": 60,
+     "note": "需要机箱支持 360mm 冷排；360 冷排不占用风冷限高逻辑，但机箱需支持对应冷排位。",
+     "radiatorMm": 360
+    },
+    "performance": {
+     "score": 88,
+     "metrics": {
+      "gaming1080p": 88,
+      "gaming1440p": 88,
+      "productivity": 88
+     },
+     "note": "散热指数按解热能力、冷排/热管规模与噪音综合估算，非实测；实际温度还取决于机箱风道、硅脂与 CPU 负载。"
+    },
+    "why": "¥399 的 360 水冷：260W 解热，可压 9700X/9800X3D/270K Plus；需要机箱支持 360 冷排，推荐 L216、O11D EVO 等中塔。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：散热器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/cooling_product/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "cooler",
+     "accent": "#9b8cff",
+     "alt": "利民 AQUA ELITE 360 BLACK ARGB 一体式水冷 图标"
+    }
+   },
+   {
+    "id": "cooler-thermalright-frozen-magic-360",
+    "name": "利民 Frozen Magic 360 冰封幻刃 一体式水冷",
+    "brand": "利民",
+    "type": "cooler",
+    "category": "散热器",
+    "shortName": "利民 Frozen Magic 360",
+    "summary": "360 一体式水冷 · 高 58mm · 解热 280W",
+    "perfTag": "360 / 280W",
+    "priceCny": 509,
+    "priceRangeCny": [
+     479,
+     539
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线散热器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "type": "360 一体式水冷",
+     "fans": "3×120mm",
+     "heightMm": 58,
+     "tdpRatingW": 280,
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "ramClearanceMm": 60,
+     "radiatorMm": 360,
+     "noise": "以官方为准"
+    },
+    "compatibility": {
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "heightMm": 58,
+     "maxTdpW": 280,
+     "ramClearanceMm": 60,
+     "note": "需要机箱支持 360mm 冷排；360 冷排不占用风冷限高逻辑，但机箱需支持对应冷排位。",
+     "radiatorMm": 360
+    },
+    "performance": {
+     "score": 91,
+     "metrics": {
+      "gaming1080p": 91,
+      "gaming1440p": 91,
+      "productivity": 91
+     },
+     "note": "散热指数按解热能力、冷排/热管规模与噪音综合估算，非实测；实际温度还取决于机箱风道、硅脂与 CPU 负载。"
+    },
+    "why": "280W 解热的中端 360 水冷：ARGB 冷头与风扇，适合 9800X3D/270K Plus 的高负载游戏与创作主机。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：散热器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/cooling_product/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "cooler",
+     "accent": "#9b8cff",
+     "alt": "利民 Frozen Magic 360 冰封幻刃 一体式水冷 图标"
+    }
+   },
+   {
+    "id": "cooler-valkyrie-c360-rgb-vk",
+    "name": "瓦尔基里 C360-RGB VK 一体式水冷",
+    "brand": "VALKYRIE 瓦尔基里",
+    "type": "cooler",
+    "category": "散热器",
+    "shortName": "瓦尔基里 C360-RGB VK",
+    "summary": "360 一体式水冷 · 高 58mm · 解热 300W",
+    "perfTag": "360 / 300W",
+    "priceCny": 569,
+    "priceRangeCny": [
+     529,
+     609
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线散热器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "type": "360 一体式水冷",
+     "fans": "3×120mm",
+     "heightMm": 58,
+     "tdpRatingW": 300,
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "AM5",
+      "AM4"
+     ],
+     "ramClearanceMm": 60,
+     "radiatorMm": 360,
+     "noise": "以官方为准"
+    },
+    "compatibility": {
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "AM5",
+      "AM4"
+     ],
+     "heightMm": 58,
+     "maxTdpW": 300,
+     "ramClearanceMm": 60,
+     "note": "需要机箱支持 360mm 冷排；360 冷排不占用风冷限高逻辑，但机箱需支持对应冷排位。",
+     "radiatorMm": 360
+    },
+    "performance": {
+     "score": 94,
+     "metrics": {
+      "gaming1080p": 94,
+      "gaming1440p": 94,
+      "productivity": 94
+     },
+     "note": "散热指数按解热能力、冷排/热管规模与噪音综合估算，非实测；实际温度还取决于机箱风道、硅脂与 CPU 负载。"
+    },
+    "why": "¥569 的 360 水冷：300W 解热与 ARGB 灯效，可压 9950X3D2/285K 级 200W+ CPU，是高端风冷的替代方案。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：散热器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/cooling_product/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "cooler",
+     "accent": "#9b8cff",
+     "alt": "瓦尔基里 C360-RGB VK 一体式水冷 图标"
+    }
+   },
+   {
+    "id": "cooler-noctua-nh-d15-g2",
+    "name": "猫头鹰 NH-D15 G2 双塔旗舰风冷",
+    "brand": "Noctua 猫头鹰",
+    "type": "cooler",
+    "category": "散热器",
+    "shortName": "猫头鹰 NH-D15 G2",
+    "summary": "双塔风冷 · 高 168mm · 解热 320W",
+    "perfTag": "风冷 / 320W",
+    "priceCny": 1199,
+    "priceRangeCny": [
+     1099,
+     1299
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线散热器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "type": "双塔风冷",
+     "fans": "2×140mm",
+     "heightMm": 168,
+     "tdpRatingW": 320,
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "ramClearanceMm": 35,
+     "heatpipes": "8×6mm",
+     "noise": "以官方为准"
+    },
+    "compatibility": {
+     "socketSupport": [
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "AM5",
+      "AM4"
+     ],
+     "heightMm": 168,
+     "maxTdpW": 320,
+     "ramClearanceMm": 35,
+     "note": "风冷高度 168mm、内存避让 35mm；请同时核对机箱风冷限高与内存马甲高度。"
+    },
+    "performance": {
+     "score": 99,
+     "metrics": {
+      "gaming1080p": 99,
+      "gaming1440p": 99,
+      "productivity": 99
+     },
+     "note": "散热指数按解热能力、冷排/热管规模与噪音综合估算，非实测；实际温度还取决于机箱风道、硅脂与 CPU 负载。"
+    },
+    "why": "旗舰风冷：8 热管、320W 解热，性能接近高端 360 水冷且无漏液风险；168mm 高度与 35mm 内存避让要求较苛刻，需大机箱与低马甲内存。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：散热器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/cooling_product/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "cooler",
+     "accent": "#bdc3c7",
+     "alt": "猫头鹰 NH-D15 G2 双塔旗舰风冷 图标"
     }
    }
   ],
@@ -3696,6 +7081,478 @@
      "accent": "#ff5f8a",
      "alt": "ROG XG27AQDNG Gen2 概念示意图标"
     }
+   },
+   {
+    "id": "monitor-hkc-25q380",
+    "name": "HKC 神盾 25Q380 24.5 英寸 1080p 380Hz Fast IPS",
+    "brand": "HKC 惠科",
+    "type": "monitor",
+    "category": "显示器",
+    "shortName": "HKC 神盾 25Q380",
+    "summary": "24.5 英寸 · 1920×1080（FHD） · 380Hz · Fast IPS",
+    "perfTag": "380Hz",
+    "priceCny": 2099,
+    "priceRangeCny": [
+     1999,
+     2199
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线显示器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sizeInch": 24.5,
+     "resolution": "1920×1080（FHD）",
+     "refreshHz": 380,
+     "panel": "Fast IPS",
+     "responseMs": "1ms GTG",
+     "hdr": "DisplayHDR 400",
+     "ports": "DP 1.4 / HDMI 2.1（以官方为准）",
+     "adaptiveSync": "Adaptive Sync",
+     "vesa": "100×100mm",
+     "stand": "升降旋转（以官方为准）"
+    },
+    "compatibility": {
+     "connector": "DP 1.4 / HDMI 2.1",
+     "gpuRequirement": "1080p 380Hz 建议 DP 1.4 或 HDMI 2.1 并开启 DSC/超频",
+     "vesa": "100×100mm",
+     "note": "FHD 380Hz 电竞屏：适合追求极限帧率的 9800X3D 平台；24.5 英寸在 FPS 场景视野集中，但办公/创作分辨率偏低。"
+    },
+    "performance": {
+     "score": 84,
+     "metrics": {
+      "gaming1080p": 95,
+      "gaming1440p": 80,
+      "productivity": 62
+     },
+     "note": "显示器指数按分辨率、刷新率、面板、HDR 与接口综合估算，非实测色准/响应。"
+    },
+    "why": "¥2099 的 1080p 380Hz Fast IPS：给 9800X3D/9950X3D 的低延迟电竞屏，比 2K OLED 更适合纯 FPS 与训练。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显示器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/lcd/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "monitor",
+     "accent": "#e74c3c",
+     "alt": "HKC 神盾 25Q380 24.5 英寸 1080p 380Hz Fast IPS 图标"
+    }
+   },
+   {
+    "id": "monitor-ktc-h27t22c3",
+    "name": "KTC H27T22C3 27 英寸 2K 180Hz Fast IPS",
+    "brand": "KTC",
+    "type": "monitor",
+    "category": "显示器",
+    "shortName": "KTC H27T22C3",
+    "summary": "27 英寸 · 2560×1440（QHD） · 180Hz · Fast IPS",
+    "perfTag": "180Hz",
+    "priceCny": 619,
+    "priceRangeCny": [
+     599,
+     649
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "IT168 2026-12 显示器导购 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sizeInch": 27,
+     "resolution": "2560×1440（QHD）",
+     "refreshHz": 180,
+     "panel": "Fast IPS",
+     "responseMs": "1ms GTG",
+     "hdr": "以官方为准",
+     "ports": "DP 1.4 / HDMI 2.0（以官方为准）",
+     "adaptiveSync": "Adaptive Sync",
+     "vesa": "100×100mm（以官方为准）",
+     "stand": "仅俯仰（以官方为准）"
+    },
+    "compatibility": {
+     "connector": "DP 1.4 / HDMI 2.0",
+     "gpuRequirement": "2K 180Hz 需 DP 1.4 或 HDMI 2.0 + DSC/高带宽",
+     "vesa": "100×100mm（以官方为准）",
+     "note": "¥619 的 2K 180Hz：入门电竞性价比之选，适合 5060/9060 XT 级显卡；支架仅俯仰，建议另配 VESA 支架臂。"
+    },
+    "performance": {
+     "score": 62,
+     "metrics": {
+      "gaming1080p": 70,
+      "gaming1440p": 66,
+      "productivity": 65
+     },
+     "note": "显示器指数按分辨率、刷新率、面板、HDR 与接口综合估算，非实测色准/响应。"
+    },
+    "why": "预算 2K 高刷屏：KTC H27T22C3 用 ¥619 提供 180Hz Fast IPS，是本次新增显示器中最低价位档。",
+    "sources": [
+     {
+      "title": "IT168 显示器导购（2026-12-10）：显示器 2026-12 价格参考",
+      "url": "https://m.it168.com/article_6962560.html",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "monitor",
+     "accent": "#1abc9c",
+     "alt": "KTC H27T22C3 27 英寸 2K 180Hz Fast IPS 图标"
+    }
+   },
+   {
+    "id": "monitor-aoc-q27g40e",
+    "name": "AOC Q27G40E 27 英寸 2K 180Hz Fast IPS",
+    "brand": "AOC",
+    "type": "monitor",
+    "category": "显示器",
+    "shortName": "AOC Q27G40E",
+    "summary": "27 英寸 · 2560×1440（QHD） · 180Hz · Fast IPS",
+    "perfTag": "180Hz",
+    "priceCny": 1099,
+    "priceRangeCny": [
+     999,
+     1199
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线显示器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sizeInch": 27,
+     "resolution": "2560×1440（QHD）",
+     "refreshHz": 180,
+     "panel": "Fast IPS",
+     "responseMs": "1ms GTG",
+     "hdr": "HDR10",
+     "ports": "DP / HDMI（以官方为准）",
+     "adaptiveSync": "Adaptive Sync",
+     "vesa": "100×100mm",
+     "stand": "俯仰（以官方为准）"
+    },
+    "compatibility": {
+     "connector": "DP / HDMI",
+     "gpuRequirement": "2K 180Hz 需 DP 1.4 以上",
+     "vesa": "100×100mm",
+     "note": "AOC 入门 2K 电竞屏：180Hz Fast IPS、HDR10 与 VESA 壁挂，¥1099 适合作为 5060/5060 Ti/9060 XT 主机的第一台高刷屏。"
+    },
+    "performance": {
+     "score": 65,
+     "metrics": {
+      "gaming1080p": 72,
+      "gaming1440p": 69,
+      "productivity": 68
+     },
+     "note": "显示器指数按分辨率、刷新率、面板、HDR 与接口综合估算，非实测色准/响应。"
+    },
+    "why": "¥1099 的 2K 180Hz：比 KTC 贵约 ¥480，换来 AOC 售后网点与更成熟的 OSD/支架体验。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显示器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/lcd/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "monitor",
+     "accent": "#e67e22",
+     "alt": "AOC Q27G40E 27 英寸 2K 180Hz Fast IPS 图标"
+    }
+   },
+   {
+    "id": "monitor-samsung-c27g55t",
+    "name": "三星 C27G55TQWC 27 英寸 2K 144Hz 1000R 曲面 VA",
+    "brand": "Samsung 三星",
+    "type": "monitor",
+    "category": "显示器",
+    "shortName": "三星 C27G55TQWC",
+    "summary": "27 英寸 · 2560×1440（QHD） · 144Hz · VA（1000R 曲面）",
+    "perfTag": "144Hz",
+    "priceCny": 1149,
+    "priceRangeCny": [
+     1099,
+     1299
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线显示器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sizeInch": 27,
+     "resolution": "2560×1440（QHD）",
+     "refreshHz": 144,
+     "panel": "VA（1000R 曲面）",
+     "responseMs": "约 4ms GTG（以官方为准）",
+     "hdr": "HDR10",
+     "ports": "DP 1.4 / HDMI 2.0 ×2（以官方为准）",
+     "adaptiveSync": "FreeSync Premium（以官方为准）",
+     "vesa": "100×100mm",
+     "stand": "仅俯仰（以官方为准）"
+    },
+    "compatibility": {
+     "connector": "DP 1.4 / HDMI 2.0",
+     "gpuRequirement": "2K 144Hz 需 DP 1.4",
+     "vesa": "100×100mm",
+     "note": "曲面 VA 屏：1000R 曲率与高对比度适合 3A 游戏/影音，144Hz 低于同价位 Fast IPS；快速 FPS 场景有拖影。"
+    },
+    "performance": {
+     "score": 60,
+     "metrics": {
+      "gaming1080p": 66,
+      "gaming1440p": 64,
+      "productivity": 66
+     },
+     "note": "显示器指数按分辨率、刷新率、面板、HDR 与接口综合估算，非实测色准/响应。"
+    },
+    "why": "曲面 VA 的差异化选择：¥1149 的 2K 144Hz 适合沉浸式 3A/影音，而不是追求最低延迟的竞技玩家。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显示器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/lcd/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "monitor",
+     "accent": "#3498db",
+     "alt": "三星 C27G55TQWC 27 英寸 2K 144Hz 1000R 曲面 VA 图标"
+    }
+   },
+   {
+    "id": "monitor-hkc-t3252u",
+    "name": "HKC T3252U 31.5 英寸 4K 60Hz 显示器",
+    "brand": "HKC 惠科",
+    "type": "monitor",
+    "category": "显示器",
+    "shortName": "HKC T3252U",
+    "summary": "31.5 英寸 · 3840×2160（4K） · 60Hz · VA（以官方为准）",
+    "perfTag": "60Hz",
+    "priceCny": 1399,
+    "priceRangeCny": [
+     1299,
+     1499
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线显示器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sizeInch": 31.5,
+     "resolution": "3840×2160（4K）",
+     "refreshHz": 60,
+     "panel": "VA（以官方为准）",
+     "responseMs": "以官方为准",
+     "hdr": "以官方为准",
+     "ports": "HDMI / DP（以官方为准）",
+     "adaptiveSync": "以官方为准",
+     "vesa": "100×100mm（以官方为准）",
+     "stand": "俯仰（以官方为准）"
+    },
+    "compatibility": {
+     "connector": "HDMI / DP",
+     "gpuRequirement": "4K 60Hz 需 DP 1.4 或 HDMI 2.0 及以上输出",
+     "vesa": "100×100mm（以官方为准）",
+     "note": "¥1399 的 31.5 英寸 4K：适合办公、代码与 4K 影音，60Hz 不适合高帧电竞；VA 面板可视角度与色准不如 IPS，建议校对。"
+    },
+    "performance": {
+     "score": 78,
+     "metrics": {
+      "gaming1080p": 40,
+      "gaming1440p": 40,
+      "productivity": 88
+     },
+     "note": "显示器指数按分辨率、刷新率、面板、HDR 与接口综合估算，非实测色准/响应。"
+    },
+    "why": "入门 4K 大屏：¥1399 的 31.5 英寸 4K 适合只想看文档/视频的预算用户，游戏用户建议加钱上 IPS/OLED。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显示器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/lcd/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "monitor",
+     "accent": "#7f8c8d",
+     "alt": "HKC T3252U 31.5 英寸 4K 60Hz 显示器 图标"
+    }
+   },
+   {
+    "id": "monitor-aoc-u2790pqu",
+    "name": "AOC U2790PQU 27 英寸 4K IPS 专业显示器",
+    "brand": "AOC",
+    "type": "monitor",
+    "category": "显示器",
+    "shortName": "AOC U2790PQU",
+    "summary": "27 英寸 · 3840×2160（4K） · 60Hz · IPS",
+    "perfTag": "60Hz",
+    "priceCny": 1999,
+    "priceRangeCny": [
+     1899,
+     2099
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线显示器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sizeInch": 27,
+     "resolution": "3840×2160（4K）",
+     "refreshHz": 60,
+     "panel": "IPS",
+     "responseMs": "5ms（以官方为准）",
+     "hdr": "以官方为准",
+     "ports": "DP / HDMI ×2 / USB（以官方为准）",
+     "adaptiveSync": "以官方为准",
+     "vesa": "100×100mm",
+     "stand": "升降旋转（以官方为准）"
+    },
+    "compatibility": {
+     "connector": "DP / HDMI",
+     "gpuRequirement": "4K 60Hz 需 DP 1.4 或 HDMI 2.0 及以上输出",
+     "vesa": "100×100mm",
+     "note": "经典 27 英寸 4K IPS 办公屏：出厂校色、升降旋转支架与丰富接口；60Hz，适合设计师/程序员，不是电竞屏。"
+    },
+    "performance": {
+     "score": 84,
+     "metrics": {
+      "gaming1080p": 42,
+      "gaming1440p": 42,
+      "productivity": 92
+     },
+     "note": "显示器指数按分辨率、刷新率、面板、HDR 与接口综合估算，非实测色准/响应。"
+    },
+    "why": "¥1999 的专业 4K IPS：比 HKC T3252U 贵约 ¥600，换来更可靠的 IPS 色准与人体工学支架；适合作为创作副屏。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显示器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/lcd/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "monitor",
+     "accent": "#2ecc71",
+     "alt": "AOC U2790PQU 27 英寸 4K IPS 专业显示器 图标"
+    }
+   },
+   {
+    "id": "monitor-redmi-g-pro-27u",
+    "name": "Redmi G Pro 27U 27 英寸 4K Mini LED 160Hz 显示器",
+    "brand": "Redmi",
+    "type": "monitor",
+    "category": "显示器",
+    "shortName": "Redmi G Pro 27U",
+    "summary": "27 英寸 · 3840×2160（4K） · 160Hz · Mini LED（Fast IPS）",
+    "perfTag": "160Hz",
+    "priceCny": 2699,
+    "priceRangeCny": [
+     2499,
+     2899
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 Redmi 官方规格与 2026-12 渠道报价推算 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sizeInch": 27,
+     "resolution": "3840×2160（4K）",
+     "refreshHz": 160,
+     "panel": "Mini LED（Fast IPS）",
+     "responseMs": "1ms GTG（以官方为准）",
+     "hdr": "DisplayHDR 1000（以官方为准）",
+     "ports": "DP 2.1 / HDMI 2.1 / USB-C（以官方为准）",
+     "adaptiveSync": "Adaptive Sync（以官方为准）",
+     "vesa": "100×100mm（以官方为准）",
+     "stand": "升降旋转（以官方为准）"
+    },
+    "compatibility": {
+     "connector": "DP 2.1 / HDMI 2.1 / USB-C",
+     "gpuRequirement": "4K 160Hz 建议 DP 2.1 或 HDMI 2.1；Mini LED 分区背光建议开启局部调光",
+     "vesa": "100×100mm（以官方为准）",
+     "note": "4K Mini LED 高刷：分区背光带来高亮度 HDR，适合 3A 游戏与 HDR 影音；Mini LED 光晕与 160Hz 以下响应不如 OLED。"
+    },
+    "performance": {
+     "score": 88,
+     "metrics": {
+      "gaming1080p": 78,
+      "gaming1440p": 80,
+      "productivity": 90
+     },
+     "note": "显示器指数按分辨率、刷新率、面板、HDR 与接口综合估算，非实测色准/响应。"
+    },
+    "why": "¥2699 的 4K Mini LED 高刷：在 4K OLED 与入门 4K 60Hz 之间提供高亮度 HDR 折中，适合客厅/影音兼游戏。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显示器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/lcd/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "monitor",
+     "accent": "#ff6900",
+     "alt": "Redmi G Pro 27U 27 英寸 4K Mini LED 160Hz 显示器 图标"
+    }
+   },
+   {
+    "id": "monitor-aoc-agp327uzd",
+    "name": "AOC AGON AGP327UZD 31.5 英寸 4K OLED 240Hz",
+    "brand": "AOC",
+    "type": "monitor",
+    "category": "显示器",
+    "shortName": "AOC AGP327UZD",
+    "summary": "31.5 英寸 · 3840×2160（4K） · 240Hz · OLED",
+    "perfTag": "240Hz",
+    "priceCny": 6499,
+    "priceRangeCny": [
+     5999,
+     6799
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线显示器报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sizeInch": 31.5,
+     "resolution": "3840×2160（4K）",
+     "refreshHz": 240,
+     "panel": "OLED",
+     "responseMs": "0.03ms GTG",
+     "hdr": "DisplayHDR True Black 400（以官方为准）",
+     "ports": "DP 2.1 / HDMI 2.1 / USB-C（以官方为准）",
+     "adaptiveSync": "G-SYNC Compatible / FreeSync Premium Pro（以官方为准）",
+     "vesa": "100×100mm（以官方为准）",
+     "stand": "升降旋转（以官方为准）"
+    },
+    "compatibility": {
+     "connector": "DP 2.1 / HDMI 2.1",
+     "gpuRequirement": "4K 240Hz 需 DP 2.1 或 HDMI 2.1 与相应线材/显卡支持",
+     "vesa": "100×100mm（以官方为准）",
+     "note": "4K 240Hz OLED：0.03ms 响应与无限对比度，适合 5090/5080 高端游戏与 HDR 影音；OLED 长期静态办公需防烧屏。"
+    },
+    "performance": {
+     "score": 94,
+     "metrics": {
+      "gaming1080p": 96,
+      "gaming1440p": 96,
+      "productivity": 86
+     },
+     "note": "显示器指数按分辨率、刷新率、面板、HDR 与接口综合估算，非实测色准/响应。"
+    },
+    "why": "¥6499 的 31.5 英寸 4K 240Hz OLED：比 ROG 2027 新品更早可买、价格更明确，是当前 4K 高刷 OLED 的高端现售选择。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：显示器 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/lcd/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "monitor",
+     "accent": "#a55eea",
+     "alt": "AOC AGON AGP327UZD 31.5 英寸 4K OLED 240Hz 图标"
+    }
    }
   ],
   "peripheral": [
@@ -3867,6 +7724,1698 @@
      "accent": "#e74c3c",
      "alt": "HyperX Cloud III 游戏耳机图标"
     }
+   },
+   {
+    "id": "periph-rapoo-v500pro",
+    "name": "雷柏 V500PRO 混彩背光游戏机械键盘",
+    "brand": "雷柏 Rapoo",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "雷柏 V500PRO",
+    "summary": "104 键 · 有线 · 混彩背光 · 机械轴",
+    "perfTag": "入门有线",
+    "priceCny": 99,
+    "priceRangeCny": [
+     89,
+     119
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线键盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "layout": "104 键全尺寸",
+     "connection": "有线 USB",
+     "switch": "雷柏自主机械轴（黑/青/红可选）",
+     "keycaps": "ABS 双色注塑（以官方为准）",
+     "rgb": "混彩背光",
+     "battery": "无（有线）",
+     "weightG": "约 900g（以官方为准）",
+     "cable": "约 1.5m"
+    },
+    "compatibility": {
+     "connection": "有线 USB",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "有线单模，需占用一个 USB-A 口；无热插拔。"
+    },
+    "performance": {
+     "score": 65,
+     "metrics": {
+      "gaming1080p": 72,
+      "gaming1440p": 70,
+      "productivity": 68
+     },
+     "note": "键盘指数按轴体手感、配列、连接与做工综合估算，非实测延迟。"
+    },
+    "why": "¥99 的入门机械键盘：104 键全尺寸、混彩背光与多种轴体可选；塑料机身与线材固定，适合预算有限的办公/网游用户。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：键盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/keyboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "keyboard",
+     "accent": "#e74c3c",
+     "alt": "雷柏 V500PRO 混彩背光游戏机械键盘 图标"
+    },
+    "subtype": "keyboard"
+   },
+   {
+    "id": "periph-aula-f87-pro",
+    "name": "狼蛛 F87 Pro 三模热插拔机械键盘",
+    "brand": "AULA 狼蛛",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "狼蛛 F87 Pro",
+    "summary": "87 键 · 三模 · Gasket · 热插拔",
+    "perfTag": "三模 / 热插拔",
+    "priceCny": 249,
+    "priceRangeCny": [
+     219,
+     279
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线键盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "layout": "87 键 TKL",
+     "connection": "有线 USB-C / 2.4GHz / 蓝牙三模",
+     "switch": "机械轴（热插拔，轴体以商品页为准）",
+     "keycaps": "PBT 双色注塑",
+     "rgb": "RGB",
+     "battery": "约 4000mAh（以官方为准）",
+     "weightG": "约 900g（以官方为准）",
+     "cable": "USB-C 可拆"
+    },
+    "compatibility": {
+     "connection": "有线 USB-C / 2.4GHz / 蓝牙三模",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "三模连接；2.4GHz 需 USB-A 接收器，蓝牙可配对多设备。"
+    },
+    "performance": {
+     "score": 76,
+     "metrics": {
+      "gaming1080p": 84,
+      "gaming1440p": 83,
+      "productivity": 82
+     },
+     "note": "键盘指数按轴体手感、配列、连接与做工综合估算，非实测延迟。"
+    },
+    "why": "¥249 的 Gasket 三模热插拔：87 键 TKL、PBT 键帽与可换轴，适合想入门客制化的学生/游戏玩家。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：键盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/keyboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "keyboard",
+     "accent": "#f39c12",
+     "alt": "狼蛛 F87 Pro 三模热插拔机械键盘 图标"
+    },
+    "subtype": "keyboard"
+   },
+   {
+    "id": "periph-mchose-ace68-air",
+    "name": "迈从 Ace 68 Air 超竞版 磁轴机械键盘",
+    "brand": "MCHOSE 迈从",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "迈从 Ace68 Air",
+    "summary": "68 键 · 磁轴 · 0.01mm RT · 有线 8K",
+    "perfTag": "磁轴 / 8K",
+    "priceCny": 399,
+    "priceRangeCny": [
+     369,
+     429
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线键盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "layout": "68 键紧凑配列",
+     "connection": "有线 USB-C（可拆）",
+     "switch": "泰山磁轴 GT（热插拔）",
+     "keycaps": "PBT",
+     "rgb": "RGB",
+     "battery": "无（有线）",
+     "weightG": "约 650g（以官方为准）",
+     "cable": "USB-C 可拆"
+    },
+    "compatibility": {
+     "connection": "有线 USB-C（可拆）",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "需要主板 USB 口支持稳定 8K 回报；驱动与固件以官方为准。"
+    },
+    "performance": {
+     "score": 84,
+     "metrics": {
+      "gaming1080p": 91,
+      "gaming1440p": 90,
+      "productivity": 80
+     },
+     "note": "键盘指数按轴体手感、配列、连接与做工综合估算，非实测延迟。"
+    },
+    "why": "¥399 的磁轴键盘：0.01mm Rapid Trigger 与 8K 回报率，FPS 急停/连续输入占优；68 键没有独立方向键区与数字小键盘。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：键盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/keyboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "keyboard",
+     "accent": "#9b59b6",
+     "alt": "迈从 Ace 68 Air 超竞版 磁轴机械键盘 图标"
+    },
+    "subtype": "keyboard"
+   },
+   {
+    "id": "periph-logitech-g610",
+    "name": "罗技 G610 有线机械游戏键盘",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 G610",
+    "summary": "104 键 · 有线 · Cherry MX 轴 · 白色背光",
+    "perfTag": "Cherry MX",
+    "priceCny": 489,
+    "priceRangeCny": [
+     449,
+     529
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线键盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "layout": "104 键全尺寸",
+     "connection": "有线 USB",
+     "switch": "Cherry MX 红/茶/青轴",
+     "keycaps": "ABS（以官方为准）",
+     "rgb": "白色背光",
+     "battery": "无（有线）",
+     "weightG": "约 1260g",
+     "cable": "约 1.8m"
+    },
+    "compatibility": {
+     "connection": "有线 USB",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "有线单模，占一个 USB-A 口；键帽为 ABS，长期使用可能打油。"
+    },
+    "performance": {
+     "score": 82,
+     "metrics": {
+      "gaming1080p": 86,
+      "gaming1440p": 85,
+      "productivity": 84
+     },
+     "note": "键盘指数按轴体手感、配列、连接与做工综合估算，非实测延迟。"
+    },
+    "why": "Cherry MX 原厂轴 + 全尺寸：白色背光、媒体控制与罗技 G HUB；适合偏好原厂轴且需要数字小键盘的玩家/办公用户。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：键盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/keyboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "keyboard",
+     "accent": "#3498db",
+     "alt": "罗技 G610 有线机械游戏键盘 图标"
+    },
+    "subtype": "keyboard"
+   },
+   {
+    "id": "periph-dareu-a87-pro",
+    "name": "达尔优 A87 Pro 三模热插拔机械键盘",
+    "brand": "DAREU 达尔优",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "达尔优 A87 Pro",
+    "summary": "87 键 · 三模 · 热插拔 · PBT",
+    "perfTag": "三模 / 热插拔",
+    "priceCny": 599,
+    "priceRangeCny": [
+     549,
+     649
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线键盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "layout": "87 键 TKL",
+     "connection": "有线 USB-C / 2.4GHz / 蓝牙三模",
+     "switch": "天空轴 V3（热插拔）",
+     "keycaps": "PBT",
+     "rgb": "RGB",
+     "battery": "约 4000mAh（以官方为准）",
+     "weightG": "约 950g（以官方为准）",
+     "cable": "USB-C 可拆"
+    },
+    "compatibility": {
+     "connection": "有线 USB-C / 2.4GHz / 蓝牙三模",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "三模连接；TKL 无数字小键盘，适合桌面空间有限的游戏玩家。"
+    },
+    "performance": {
+     "score": 84,
+     "metrics": {
+      "gaming1080p": 87,
+      "gaming1440p": 86,
+      "productivity": 84
+     },
+     "note": "键盘指数按轴体手感、配列、连接与做工综合估算，非实测延迟。"
+    },
+    "why": "¥599 的三模热插拔：天空轴 V3、PBT 键帽与 Gasket 结构，是 F87 Pro 之上的做工与灯效升级款。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：键盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/keyboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "keyboard",
+     "accent": "#e67e22",
+     "alt": "达尔优 A87 Pro 三模热插拔机械键盘 图标"
+    },
+    "subtype": "keyboard"
+   },
+   {
+    "id": "periph-razer-blackwidow-v3",
+    "name": "雷蛇 黑寡妇蜘蛛 V3 机械键盘",
+    "brand": "Razer 雷蛇",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "雷蛇 黑寡妇蜘蛛 V3",
+    "summary": "104 键 · 有线 · Razer 绿轴 · Chroma RGB",
+    "perfTag": "Razer 绿轴",
+    "priceCny": 799,
+    "priceRangeCny": [
+     699,
+     899
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线键盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "layout": "104 键全尺寸",
+     "connection": "有线 USB",
+     "switch": "Razer 绿轴/黄轴（以商品页为准）",
+     "keycaps": "双色注塑 ABS",
+     "rgb": "Chroma RGB",
+     "battery": "无（有线）",
+     "weightG": "约 1340g",
+     "cable": "约 1.8m"
+    },
+    "compatibility": {
+     "connection": "有线 USB",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "有线单模；绿轴声音较大，宿舍/共享办公需考虑。"
+    },
+    "performance": {
+     "score": 86,
+     "metrics": {
+      "gaming1080p": 90,
+      "gaming1440p": 89,
+      "productivity": 86
+     },
+     "note": "键盘指数按轴体手感、配列、连接与做工综合估算，非实测延迟。"
+    },
+    "why": "Razer 绿轴清脆段落感 + Chroma RGB：全尺寸带数字区，适合喜欢强反馈打字与灯效的玩家；噪音较大。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：键盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/keyboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "keyboard",
+     "accent": "#2ecc71",
+     "alt": "雷蛇 黑寡妇蜘蛛 V3 机械键盘 图标"
+    },
+    "subtype": "keyboard"
+   },
+   {
+    "id": "periph-razer-blackwidow-v4-75",
+    "name": "雷蛇 黑寡妇蜘蛛 V4 75% 热插拔机械键盘",
+    "brand": "Razer 雷蛇",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "雷蛇 黑寡妇蜘蛛 V4 75%",
+    "summary": "75% 配列 · 有线 · 热插拔 · PBT",
+    "perfTag": "热插拔 / RGB",
+    "priceCny": 999,
+    "priceRangeCny": [
+     899,
+     1099
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线键盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "layout": "75% 配列",
+     "connection": "有线 USB-C",
+     "switch": "Razer 第三代橙轴/黄轴（热插拔）",
+     "keycaps": "PBT",
+     "rgb": "Chroma RGB",
+     "battery": "无（有线）",
+     "weightG": "约 1170g（以官方为准）",
+     "cable": "USB-C 可拆"
+    },
+    "compatibility": {
+     "connection": "有线 USB-C",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "有线单模；75% 无数字小键盘。"
+    },
+    "performance": {
+     "score": 89,
+     "metrics": {
+      "gaming1080p": 92,
+      "gaming1440p": 91,
+      "productivity": 88
+     },
+     "note": "键盘指数按轴体手感、配列、连接与做工综合估算，非实测延迟。"
+    },
+    "why": "75% 客制化向键盘：Gasket 结构、热插拔轴座与 PBT 键帽，保留 F 区与方向键，适合桌面空间有限的竞技玩家。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：键盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/keyboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "keyboard",
+     "accent": "#2ecc71",
+     "alt": "雷蛇 黑寡妇蜘蛛 V4 75% 热插拔机械键盘 图标"
+    },
+    "subtype": "keyboard"
+   },
+   {
+    "id": "periph-iqunix-ev63",
+    "name": "iQunix EV63 磁轴机械键盘",
+    "brand": "iQunix",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "iQunix EV63",
+    "summary": "63 键 · 磁轴 · 0.01mm RT · 铝合金机身",
+    "perfTag": "磁轴 / 铝合金",
+    "priceCny": 1249,
+    "priceRangeCny": [
+     1149,
+     1349
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 ZOL 中关村在线键盘报价库 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "layout": "63 键紧凑配列",
+     "connection": "有线 USB-C",
+     "switch": "磁玉轴 Pro（热插拔）",
+     "keycaps": "PBT（以官方为准）",
+     "rgb": "RGB",
+     "battery": "无（有线）",
+     "weightG": "约 1100g（以官方为准）",
+     "cable": "USB-C 可拆"
+    },
+    "compatibility": {
+     "connection": "有线 USB-C",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "有线单模；63 键无独立 F 区/方向键，需配合驱动设置。"
+    },
+    "performance": {
+     "score": 90,
+     "metrics": {
+      "gaming1080p": 94,
+      "gaming1440p": 93,
+      "productivity": 82
+     },
+     "note": "键盘指数按轴体手感、配列、连接与做工综合估算，非实测延迟。"
+    },
+    "why": "¥1249 的铝合金磁轴键盘：自研双电路、0.01mm RT 与全铝机身，面向高端 FPS 与桌搭玩家；63 键需要适应紧凑配列。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：键盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/keyboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "keyboard",
+     "accent": "#bdc3c7",
+     "alt": "iQunix EV63 磁轴机械键盘 图标"
+    },
+    "subtype": "keyboard"
+   },
+   {
+    "id": "periph-logitech-g913-tkl",
+    "name": "罗技 G913 TKL 无线机械键盘",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 G913 TKL",
+    "summary": "87 键 · LIGHTSPEED/蓝牙 · GL 矮轴 · 铝合金",
+    "perfTag": "无线 / 矮轴",
+    "priceCny": 1399,
+    "priceRangeCny": [
+     1299,
+     1499
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线键盘报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "layout": "87 键 TKL",
+     "connection": "LIGHTSPEED 2.4GHz / 蓝牙 / 有线",
+     "switch": "GL 矮轴（红/茶/青）",
+     "keycaps": "ABS（以官方为准）",
+     "rgb": "LIGHTSYNC RGB",
+     "battery": "约 40 小时（开灯，以官方为准）",
+     "weightG": "约 810g",
+     "cable": "USB-C 可拆"
+    },
+    "compatibility": {
+     "connection": "LIGHTSPEED 2.4GHz / 蓝牙 / 有线",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "支持 LIGHTSPEED/蓝牙/有线三模；电池续航约 40 小时开灯。"
+    },
+    "performance": {
+     "score": 88,
+     "metrics": {
+      "gaming1080p": 90,
+      "gaming1440p": 89,
+      "productivity": 88
+     },
+     "note": "键盘指数按轴体手感、配列、连接与做工综合估算，非实测延迟。"
+    },
+    "why": "罗技旗舰矮轴无线：LIGHTSPEED 低延迟、铝合金上盖与 87 键 TKL；矮轴手感与传统机械轴不同，需试手感。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：键盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/keyboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "keyboard",
+     "accent": "#3498db",
+     "alt": "罗技 G913 TKL 无线机械键盘 图标"
+    },
+    "subtype": "keyboard"
+   },
+   {
+    "id": "periph-rog-azoth-hfx",
+    "name": "ROG 魔导士 Ace HFX 磁轴机械键盘",
+    "brand": "ASUS ROG",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "ROG 魔导士 Ace HFX",
+    "summary": "65% 配列 · 磁轴 · 8K 回报 · 触控条",
+    "perfTag": "磁轴 / 8K",
+    "priceCny": 1699,
+    "priceRangeCny": [
+     1599,
+     1799
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 ZOL 中关村在线键盘报价库与 ROG 2026 渠道报价推算 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "layout": "65% 配列",
+     "connection": "有线 USB-C（8K 回报）",
+     "switch": "ROG HFX 磁轴（热插拔）",
+     "keycaps": "PBT",
+     "rgb": "RGB",
+     "battery": "无（有线）",
+     "weightG": "约 650g（以官方为准）",
+     "cable": "USB-C 可拆"
+    },
+    "compatibility": {
+     "connection": "有线 USB-C（8K 回报）",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "有线单模；65% 配列需适应，8K 回报需较高 CPU/主板 USB 稳定性。"
+    },
+    "performance": {
+     "score": 93,
+     "metrics": {
+      "gaming1080p": 95,
+      "gaming1440p": 94,
+      "productivity": 83
+     },
+     "note": "键盘指数按轴体手感、配列、连接与做工综合估算，非实测延迟。"
+    },
+    "why": "ROG 磁轴旗舰：65% 配列、8K 回报、可调触发点与触控条；¥1699 为磁轴高端档，适合追求低延迟与品牌生态的 FPS 玩家。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：键盘 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/keyboard/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "keyboard",
+     "accent": "#f1c40f",
+     "alt": "ROG 魔导士 Ace HFX 磁轴机械键盘 图标"
+    },
+    "subtype": "keyboard"
+   },
+   {
+    "id": "periph-logitech-g102",
+    "name": "罗技 G102 第二代有线游戏鼠标",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 G102",
+    "summary": "有线 · 8000 DPI · 85g · RGB",
+    "perfTag": "入门游戏",
+    "priceCny": 99,
+    "priceRangeCny": [
+     89,
+     119
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线鼠标报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sensor": "游戏级光学，最高 8000 DPI",
+     "connection": "有线 USB",
+     "buttons": 6,
+     "weightG": 85,
+     "battery": "无（有线）",
+     "scroll": "机械滚轮",
+     "cable": "约 2.1m",
+     "rgb": "LIGHTSYNC RGB"
+    },
+    "compatibility": {
+     "connection": "有线 USB",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "入门游戏鼠标：小手对称模具，适合 MOBA/FPS 入门；传感器与线材为入门级。"
+    },
+    "performance": {
+     "score": 68,
+     "metrics": {
+      "gaming1080p": 74,
+      "gaming1440p": 72,
+      "productivity": 58
+     },
+     "note": "鼠标指数按传感器、重量、握持与连接综合估算，非实测延迟。"
+    },
+    "why": "¥99 的罗技入门游戏鼠标：8000 DPI、RGB 与可编程按键，性价比高，适合作为第一把游戏鼠标。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：鼠标 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/mice/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "mouse",
+     "accent": "#3498db",
+     "alt": "罗技 G102 第二代有线游戏鼠标 图标"
+    },
+    "subtype": "mouse"
+   },
+   {
+    "id": "periph-logitech-m330",
+    "name": "罗技 M330 静音无线鼠标",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 M330",
+    "summary": "2.4GHz 无线 · 静音 · 约 91g",
+    "perfTag": "静音办公",
+    "priceCny": 109,
+    "priceRangeCny": [
+     99,
+     129
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线鼠标报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sensor": "光学，1000 DPI",
+     "connection": "2.4GHz USB 接收器",
+     "buttons": 3,
+     "weightG": "约 91g（含电池）",
+     "battery": "1× AA，最长约 24 个月",
+     "scroll": "橡胶滚轮"
+    },
+    "compatibility": {
+     "connection": "2.4GHz USB 接收器",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "静音办公鼠标：左右键静音、右手人体工学，适合宿舍/办公室；不适合 FPS 竞技。"
+    },
+    "performance": {
+     "score": 62,
+     "metrics": {
+      "gaming1080p": 35,
+      "gaming1440p": 35,
+      "productivity": 84
+     },
+     "note": "鼠标指数按传感器、重量、握持与连接综合估算，非实测延迟。"
+    },
+    "why": "¥109 的静音无线鼠标：续航最长约 24 个月，适合图书馆、宿舍与办公场景。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：鼠标 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/mice/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "mouse",
+     "accent": "#95a5a6",
+     "alt": "罗技 M330 静音无线鼠标 图标"
+    },
+    "subtype": "mouse"
+   },
+   {
+    "id": "periph-logitech-g304",
+    "name": "罗技 G304 LIGHTSPEED 无线游戏鼠标",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 G304",
+    "summary": "2.4GHz 无线 · 12000 DPI · 约 99g",
+    "perfTag": "无线游戏",
+    "priceCny": 229,
+    "priceRangeCny": [
+     199,
+     249
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线鼠标报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sensor": "HERO 12K，最高 12000 DPI",
+     "connection": "LIGHTSPEED 2.4GHz",
+     "buttons": 6,
+     "weightG": "约 99g（含电池）",
+     "battery": "1× AA，最长约 250 小时",
+     "scroll": "机械滚轮"
+    },
+    "compatibility": {
+     "connection": "LIGHTSPEED 2.4GHz",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "经典无线游戏鼠标：LIGHTSPEED 连接稳定、续航长，适合小手与预算型 FPS 玩家；重心偏后。"
+    },
+    "performance": {
+     "score": 80,
+     "metrics": {
+      "gaming1080p": 86,
+      "gaming1440p": 84,
+      "productivity": 62
+     },
+     "note": "鼠标指数按传感器、重量、握持与连接综合估算，非实测延迟。"
+    },
+    "why": "¥229 的 G304：以入门无线价格提供罗技 LIGHTSPEED 低延迟，是宿舍/学生党的无线游戏首选。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：鼠标 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/mice/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "mouse",
+     "accent": "#3498db",
+     "alt": "罗技 G304 LIGHTSPEED 无线游戏鼠标 图标"
+    },
+    "subtype": "mouse"
+   },
+   {
+    "id": "periph-rapoo-vt9-pro",
+    "name": "雷柏 VT9 PRO 双模无线游戏鼠标",
+    "brand": "雷柏 Rapoo",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "雷柏 VT9 PRO",
+    "summary": "双模无线 · 26000 DPI · 约 68g",
+    "perfTag": "轻量无线",
+    "priceCny": 249,
+    "priceRangeCny": [
+     229,
+     279
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线鼠标报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sensor": "PAW3395，最高 26000 DPI",
+     "connection": "有线 / 2.4GHz 双模",
+     "buttons": 7,
+     "weightG": "约 68g",
+     "battery": "约 800mAh，最长约 160 小时",
+     "scroll": "电竞级滚轮",
+     "cable": "伞绳线"
+    },
+    "compatibility": {
+     "connection": "有线 / 2.4GHz 双模",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "轻量双模无线：PAW3395 旗舰传感器、约 68g 与长续航，适合中大手 FPS 玩家；驱动生态弱于罗技/雷蛇。"
+    },
+    "performance": {
+     "score": 86,
+     "metrics": {
+      "gaming1080p": 90,
+      "gaming1440p": 89,
+      "productivity": 65
+     },
+     "note": "鼠标指数按传感器、重量、握持与连接综合估算，非实测延迟。"
+    },
+    "why": "¥249 的 PAW3395 轻量无线鼠标：比 G304 性能更强、更轻，适合追求性价比的 FPS 玩家。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：鼠标 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/mice/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "mouse",
+     "accent": "#e74c3c",
+     "alt": "雷柏 VT9 PRO 双模无线游戏鼠标 图标"
+    },
+    "subtype": "mouse"
+   },
+   {
+    "id": "periph-mchose-a7-ultra",
+    "name": "迈从 A7 Ultra 无线游戏鼠标",
+    "brand": "MCHOSE 迈从",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "迈从 A7 Ultra",
+    "summary": "三模无线 · 26000 DPI · 约 59g",
+    "perfTag": "轻量无线",
+    "priceCny": 309,
+    "priceRangeCny": [
+     279,
+     349
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线鼠标报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sensor": "PAW3395，最高 26000 DPI",
+     "connection": "有线 / 2.4GHz / 蓝牙",
+     "buttons": 6,
+     "weightG": "约 59g",
+     "battery": "约 500mAh，最长约 140 小时",
+     "scroll": "电竞滚轮",
+     "cable": "伞绳线"
+    },
+    "compatibility": {
+     "connection": "有线 / 2.4GHz / 蓝牙",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "超轻三模无线：约 59g、PAW3395 与三模连接，适合小手抓握；驱动功能较基础。"
+    },
+    "performance": {
+     "score": 87,
+     "metrics": {
+      "gaming1080p": 92,
+      "gaming1440p": 91,
+      "productivity": 66
+     },
+     "note": "鼠标指数按传感器、重量、握持与连接综合估算，非实测延迟。"
+    },
+    "why": "¥309 的 59g 三模无线：比雷柏 VT9 PRO 更轻、多了蓝牙，适合小手与多设备用户。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：鼠标 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/mice/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "mouse",
+     "accent": "#1abc9c",
+     "alt": "迈从 A7 Ultra 无线游戏鼠标 图标"
+    },
+    "subtype": "mouse"
+   },
+   {
+    "id": "periph-logitech-g502-hero",
+    "name": "罗技 G502 HERO 有线游戏鼠标",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 G502 HERO",
+    "summary": "有线 · 16000 DPI · 121g · 可调配重",
+    "perfTag": "多按键 / 有线",
+    "priceCny": 359,
+    "priceRangeCny": [
+     299,
+     399
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线鼠标报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sensor": "HERO 16K，最高 16000 DPI",
+     "connection": "有线 USB",
+     "buttons": 11,
+     "weightG": 121,
+     "battery": "无（有线）",
+     "scroll": "双模式滚轮",
+     "cable": "约 2.1m",
+     "rgb": "LIGHTSYNC RGB"
+    },
+    "compatibility": {
+     "connection": "有线 USB",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "功能型有线鼠标：11 个可编程按键、配重与双模式滚轮，适合 MMO/MOBA 与办公；121g 对 FPS 偏重。"
+    },
+    "performance": {
+     "score": 85,
+     "metrics": {
+      "gaming1080p": 88,
+      "gaming1440p": 86,
+      "productivity": 76
+     },
+     "note": "鼠标指数按传感器、重量、握持与连接综合估算，非实测延迟。"
+    },
+    "why": "¥359 的 G502 HERO：多按键与可调配重是 MMO/生产力强项，但不适合追求轻量甩枪的 FPS 玩家。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：鼠标 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/mice/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "mouse",
+     "accent": "#3498db",
+     "alt": "罗技 G502 HERO 有线游戏鼠标 图标"
+    },
+    "subtype": "mouse"
+   },
+   {
+    "id": "periph-logitech-gpro-x-superlight-2",
+    "name": "罗技 G PRO X SUPERLIGHT 2 无线游戏鼠标",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 GPW 二代",
+    "summary": "LIGHTSPEED 无线 · 32000 DPI · 约 60g",
+    "perfTag": "旗舰轻量",
+    "priceCny": 799,
+    "priceRangeCny": [
+     699,
+     899
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线鼠标报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sensor": "HERO 2，最高 32000 DPI",
+     "connection": "LIGHTSPEED 2.4GHz / USB-C 有线",
+     "buttons": 5,
+     "weightG": "约 60g",
+     "battery": "约 95 小时",
+     "scroll": "机械滚轮",
+     "cable": "USB-C"
+    },
+    "compatibility": {
+     "connection": "LIGHTSPEED 2.4GHz / USB-C 有线",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "经典 GPW 轻量无线：约 60g、HERO 2 传感器与 LIGHTSPEED，适合中大手 FPS；无 RGB、价格高。"
+    },
+    "performance": {
+     "score": 94,
+     "metrics": {
+      "gaming1080p": 97,
+      "gaming1440p": 96,
+      "productivity": 72
+     },
+     "note": "鼠标指数按传感器、重量、握持与连接综合估算，非实测延迟。"
+    },
+    "why": "¥799 的 GPW 二代：约 60g 与 HERO 2，是 2026 年高端轻量无线的性价比甜点；比 GPW4 便宜约 ¥430。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：鼠标 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/mice/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "mouse",
+     "accent": "#95a5a6",
+     "alt": "罗技 G PRO X SUPERLIGHT 2 无线游戏鼠标 图标"
+    },
+    "subtype": "mouse"
+   },
+   {
+    "id": "periph-logitech-gpro-x-superlight-4",
+    "name": "罗技 G PRO X SUPERLIGHT 4 鹰眼 无线游戏鼠标",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 GPW4 鹰眼",
+    "summary": "LIGHTSPEED 无线 · HERO 2 · 约 60g",
+    "perfTag": "旗舰无线",
+    "priceCny": 1232,
+    "priceRangeCny": [
+     1149,
+     1399
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 ZOL 中关村在线鼠标报价库 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sensor": "HERO 2，最高 32000 DPI",
+     "connection": "LIGHTSPEED 2.4GHz / USB-C",
+     "buttons": 5,
+     "weightG": "约 60g",
+     "battery": "约 90 小时",
+     "scroll": "电竞滚轮",
+     "cable": "USB-C"
+    },
+    "compatibility": {
+     "connection": "LIGHTSPEED 2.4GHz / USB-C",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "GPW4 鹰眼：混合微动、HERO 2 与约 60g 机身，是罗技 2026 年旗舰无线；与 GPW 二代差距主要在微动与细节。"
+    },
+    "performance": {
+     "score": 96,
+     "metrics": {
+      "gaming1080p": 98,
+      "gaming1440p": 97,
+      "productivity": 74
+     },
+     "note": "鼠标指数按传感器、重量、握持与连接综合估算，非实测延迟。"
+    },
+    "why": "¥1232 的 GPW4 鹰眼：面向预算充足的电竞玩家，提供混合微动与新一代无线细节；与二代相比性能提升有限。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：鼠标 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/mice/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "mouse",
+     "accent": "#95a5a6",
+     "alt": "罗技 G PRO X SUPERLIGHT 4 鹰眼 无线游戏鼠标 图标"
+    },
+    "subtype": "mouse"
+   },
+   {
+    "id": "periph-razer-viper-v3-pro",
+    "name": "雷蛇 毒蝰 V3 专业版 无线游戏鼠标",
+    "brand": "Razer 雷蛇",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "雷蛇 毒蝰 V3 专业版",
+    "summary": "HyperSpeed 无线 · 35000 DPI · 约 55g",
+    "perfTag": "旗舰轻量",
+    "priceCny": 1299,
+    "priceRangeCny": [
+     1199,
+     1399
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线鼠标报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sensor": "Focus Pro 35K，最高 35000 DPI",
+     "connection": "HyperSpeed 2.4GHz / 有线",
+     "buttons": 5,
+     "weightG": "约 55g",
+     "battery": "约 95 小时（1000Hz）",
+     "scroll": "光学滚轮",
+     "cable": "USB-C"
+    },
+    "compatibility": {
+     "connection": "HyperSpeed 2.4GHz / 有线",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "雷蛇旗舰对称鼠：约 55g、Focus Pro 35K 与光学滚轮，适合中大手 FPS；与 GPW4 同为 2026 年旗舰档。"
+    },
+    "performance": {
+     "score": 97,
+     "metrics": {
+      "gaming1080p": 99,
+      "gaming1440p": 98,
+      "productivity": 74
+     },
+     "note": "鼠标指数按传感器、重量、握持与连接综合估算，非实测延迟。"
+    },
+    "why": "¥1299 的毒蝰 V3 专业版：约 55g、35K 传感器与光学滚轮，是雷蛇 2026 年高端 FPS 主推款。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：鼠标 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/mice/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "mouse",
+     "accent": "#2ecc71",
+     "alt": "雷蛇 毒蝰 V3 专业版 无线游戏鼠标 图标"
+    },
+    "subtype": "mouse"
+   },
+   {
+    "id": "periph-asus-rog-harpe-ace-extreme",
+    "name": "华硕 ROG 龙鳞 Ace Extreme 无线游戏鼠标",
+    "brand": "ASUS ROG",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "ROG 龙鳞 Ace Extreme",
+    "summary": "三模无线 · 42000 DPI · 约 47g · 碳纤维",
+    "perfTag": "旗舰 / 碳纤维",
+    "priceCny": 1799,
+    "priceRangeCny": [
+     1699,
+     1899
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 ZOL 中关村在线鼠标报价库 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "sensor": "ROG AimPoint Pro，最高 42000 DPI",
+     "connection": "2.4GHz / 蓝牙 / 有线三模",
+     "buttons": 5,
+     "weightG": "约 47g",
+     "battery": "最长约 110 小时（蓝牙）",
+     "scroll": "光学滚轮",
+     "cable": "USB-C"
+    },
+    "compatibility": {
+     "connection": "2.4GHz / 蓝牙 / 有线三模",
+     "os": "Windows / macOS（以官方为准）",
+     "note": "¥1799 的碳纤维旗舰：约 47g、AimPoint Pro 42000 DPI 与三模连接，是本次新增鼠标中最轻、最高价位款；适合追求极致轻量的 FPS 玩家。"
+    },
+    "performance": {
+     "score": 98,
+     "metrics": {
+      "gaming1080p": 99,
+      "gaming1440p": 98,
+      "productivity": 73
+     },
+     "note": "鼠标指数按传感器、重量、握持与连接综合估算，非实测延迟。"
+    },
+    "why": "ROG 龙鳞 Ace Extreme：碳纤维上盖把重量压到约 47g，价格 ¥1799 属高端收藏/竞技档。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：鼠标 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/mice/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "mouse",
+     "accent": "#e74c3c",
+     "alt": "华硕 ROG 龙鳞 Ace Extreme 无线游戏鼠标 图标"
+    },
+    "subtype": "mouse"
+   },
+   {
+    "id": "periph-somic-g923",
+    "name": "硕美科 G923 有线游戏耳麦",
+    "brand": "SOMIC 硕美科",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "硕美科 G923",
+    "summary": "40mm 单元 · 3.5mm 有线 · 带麦克风",
+    "perfTag": "入门有线",
+    "priceCny": 75,
+    "priceRangeCny": [
+     69,
+     89
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线耳机报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "driverMm": 40,
+     "frequencyResponse": "20Hz–20kHz",
+     "connection": "3.5mm 有线（以官方为准）",
+     "microphone": "线控麦克风",
+     "weightG": "约 240g（以官方为准）",
+     "cable": "约 2m"
+    },
+    "compatibility": {
+     "connection": "3.5mm 有线（以官方为准）",
+     "os": "PC / 主机 / 移动设备（以官方为准）",
+     "note": "入门有线耳麦：3.5mm 接口通用、带线控麦克风，适合网课/轻度游戏；声场与麦克风清晰度仅入门级。"
+    },
+    "performance": {
+     "score": 58,
+     "metrics": {
+      "gaming1080p": 65,
+      "gaming1440p": 63,
+      "productivity": 55
+     },
+     "note": "耳机指数按单元、定位感、麦克风、佩戴与连接综合估算，非实测频响。"
+    },
+    "why": "¥75 的入门耳麦：给预算机补一套能开黑/上网课的耳机，适合不追求音质的学生用户。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：耳机 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/microphone/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "headset",
+     "accent": "#7f8c8d",
+     "alt": "硕美科 G923 有线游戏耳麦 图标"
+    },
+    "subtype": "headset"
+   },
+   {
+    "id": "periph-edifier-hecate-g4s",
+    "name": "漫步者 HECATE G4 S 7.1 游戏耳机",
+    "brand": "EDIFIER 漫步者",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "漫步者 G4 S",
+    "summary": "50mm 单元 · USB 7.1 · RGB",
+    "perfTag": "USB 7.1",
+    "priceCny": 299,
+    "priceRangeCny": [
+     269,
+     329
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线耳机报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "driverMm": 50,
+     "frequencyResponse": "20Hz–20kHz",
+     "connection": "USB 有线",
+     "microphone": "可弯折降噪麦克风",
+     "weightG": "约 350g",
+     "cable": "约 2m",
+     "features": "USB 7.1 虚拟环绕 / RGB"
+    },
+    "compatibility": {
+     "connection": "USB 有线",
+     "os": "PC / 主机 / 移动设备（以官方为准）",
+     "note": "USB 7.1 游戏耳机：免声卡即插即用、50mm 单元与 RGB，适合预算有限的 FPS/影音用户；USB 接口不能接手机 3.5mm。"
+    },
+    "performance": {
+     "score": 76,
+     "metrics": {
+      "gaming1080p": 80,
+      "gaming1440p": 78,
+      "productivity": 72
+     },
+     "note": "耳机指数按单元、定位感、麦克风、佩戴与连接综合估算，非实测频响。"
+    },
+    "why": "¥299 的 USB 7.1：给没有独立声卡的主机一步到位的游戏耳麦，价格约为 HyperX Cloud III 的六成。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：耳机 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/microphone/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "headset",
+     "accent": "#e67e22",
+     "alt": "漫步者 HECATE G4 S 7.1 游戏耳机 图标"
+    },
+    "subtype": "headset"
+   },
+   {
+    "id": "periph-razer-blackshark-v2-x",
+    "name": "雷蛇 黑鲨 V2 X 有线游戏耳机",
+    "brand": "Razer 雷蛇",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "雷蛇 黑鲨 V2 X",
+    "summary": "50mm 单元 · 3.5mm · 心形指向麦克风",
+    "perfTag": "有线 / FPS",
+    "priceCny": 399,
+    "priceRangeCny": [
+     349,
+     449
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线耳机报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "driverMm": 50,
+     "frequencyResponse": "12Hz–28kHz",
+     "connection": "3.5mm 有线",
+     "microphone": "Razer 心形指向降噪麦克风",
+     "weightG": "约 240g",
+     "cable": "约 1.3m"
+    },
+    "compatibility": {
+     "connection": "3.5mm 有线",
+     "os": "PC / 主机 / 移动设备（以官方为准）",
+     "note": "轻量有线 FPS 耳机：约 240g、50mm 单元与心形指向麦克风，佩戴轻盈；无 USB 声卡与 RGB。"
+    },
+    "performance": {
+     "score": 80,
+     "metrics": {
+      "gaming1080p": 86,
+      "gaming1440p": 84,
+      "productivity": 70
+     },
+     "note": "耳机指数按单元、定位感、麦克风、佩戴与连接综合估算，非实测频响。"
+    },
+    "why": "¥399 的黑鲨 V2 X：约 240g 与清晰麦克风，适合长时间 FPS 开黑；是 HyperX Cloud III 的直接竞品。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：耳机 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/microphone/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "headset",
+     "accent": "#2ecc71",
+     "alt": "雷蛇 黑鲨 V2 X 有线游戏耳机 图标"
+    },
+    "subtype": "headset"
+   },
+   {
+    "id": "periph-logitech-g435",
+    "name": "罗技 G435 LIGHTSPEED 无线游戏耳机",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 G435",
+    "summary": "40mm 单元 · LIGHTSPEED/蓝牙 · 约 165g",
+    "perfTag": "轻量无线",
+    "priceCny": 499,
+    "priceRangeCny": [
+     449,
+     549
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线耳机报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "driverMm": 40,
+     "frequencyResponse": "20Hz–20kHz",
+     "connection": "LIGHTSPEED 2.4GHz / 蓝牙",
+     "microphone": "双波束成形麦克风",
+     "weightG": "约 165g",
+     "battery": "最长约 18 小时",
+     "cable": "USB-C 充电"
+    },
+    "compatibility": {
+     "connection": "LIGHTSPEED 2.4GHz / 蓝牙",
+     "os": "PC / 主机 / 移动设备（以官方为准）",
+     "note": "超轻无线游戏耳机：约 165g、LIGHTSPEED 与蓝牙双模，适合长时间佩戴；塑料机身与不可拆卸麦克风是妥协。"
+    },
+    "performance": {
+     "score": 82,
+     "metrics": {
+      "gaming1080p": 85,
+      "gaming1440p": 83,
+      "productivity": 78
+     },
+     "note": "耳机指数按单元、定位感、麦克风、佩戴与连接综合估算，非实测频响。"
+    },
+    "why": "¥499 的 G435：约 165g 是本次耳机中最轻的无线款，适合女生/长时间佩戴与 Switch/移动设备。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：耳机 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/microphone/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "headset",
+     "accent": "#3498db",
+     "alt": "罗技 G435 LIGHTSPEED 无线游戏耳机 图标"
+    },
+    "subtype": "headset"
+   },
+   {
+    "id": "periph-hyperx-cloud-alpha",
+    "name": "HyperX Cloud Alpha 飓风 有线游戏耳机",
+    "brand": "HyperX 极度未知",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "HyperX Cloud Alpha",
+    "summary": "50mm 双音腔 · 3.5mm · 可拆卸麦克风",
+    "perfTag": "有线 HiFi",
+    "priceCny": 749,
+    "priceRangeCny": [
+     649,
+     799
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线耳机报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "driverMm": 50,
+     "frequencyResponse": "13Hz–27kHz",
+     "connection": "3.5mm 有线",
+     "microphone": "可拆卸降噪麦克风",
+     "weightG": "约 298g（含麦克风）",
+     "cable": "约 1.3m + 延长线",
+     "features": "双音腔"
+    },
+    "compatibility": {
+     "connection": "3.5mm 有线",
+     "os": "PC / 主机 / 移动设备（以官方为准）",
+     "note": "Cloud Alpha 双音腔：低频与高频分离度更好、铝合金框架耐用，适合兼顾音乐与游戏的用户；无 USB 7.1 声卡。"
+    },
+    "performance": {
+     "score": 88,
+     "metrics": {
+      "gaming1080p": 90,
+      "gaming1440p": 88,
+      "productivity": 80
+     },
+     "note": "耳机指数按单元、定位感、麦克风、佩戴与连接综合估算，非实测频响。"
+    },
+    "why": "¥749 的 Cloud Alpha：在 Cloud III 之上提供双音腔与更均衡的音乐表现，是 HyperX 有线经典款。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：耳机 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/microphone/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "headset",
+     "accent": "#e74c3c",
+     "alt": "HyperX Cloud Alpha 飓风 有线游戏耳机 图标"
+    },
+    "subtype": "headset"
+   },
+   {
+    "id": "periph-logitech-g733",
+    "name": "罗技 G733 LIGHTSPEED 无线游戏耳机",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 G733",
+    "summary": "40mm 单元 · LIGHTSPEED · RGB · 约 278g",
+    "perfTag": "无线 / RGB",
+    "priceCny": 899,
+    "priceRangeCny": [
+     799,
+     999
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线耳机报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "driverMm": 40,
+     "frequencyResponse": "20Hz–20kHz",
+     "connection": "LIGHTSPEED 2.4GHz",
+     "microphone": "可拆卸 6mm 麦克风",
+     "weightG": "约 278g",
+     "battery": "最长约 29 小时",
+     "cable": "USB-C 充电",
+     "features": "LIGHTSYNC RGB / Blue VO!CE"
+    },
+    "compatibility": {
+     "connection": "LIGHTSPEED 2.4GHz",
+     "os": "PC / 主机 / 移动设备（以官方为准）",
+     "note": "罗技中端无线：LIGHTSPEED、RGB 与可拆卸麦克风，约 278g 佩戴轻；40mm 单元声场不如 50mm 旗舰。"
+    },
+    "performance": {
+     "score": 86,
+     "metrics": {
+      "gaming1080p": 88,
+      "gaming1440p": 86,
+      "productivity": 82
+     },
+     "note": "耳机指数按单元、定位感、麦克风、佩戴与连接综合估算，非实测频响。"
+    },
+    "why": "¥899 的 G733：把 LIGHTSPEED、RGB 与轻量佩戴做到中端价位，适合桌面搭配与无线游戏。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：耳机 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/microphone/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "headset",
+     "accent": "#9b59b6",
+     "alt": "罗技 G733 LIGHTSPEED 无线游戏耳机 图标"
+    },
+    "subtype": "headset"
+   },
+   {
+    "id": "periph-logitech-g-pro-x",
+    "name": "罗技 G PRO X 有线游戏耳机",
+    "brand": "Logitech 罗技",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "罗技 G PRO X",
+    "summary": "50mm PRO-G 单元 · USB 声卡 · Blue VO!CE",
+    "perfTag": "有线 / 语音",
+    "priceCny": 999,
+    "priceRangeCny": [
+     899,
+     1099
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线耳机报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "driverMm": 50,
+     "frequencyResponse": "20Hz–20kHz",
+     "connection": "3.5mm / USB 声卡",
+     "microphone": "可拆卸 Blue VO!CE 麦克风",
+     "weightG": "约 320g",
+     "cable": "约 1.8m",
+     "features": "Blue VO!CE / USB 声卡"
+    },
+    "compatibility": {
+     "connection": "3.5mm / USB 声卡",
+     "os": "PC / 主机 / 移动设备（以官方为准）",
+     "note": "电竞语音向：50mm PRO-G 单元 + USB 声卡 + Blue VO!CE 降噪，直播/开黑语音清晰；仅 3.5mm/USB 有线。"
+    },
+    "performance": {
+     "score": 90,
+     "metrics": {
+      "gaming1080p": 92,
+      "gaming1440p": 90,
+      "productivity": 88
+     },
+     "note": "耳机指数按单元、定位感、麦克风、佩戴与连接综合估算，非实测频响。"
+    },
+    "why": "¥999 的 G PRO X：Blue VO!CE 与 USB 声卡是直播/语音强项，适合需要清晰麦克风的游戏主播。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：耳机 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/microphone/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "headset",
+     "accent": "#3498db",
+     "alt": "罗技 G PRO X 有线游戏耳机 图标"
+    },
+    "subtype": "headset"
+   },
+   {
+    "id": "periph-razer-blackshark-v2-pro",
+    "name": "雷蛇 黑鲨 V2 专业版 无线游戏耳机",
+    "brand": "Razer 雷蛇",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "雷蛇 黑鲨 V2 专业版",
+    "summary": "50mm 钛单元 · HyperSpeed 无线 · THX",
+    "perfTag": "无线 / 电竞",
+    "priceCny": 1299,
+    "priceRangeCny": [
+     1199,
+     1399
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线耳机报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "driverMm": 50,
+     "frequencyResponse": "12Hz–28kHz",
+     "connection": "HyperSpeed 2.4GHz / 有线",
+     "microphone": "可拆卸超心形指向麦克风",
+     "weightG": "约 320g",
+     "battery": "最长约 70 小时",
+     "cable": "USB-C 充电",
+     "features": "THX Spatial Audio"
+    },
+    "compatibility": {
+     "connection": "HyperSpeed 2.4GHz / 有线",
+     "os": "PC / 主机 / 移动设备（以官方为准）",
+     "note": "雷蛇电竞无线：50mm 钛单元、HyperSpeed 与 THX 空间音频，约 70 小时续航；价格高于 G733。"
+    },
+    "performance": {
+     "score": 91,
+     "metrics": {
+      "gaming1080p": 93,
+      "gaming1440p": 91,
+      "productivity": 84
+     },
+     "note": "耳机指数按单元、定位感、麦克风、佩戴与连接综合估算，非实测频响。"
+    },
+    "why": "¥1299 的黑鲨 V2 专业版：适合追求雷蛇生态与电竞定位的无线耳机，续航比 G733 更长。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：耳机 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/microphone/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "headset",
+     "accent": "#2ecc71",
+     "alt": "雷蛇 黑鲨 V2 专业版 无线游戏耳机 图标"
+    },
+    "subtype": "headset"
+   },
+   {
+    "id": "periph-hyperx-cloud-alpha-wireless",
+    "name": "HyperX Cloud Alpha Wireless 无线游戏耳机",
+    "brand": "HyperX 极度未知",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "HyperX Cloud Alpha Wireless",
+    "summary": "50mm 双音腔 · 2.4GHz 无线 · 最长 300 小时",
+    "perfTag": "无线 / 长续航",
+    "priceCny": 1499,
+    "priceRangeCny": [
+     1399,
+     1599
+    ],
+    "priceConfidence": "medium",
+    "priceNote": "ZOL 中关村在线耳机报价库 2026-12-29 公开参考价/报价区间；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "driverMm": 50,
+     "frequencyResponse": "15Hz–21kHz",
+     "connection": "2.4GHz 无线",
+     "microphone": "可拆卸降噪麦克风",
+     "weightG": "约 322g",
+     "battery": "最长约 300 小时",
+     "cable": "USB-C 充电",
+     "features": "双音腔"
+    },
+    "compatibility": {
+     "connection": "2.4GHz 无线",
+     "os": "PC / 主机 / 移动设备（以官方为准）",
+     "note": "长续航无线：Cloud Alpha 双音腔搬到 2.4GHz 无线，续航最长约 300 小时；无蓝牙与主动降噪。"
+    },
+    "performance": {
+     "score": 92,
+     "metrics": {
+      "gaming1080p": 95,
+      "gaming1440p": 93,
+      "productivity": 86
+     },
+     "note": "耳机指数按单元、定位感、麦克风、佩戴与连接综合估算，非实测频响。"
+    },
+    "why": "¥1499 的 Cloud Alpha Wireless：续航是最大卖点（约 300 小时），适合讨厌频繁充电的无线游戏玩家。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：耳机 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/microphone/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "headset",
+     "accent": "#e74c3c",
+     "alt": "HyperX Cloud Alpha Wireless 无线游戏耳机 图标"
+    },
+    "subtype": "headset"
+   },
+   {
+    "id": "periph-steelseries-arctis-nova-pro-wireless",
+    "name": "SteelSeries Arctis Nova Pro Wireless 无线降噪游戏耳机",
+    "brand": "SteelSeries 赛睿",
+    "type": "peripheral",
+    "category": "外设",
+    "shortName": "SteelSeries Arctis Nova Pro Wireless",
+    "summary": "40mm 单元 · 2.4GHz/蓝牙 · 主动降噪 · 双电池",
+    "perfTag": "旗舰 / 降噪",
+    "priceCny": 2499,
+    "priceRangeCny": [
+     2299,
+     2699
+    ],
+    "priceConfidence": "low",
+    "priceNote": "estimate：参考 SteelSeries 官方规格与 2026-12 渠道报价推算 等同档公开渠道报价区间推断；本站取该值作为 2026-12 中国市场含税估算参考，非官方定价或实时成交价，促销/地区仓会造成波动。",
+    "status": "current",
+    "specs": {
+     "driverMm": 40,
+     "frequencyResponse": "10Hz–40kHz",
+     "connection": "2.4GHz / 蓝牙 / 3.5mm",
+     "microphone": "ClearCast Gen2 可伸缩麦克风",
+     "weightG": "约 338g",
+     "battery": "双锂电池热插拔，约 22 小时/块（降噪开）",
+     "cable": "USB-C 充电 / 底座",
+     "features": "主动降噪 / 多平台 Base Station"
+    },
+    "compatibility": {
+     "connection": "2.4GHz / 蓝牙 / 3.5mm",
+     "os": "PC / 主机 / 移动设备（以官方为准）",
+     "note": "赛睿旗舰无线：主动降噪、双电池热插拔、2.4GHz/蓝牙双连接与多平台 Base Station，适合多设备主播/高端玩家；¥2499 为本次耳机最高价。"
+    },
+    "performance": {
+     "score": 96,
+     "metrics": {
+      "gaming1080p": 96,
+      "gaming1440p": 95,
+      "productivity": 95
+     },
+     "note": "耳机指数按单元、定位感、麦克风、佩戴与连接综合估算，非实测频响。"
+    },
+    "why": "¥2499 的 Arctis Nova Pro Wireless：降噪、热插拔双电池与多平台切换一步到位，是高端无线耳机的标杆。",
+    "sources": [
+     {
+      "title": "ZOL 中关村在线报价库：耳机 2026-12 价格参考",
+      "url": "https://detail.zol.com.cn/microphone/",
+      "publishedAt": "2026-12",
+      "accessedAt": "2026-12-29"
+     }
+    ],
+    "imageHint": {
+     "icon": "headset",
+     "accent": "#bdc3c7",
+     "alt": "SteelSeries Arctis Nova Pro Wireless 无线降噪游戏耳机 图标"
+    },
+    "subtype": "headset"
    }
   ]
  },

@@ -87,15 +87,25 @@ try {
   }
   must(parts.presets.length === 9, 'expected 9 presets');
   must((parts.parts.cpu || []).length >= 13, 'expected a full CPU line-up (entry to flagship)');
-  must((parts.parts.gpu || []).length >= 8, 'expected a full GPU line-up (RTX 5060 to 5090 / RX 9060 XT to 9070 XT)');
+  must((parts.parts.gpu || []).length >= 13, 'expected a full GPU line-up (RTX 5060 to 5090 / RX 9060 XT to 9070 XT)');
   must((parts.parts.cpu || []).some((c) => /Ryzen 9/i.test(c.name)), 'missing Ryzen 9 CPU');
   must((parts.parts.cpu || []).some((c) => /Ultra 9/i.test(c.name)), 'missing Core Ultra 9 CPU');
   must((parts.parts.gpu || []).some((g) => /RTX 5090/.test(g.name)), 'missing RTX 5090 GPU');
   must((parts.parts.psu || []).length >= 4, 'expected a 1200W PSU option');
   must((parts.parts.cooler || []).some((c) => c.compat?.radiatorMm === 360), 'missing 360mm AIO cooler');
-  must((parts.parts.monitor || []).length >= 8, 'expected 4K monitor + CES monitors');
+  must((parts.parts.monitor || []).length >= 16, 'expected 4K monitor + CES monitors + expanded price tiers');
   must((parts.parts.monitor || []).some((p) => p.status === 'ces-2027'), 'missing CES 2027 monitor parts');
   must((parts.parts.ssd || []).some((p) => p.status === 'ces-2027'), 'missing CES 2027 SSD parts');
+  // Catalogue depth: every builder group (including optional peripherals) must
+  // offer more than ten priced current-model choices with at least ten
+  // distinct price points.  CES-2027 TBD parts do not count toward coverage.
+  for (const g of ALL_GROUPS) {
+    const arr = parts.parts[g] || [];
+    const current = arr.filter((p) => p.status === 'current' && Number.isFinite(p.priceCny));
+    const tiers = new Set(current.map((p) => p.priceCny));
+    must(current.length >= 11, `group ${g} needs 11+ priced current parts (has ${current.length})`);
+    must(tiers.size >= 10, `group ${g} needs at least 10 distinct price tiers (has ${tiers.size})`);
+  }
   for (const preset of parts.presets) {
     const sel = selectionFromPreset(preset, parts);
     const ev = evaluateBuild(sel, parts, null);

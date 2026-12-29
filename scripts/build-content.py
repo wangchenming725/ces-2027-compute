@@ -673,7 +673,12 @@ def build_parts(comp: dict) -> dict:
         for p in items:
             group = typ
             if typ == "peripheral":
-                if "scope" in p["id"] or "keyboard" in p["id"]:
+                # Prefer the explicit subtype; fall back to legacy id keywords
+                # so older data files keep classifying correctly.
+                subtype = p.get("subtype", "")
+                if subtype in ("keyboard", "mouse", "headset"):
+                    group = subtype
+                elif "scope" in p["id"] or "keyboard" in p["id"]:
                     group = "keyboard"
                 elif "master-3s" in p["id"] or "mouse" in p["id"]:
                     group = "mouse"
@@ -744,7 +749,7 @@ def build_parts(comp: dict) -> dict:
     notes = comp.get("risks", [])
     return {
         "asOf": iso_now(),
-        "dataCutoff": "2026-12-26T11:35:00+08:00",
+        "dataCutoff": comp.get("meta", {}).get("asOf", "2026-12-26"),
         "currency": "CNY",
         "priceDisclaimer": comp.get("meta", {}).get("priceDisclaimer", "价格为 2026-12 中国市场估算/含税参考，非官方定价，会波动。"),
         "priceMethod": comp.get("meta", {}).get("priceMethod", ""),

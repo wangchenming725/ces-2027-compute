@@ -211,6 +211,21 @@ function noneOptionCard(group, selected) {
   </button>`;
 }
 
+// 价格由低到高展示，价格待公布的新品排在最后；同价位保持数据源顺序。
+function orderedParts(items) {
+  return (items || [])
+    .map((p, index) => ({ p, index }))
+    .sort((a, b) => {
+      const ap = a.p.priceCny;
+      const bp = b.p.priceCny;
+      if (ap == null && bp == null) return a.index - b.index;
+      if (ap == null) return 1;
+      if (bp == null) return -1;
+      return ap - bp || a.index - b.index;
+    })
+    .map((x) => x.p);
+}
+
 function groupIcon(group) {
   const map = { cpu: 'cpu', motherboard: 'motherboard', memory: 'memory', gpu: 'gpu', ssd: 'ssd', cooler: 'cooler', case: 'case', psu: 'psu', monitor: 'monitor', keyboard: 'keyboard', mouse: 'mouse', headset: 'headset' };
   return map[group] || 'box';
@@ -231,7 +246,8 @@ function buildGroupsHTML(state) {
     let selectedLabel = '尚未选择';
     if (group === 'gpu' && selectedId === IGPU) selectedLabel = '使用处理器核显';
     else if (selectedPart) selectedLabel = selectedPart.shortName;
-    let options = (partsData.parts[group] || []).map((p) => partOptionCard(group, p, selectedId === p.id, state)).join('');
+    const groupParts = orderedParts(partsData.parts[group]);
+    let options = groupParts.map((p) => partOptionCard(group, p, selectedId === p.id, state)).join('');
     if (group === 'gpu') {
       const cpu = map.cpu?.get(sel.cpu);
       // Only offer the iGPU mode when the selected CPU actually has integrated graphics.
@@ -244,7 +260,7 @@ function buildGroupsHTML(state) {
       <div class="bg-head">
         <span class="bg-index">${String(idx + 1).padStart(2, '0')}</span>
         <span class="bg-icon">${icon(groupIcon(group), 17)}</span>
-        <div class="bg-title"><h3 id="bg-title-${group}">${esc(meta.label)} <span class="tag-req">必选</span></h3><p>${esc(meta.hint || '')}</p></div>
+        <div class="bg-title"><h3 id="bg-title-${group}">${esc(meta.label)} <span class="tag-req">必选</span> <span class="tag-count">${groupParts.length} 款</span></h3><p>${esc(meta.hint || '')}</p></div>
         <div class="bg-selected"><span class="k">当前</span><span class="v">${esc(selectedLabel)}</span></div>
       </div>
       <div class="bg-options">${options}</div>
@@ -255,12 +271,13 @@ function buildGroupsHTML(state) {
     const meta = metaById[group] || { label: group, hint: '' };
     const selectedId = sel[group];
     const selectedPart = selectedId ? map[group]?.get(selectedId) : null;
-    const options = noneOptionCard(group, !selectedId) + (partsData.parts[group] || []).map((p) => partOptionCard(group, p, selectedId === p.id, state)).join('');
+    const groupParts = orderedParts(partsData.parts[group]);
+    const options = noneOptionCard(group, !selectedId) + groupParts.map((p) => partOptionCard(group, p, selectedId === p.id, state)).join('');
     return `<section class="build-group" id="group-${group}" aria-labelledby="bg-title-${group}">
       <div class="bg-head">
         <span class="bg-index">${String(REQUIRED_GROUPS.length + idx + 1).padStart(2, '0')}</span>
         <span class="bg-icon">${icon(groupIcon(group), 17)}</span>
-        <div class="bg-title"><h3 id="bg-title-${group}">${esc(meta.label)} <span class="tag-req tag-req--opt">可选</span></h3><p>${esc(meta.hint || '')}</p></div>
+        <div class="bg-title"><h3 id="bg-title-${group}">${esc(meta.label)} <span class="tag-req tag-req--opt">可选</span> <span class="tag-count">${groupParts.length} 款</span></h3><p>${esc(meta.hint || '')}</p></div>
         <div class="bg-selected"><span class="k">当前</span><span class="v">${esc(selectedPart ? selectedPart.shortName : '暂不搭配')}</span></div>
       </div>
       <div class="bg-options">${options}</div>

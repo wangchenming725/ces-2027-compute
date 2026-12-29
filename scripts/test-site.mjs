@@ -80,7 +80,7 @@ try {
   ok(/Nova Lake|2027/i.test(a2.last), 'AI should answer Nova Lake timing');
   const a3 = await ask('2K 游戏机怎么配？预算 1.5 万够吗？');
   log('ai-build', { text: a3.last.slice(0, 650), tag: a3.tag });
-  ok(/14,476|预算|显卡|装机/i.test(a3.last), 'AI should give a build answer');
+  ok(/13,576|13,976|预算|显卡|装机/i.test(a3.last), 'AI should give a build answer');
   const a4 = await ask('RTX Spark 和锐龙 AI Max 有什么区别？');
   log('ai-compare', { text: a4.last.slice(0, 700), tag: a4.tag });
   ok(/Grace|Blackwell|锐龙 AI Max|x86/i.test(a4.last), 'AI should compare RTX Spark vs Ryzen AI Max');
@@ -170,7 +170,7 @@ try {
 
   // ---- Builder ----
   await c.goto(BASE + '#/build', '.builder-layout');
-  const b0 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, activePreset: document.querySelector('.preset-btn.is-active')?.innerText, optSelected: document.querySelectorAll('.opt-card.is-selected').length, totalOpts: document.querySelectorAll('.opt-card').length, groups: document.querySelectorAll('.build-group').length, groupsSelection: document.querySelector('.bg-selected .v')?.innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), title: document.title, scrollW: document.documentElement.scrollWidth, innerW: innerWidth, cpus: [...document.querySelectorAll('[data-set-part="cpu"] .opt-name')].map(e=>e.innerText), gpus: [...document.querySelectorAll('[data-set-part="gpu"] .opt-name')].map(e=>e.innerText), psus: [...document.querySelectorAll('[data-set-part="psu"] .opt-name')].map(e=>e.innerText), coolers: [...document.querySelectorAll('[data-set-part="cooler"] .opt-name')].map(e=>e.innerText), presets: [...document.querySelectorAll('.builder-toolbar [data-preset]')].map(e=>e.innerText), cesBadges: document.querySelectorAll('.opt-show').length, notice: document.querySelector('.builder-notice')?.innerText.slice(0,180)})`);
+  const b0 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, activePreset: document.querySelector('.preset-btn.is-active')?.innerText, optSelected: document.querySelectorAll('.opt-card.is-selected').length, totalOpts: document.querySelectorAll('.opt-card').length, groups: document.querySelectorAll('.build-group').length, groupsSelection: document.querySelector('.bg-selected .v')?.innerText, fps: [...document.querySelectorAll('.fps-cell .v')].map(e=>e.innerText), title: document.title, scrollW: document.documentElement.scrollWidth, innerW: innerWidth, cpus: [...document.querySelectorAll('[data-set-part="cpu"] .opt-name')].map(e=>e.innerText), gpus: [...document.querySelectorAll('[data-set-part="gpu"] .opt-name')].map(e=>e.innerText), psus: [...document.querySelectorAll('[data-set-part="psu"] .opt-name')].map(e=>e.innerText), coolers: [...document.querySelectorAll('[data-set-part="cooler"] .opt-name')].map(e=>e.innerText), presets: [...document.querySelectorAll('.builder-toolbar [data-preset]')].map(e=>e.innerText), cesBadges: document.querySelectorAll('.opt-show').length, counts: [...document.querySelectorAll('.build-group')].map(g=>({id:g.id.replace('group-',''), n:[...g.querySelectorAll('.opt-card')].filter(x=>x.dataset.partId!=='').length})), casePrices: [...document.querySelectorAll('[data-set-part="case"] .opt-price')].map(e=>e.innerText), notice: document.querySelector('.builder-notice')?.innerText.slice(0,180)})`);
   log('builder-default', b0);
   ok(/13,873/.test(b0.total), 'default build total should be ¥13,873');
   ok(b0.pill.includes('可点亮'), 'default build should be valid');
@@ -185,6 +185,9 @@ try {
   ok(b0.coolers.some((x) => /360 PRO/.test(x)), 'cooler list should include 360 AIO');
   ok(b0.presets.length === 9, 'toolbar should show 9 presets');
   ok(b0.cesBadges >= 5, 'CES 2027 new parts should be marked in the builder');
+  ok(b0.counts.length === 12 && b0.counts.every((g) => g.n >= 11), 'every builder group should offer 11+ parts');
+  ok(b0.counts.some((g) => g.id === 'keyboard' && g.n === 11) && b0.counts.some((g) => g.id === 'mouse' && g.n === 11) && b0.counts.some((g) => g.id === 'headset' && g.n === 11), 'peripheral subtype classification should yield 11 keyboards, mice and headsets');
+  ok(/129/.test(b0.casePrices[0]) && /1,499/.test(b0.casePrices[b0.casePrices.length - 1]), 'builder options should be sorted from low to high price');
   ok(/CES 2027 新品/.test(b0.notice || ''), 'builder should show the CES 2027 new-product notice');
   await c.screenshot(path.join(SHOTS, 'builder-top.png'));
   await c.screenshot(path.join(SHOTS, 'builder-full.png'), { fullPage: true });
@@ -238,7 +241,7 @@ try {
   await c.sleep(450);
   const b6 = await c.evaluate(`({total: document.querySelector('.summary-total .amount')?.innerText, pill: document.querySelector('.state-pill')?.innerText, cpu: document.querySelector('[data-set-part="cpu"].is-selected .opt-name')?.innerText, igpuCard: document.querySelectorAll('[data-set-part="gpu"][data-part-id="igpu"]').length, errors: [...document.querySelectorAll('.summary-card .compat-item.is-bad')].map(e=>e.innerText)})`);
   log('builder-entry-7500f', b6);
-  ok(/14,076/.test(b6.total), '7500F entry build total should be ¥14,076.37');
+  ok(/13,576/.test(b6.total), '7500F entry build total should be ¥13,576.37');
   ok(b6.pill.includes('可点亮') && b6.igpuCard === 0, '7500F should be valid with dGPU and hide iGPU option');
 
   // 360 AIO must fail in the compact mATX case (240 only), while L216 supports 360
