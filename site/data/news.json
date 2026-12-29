@@ -1,6 +1,6 @@
 {
- "total": 42,
- "asOf": "2026-12-29T15:09:18.854Z",
+ "total": 43,
+ "asOf": "2026-12-29T17:09:56.779Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
@@ -55,6 +55,34 @@
     "CES 2027"
    ],
    "translation": "original"
+  },
+  {
+   "id": "auto-0af1233c49",
+   "title": "VZMORE AX9 Max Gen 2 为 0.8 升 AMD 迷你电脑带来可更换的 LPDDR5X-8533",
+   "originalTitle": "VZMORE AX9 Max Gen 2 Brings Replaceable LPDDR5X-8533 to a 0.8-Liter AMD Mini PC",
+   "originalSummary": "VZMORE will show its AX9 Max Gen 2 at CES 2027 with a replaceable LPCAMM2 memory module rated for up to 8,533 MT/s. The company’s December 28 announcement pairs the new memory layout with an unspecified next-generation AMD Ryzen AI processor, two full-length PCIe 4.",
+   "summary": "VZMORE 将在 2027 年消费电子展 (CES) 上展示其 AX9 Max Gen 2，该产品配备可更换的 LPCAMM2 内存模块，额定速度高达 8,533 MT/s。该公司在 12 月 28 日的公告中将新的内存布局与一款未指明的下一代 AMD Ryzen AI 处理器、两个全长 PCIe 4.0 插槽和两个 M.2 插槽（一个支持 PCIe 5.0）相结合。",
+   "keyPoints": [],
+   "category": "芯片",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-29T08:05:00.000Z",
+   "sources": [
+    {
+     "name": "Guru3D",
+     "title": "VZMORE AX9 Max Gen 2 Brings Replaceable LPDDR5X-8533 to a 0.8-Liter AMD Mini PC",
+     "url": "https://www.guru3d.com/story/vzmore-ax9-max-gen-2-brings-replaceable-lpddr5x8533-to-a-08liter-amd-mini-pc/",
+     "publishedAt": "2026-12-29T08:05:00.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "芯片",
+    "CES 2027"
+   ],
+   "translation": "machine"
   },
   {
    "id": "auto-765438c180",
