@@ -1,9 +1,37 @@
 {
- "total": 38,
- "asOf": "2026-12-28T22:59:54.364Z",
+ "total": 39,
+ "asOf": "2026-12-29T02:10:09.408Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-f3af6541eb",
+   "title": "华擎将携搭载 Radeon RX 9060 XT 的 SteamOS 迷你电脑亮相 CES 2027",
+   "originalTitle": "ASRock Brings a SteamOS Mini PC With Radeon RX 9060 XT to CES 2027",
+   "originalSummary": "The Steam Machine was an excellent idea, but the global memory crisis nudged its price a little too high for most PC gamers. However, the concept is still alive, and ASRock is going to take a crack at it in spirit. The company is bringing a living room PC with SteamOS to CES 2027. The demo system is part of the company's CES lineup this year, and it puts a Radeon RX 9060 XT PRO 16 GB inside the 8-liter DeskMeet X600 case. The interesting bit here is that this PC doubles the 8 GB VRAM of the Steam machine, and it's ",
+   "summary": "Steam Machine是一个绝佳的点子，但全球内存危机导致其价格对大多数PC游戏玩家来说略高。然而，这一概念仍然存在，华擎将本着这一精神尝试一下。该公司将携搭载SteamOS的客厅电脑亮相2027年CES展会。这款演示系统是该公司今年CES展品的一部分，它将一块Radeon RX 9060 XT PRO 16 GB显卡装进了8升的DeskMeet X600机箱中。这里有趣的一点是，这款电脑将8",
+   "keyPoints": [],
+   "category": "显卡",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-28T23:45:27.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "ASRock Brings a SteamOS Mini PC With Radeon RX 9060 XT to CES 2027",
+     "url": "https://www.techpowerup.com/356211/asrock-brings-a-steamos-mini-pc-with-radeon-rx-9060-xt-to-ces-2027",
+     "publishedAt": "2026-12-28T23:45:27.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显卡",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
   {
    "id": "auto-0190979e9f",
    "title": "华硕预告将在CES上发布新款无线ROG HE游戏键盘",
