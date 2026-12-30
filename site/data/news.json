@@ -1,9 +1,35 @@
 {
- "total": 43,
- "asOf": "2026-12-30T01:29:31.579Z",
+ "total": 44,
+ "asOf": "2026-12-30T03:12:14.216Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-5bd25110c6",
+   "title": "三星电子预览 CES 2027 显示器阵容：57\" DUHD 时隔 4 年迎更新",
+   "summary": "IT之家 12 月 30 日消息，三星电子韩国当地时间今日预览了 CES 2027 显示器新品阵容。除此前在 Gamescom 2026 科隆游戏展上展出的 多款产品 外，还有一系列新规格型号也将亮相。 Odyssey Neo G9 上一波 57\" DUHD (7680×2160) 显示器可追溯到三星电子 2023 年发布的此前一版 Odyssey Neo G9 (57G95NC)。 这条产品线也将在四年之后得到更新 。 新一代产品 57G95NJ 的原生刷新率仍然为 240Hz，但 新增了 DFHD (3840×1080) 360Hz 模式 。其还支持三星电子独家的 Odyssey Clear Motion Pro 精准背光控制 技术，在减少运动模糊的同时最大限度降低亮度损失。 Odyssey OLED G9 三星电子 将在 45\" 1000R OLED 上提供两款产品 ，分别是 45G95SJ 和 45G93SJ，两者分辨率存在差异。三星电子表示这一对机型由该企业和雷蛇合作开发，从渲染图来看 应该接入了雷蛇 Chroma 幻彩 RGB 氛围灯 。 Odyssey OLED G7 / G6 / G5 三星电子确认此前宣布的",
+   "keyPoints": [],
+   "category": "显示",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-30T01:40:40.000Z",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "三星电子预览 CES 2027 显示器阵容：57\" DUHD 时隔 4 年迎更新",
+     "url": "https://www.ithome.com/1/049/471.htm",
+     "publishedAt": "2026-12-30T01:40:40.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显示",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
   {
    "id": "auto-a27db77ee1",
    "title": "GEEKOM 预告配备 LPCAMM2 的 X7 358H 笔电，支持 9600MT/s 内存速率",
