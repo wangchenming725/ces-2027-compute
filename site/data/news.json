@@ -1,9 +1,37 @@
 {
- "total": 46,
- "asOf": "2026-12-30T17:06:42.408Z",
+ "total": 47,
+ "asOf": "2026-12-30T19:17:52.303Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-33b2edc2ce",
+   "title": "随着CES 2027转向注重性价比，内存价格上涨可能放缓",
+   "originalTitle": "RAM price hikes may slow as CES 2027 shifts toward value",
+   "originalSummary": "TrendForce expects memory price increases to moderate in early 2027, although consumers may not see immediate savings. Ahead of CES, I've seen promising Windows laptops that suggest PC makers are getting more serious about affordable premium hardware, with better displays, competitive processors, and stronger overall value.",
+   "summary": "TrendForce 预计，2027 年初内存价格涨幅将放缓，但消费者可能不会立即享受到价格优惠。在CES展会之前，我看到了一些前景看好的Windows笔记本电脑，这表明PC制造商正更加认真地对待价格实惠的高端硬件，这些产品配备了更好的显示屏、有竞争力的处理器，并具有更高的整体价值。",
+   "keyPoints": [],
+   "category": "芯片",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-30T17:34:40.000Z",
+   "sources": [
+    {
+     "name": "Windows Central",
+     "title": "RAM price hikes may slow as CES 2027 shifts toward value",
+     "url": "https://www.windowscentral.com/hardware/laptops/ram-prices-ces-pcs-value-over-ai",
+     "publishedAt": "2026-12-30T17:34:40.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "芯片",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
   {
    "id": "auto-27cdf3604a",
    "title": "Frore 发布 AirJet Mini G3 固态主动散热芯片，解热能力提升 1/3",
