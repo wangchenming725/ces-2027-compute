@@ -1,9 +1,37 @@
 {
- "total": 49,
- "asOf": "2026-12-31T07:39:20.463Z",
+ "total": 50,
+ "asOf": "2026-12-31T09:09:21.714Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-406048c0cf",
+   "title": "CES 2027 — 我们期待在今年展会上看到的9款最具未来感的科技产品",
+   "originalTitle": "CES 2027 — the 9 most futuristic gadgets we’re looking forward to seeing at this year’s show",
+   "originalSummary": "From a device that turns regular glasses into AI specs, to a full-leg exoskeleton, to a gadget that turns food waste into edible mushrooms, and much more.",
+   "summary": "从将普通眼镜变为AI眼镜的设备，到全腿外骨骼，再到将食物残渣转化为可食用蘑菇的小工具，等等。",
+   "keyPoints": [],
+   "category": "展会",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-31T08:50:00.000Z",
+   "sources": [
+    {
+     "name": "TechRadar",
+     "title": "CES 2027 — the 9 most futuristic gadgets we’re looking forward to seeing at this year’s show",
+     "url": "https://www.techradar.com/tech/ces-2027-the-9-most-futuristic-gadgets-were-looking-forward-to-seeing-at-this-years-show",
+     "publishedAt": "2026-12-31T08:50:00.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "展会",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
   {
    "id": "auto-1a7467ca25",
    "title": "LG 将在 CES 2027 推出 LG Onspire，打造原生 AI 整车解决方案",
