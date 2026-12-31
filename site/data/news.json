@@ -1,6 +1,6 @@
 {
- "total": 50,
- "asOf": "2026-12-31T09:09:21.714Z",
+ "total": 52,
+ "asOf": "2026-12-31T11:06:11.749Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
@@ -59,6 +59,32 @@
    "translation": "original"
   },
   {
+   "id": "auto-854d16a0e0",
+   "title": "技嘉将在CES 2027展出七款新的电竞显示器：其中五款支持三模切换",
+   "summary": "技嘉宣布，将在CES 2027展出七款新的电竞显示器：四款采用RGB条纹子像素排列的QD-OLED机型、两款RGB Tandem WOLED 2.0机型和一款IPS机型。其中五款支持三模切换，最高刷新率可达750Hz。 旗舰型号是AORUS FO32U36MP，搭载了31.5英寸三星第五代QD-OLED面板，采用RGB条纹子像素排列，支持 4K@360Hz、QHD@520Hz、FHD@680Hz三模切换。另外还有FO32U24MP，支持4K@240Hz、QHD@360Hz、FHD@480Hz三模切换。 26.5英寸的AORUS FO27Q40MP和GIGABYTE MO27Q40规格完全相同：QHD@400Hz、FHD@520Hz、HD@750Hz三模切换。四款QD-OLED机型的HDR峰值亮度均达到了1800尼特，屏幕覆盖技嘉的黑曜石护盾（Obsidian Shield）涂层。 MO27Q54GP采用26.5英寸的LG RGB Tandem WOLED 2.0面板，支持QHD@540Hz和HD@720Hz双模切换，峰值HDR亮度为1700尼特，配备RealBlack Glossy 2.0（SAR）涂层。 GO25F54G是",
+   "keyPoints": [],
+   "category": "显示",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-31T02:49:38.000Z",
+   "sources": [
+    {
+     "name": "超能网",
+     "title": "技嘉将在CES 2027展出七款新的电竞显示器：其中五款支持三模切换",
+     "url": "https://www.expreview.com/120796.html",
+     "publishedAt": "2026-12-31T02:49:38.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显示",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
+  {
    "id": "auto-2a80dd6e73",
    "title": "消息称 LG Display 计划 2027Q4 推出 26.5\" QHD 750Hz WOLED 显示器面板",
    "summary": "IT之家 12 月 31 日消息，据 自由旅显示器工作室 消息，LG Display（LG 显示）计划在 2027 年第 4 季度推出 26.5\" QHD 750Hz 的 WOLED 显示器面板。这一产品还将支持双模切换，HD 模式刷新率有望突破 1000Hz。 IT之家注意到，LG Display 此前已推出过 26.5\" QHD 540Hz / HD 720Hz 的 WOLED 产品。参考 华硕新品 PG27AQWPR-W ，这一面板还将在 2027 年升级至 1700nits HDR 峰值亮度、VESA DisplayHDR True Black 600 认证、-70% 反射新一代镀膜。 而 26.5\" QHD 600Hz 的新规格产品很显然是为了压制 三星显示将在 CES 2027 展出的 27 英寸级 QHD 600Hz / HD 1100Hz 产品 。 两家制造商在 27 英寸级 QHD 电竞 OLED 上的竞争还将进一步持续 。",
@@ -83,6 +109,32 @@
     "show-rog-xg27aqdng-gen2",
     "show-hkc-koorui-antgamer-ces2027"
    ],
+   "tags": [
+    "自动快讯",
+    "显示",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
+  {
+   "id": "auto-ac4beb79fc",
+   "title": "三星发布CES 2027预告：将展示全新2027款Odyssey游戏显示器阵容",
+   "summary": "三星 宣布 ，将在CES 2027上展示2027款Odyssey游戏显示器阵容，共6款主力机型，尺寸从42到57英寸不等。其中最引人关注的是49英寸Odyssey OLED G9，这是全球首款将双QHD分辨率与360Hz刷新率结合在49英寸面板上的游戏显示器。 57英寸Odyssey Neo G9（G95NJ）采用32:9超宽屏，搭载三星自研OCM Pro背光技术，通过精确控制背光亮灭来减少运动模糊，同时尽量维持画面亮度。其支持双模切换：玩图形密集型游戏时可选择双UHD（7680 × 2160）240Hz模式，追求极速响应时可切换至最高360Hz的双FHD（3840 × 1080）模式。45英寸Odyssey OLED G9提供45G95SJ和45G93SJ两个型号，均为1000R曲率的曲面屏，三星与雷蛇在两款机型上有联名合作，具体细节将在CES 2027上公布。 49英寸Odyssey OLED G9（49G95SJ）搭载第五代QD-OLED面板，采用Penta Tandem五层结构的49G95SJ比采用四层结构的上代G95SD亮度提升20%，GtG响应时间为0.03 ms。其支持双模切换：选择双QHD（5120 × 14",
+   "keyPoints": [],
+   "category": "显示",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-31T01:53:08.000Z",
+   "sources": [
+    {
+     "name": "超能网",
+     "title": "三星发布CES 2027预告：将展示全新2027款Odyssey游戏显示器阵容",
+     "url": "https://www.expreview.com/120763.html",
+     "publishedAt": "2026-12-31T01:53:08.000Z"
+    }
+   ],
+   "relatedProducts": [],
    "tags": [
     "自动快讯",
     "显示",
