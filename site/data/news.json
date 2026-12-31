@@ -1,9 +1,35 @@
 {
- "total": 48,
- "asOf": "2026-12-31T05:18:41.420Z",
+ "total": 49,
+ "asOf": "2026-12-31T07:39:20.463Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-1a7467ca25",
+   "title": "LG 将在 CES 2027 推出 LG Onspire，打造原生 AI 整车解决方案",
+   "summary": "IT之家 12 月 31 日消息，LG 电子于美东时间 2026 年 12 月 30 日通过美通社（PR Newswire）发布新闻稿宣布， 将在 CES 2027 上推出旗下 AI 原生出行解决方案（AI Native Mobility Solutions）的全新统一品牌“LG Onspire” ，旨在帮助车企从“在车内叠加 AI 功能”迈向“从头围绕 AI 造车”。 通过将车载 AI、硬件与软件整合在同一品牌之下，LG Onspire 打通了车辆“感知 — 决策 — 执行”的全链路。随着汽车行业从软件定义汽车（SDV）向 AI 定义汽车（AIDV）演进，LG 车辆解决方案事业部（Vehicle Solution Company，简称 VS）也将自身愿景从“车轮上的生活空间”升级为“车轮上的鲜活智能”。在这一愿景中，汽车不再只是一个移动空间，而是能够理解乘员与周围环境、处理信息并协同驾驶与座舱体验的智能体。 “LG Onspire”一名由代表智能随时待命响应的“On”与寓意丰富每一段出行时刻的“Inspire”组合而成。该品牌在 LG 既有 SDV 平台、中间件及网络安全能力的基础上，通过 AI 将感知、计算、连接、显示以",
+   "keyPoints": [],
+   "category": "展会",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2026-12-31T07:09:42.000Z",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "LG 将在 CES 2027 推出 LG Onspire，打造原生 AI 整车解决方案",
+     "url": "https://www.ithome.com/1/050/367.htm",
+     "publishedAt": "2026-12-31T07:09:42.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "展会",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
   {
    "id": "auto-2a80dd6e73",
    "title": "消息称 LG Display 计划 2027Q4 推出 26.5\" QHD 750Hz WOLED 显示器面板",
