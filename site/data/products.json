@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31T03:12:42.595Z",
+ "asOf": "2027-01-01T11:05:02.077Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "groups": [
   {
@@ -1878,6 +1878,7 @@
    "heat": 100,
    "pickable": true,
    "relatedNews": [
+    "auto-72c32e803c",
     "gigabyte-aorus-master-dual",
     "intel-ces-2027-flagship"
    ]
@@ -2375,6 +2376,7 @@
    "pickable": true,
    "showcaseOrder": 4,
    "relatedNews": [
+    "auto-72c32e803c",
     "auto-2a80dd6e73",
     "rog-oled-monitors-ces-2027"
    ]
@@ -2561,6 +2563,7 @@
    "pickable": true,
    "showcaseOrder": 5,
    "relatedNews": [
+    "auto-72c32e803c",
     "auto-2a80dd6e73",
     "rog-oled-monitors-ces-2027"
    ]
@@ -2762,6 +2765,7 @@
    "pickable": true,
    "showcaseOrder": 7,
    "relatedNews": [
+    "auto-72c32e803c",
     "auto-2a80dd6e73",
     "rog-oled-monitors-ces-2027"
    ]
@@ -2855,6 +2859,7 @@
    "pickable": true,
    "showcaseOrder": 6,
    "relatedNews": [
+    "auto-72c32e803c",
     "auto-2a80dd6e73",
     "rog-oled-monitors-ces-2027"
    ]
