@@ -1,9 +1,35 @@
 {
- "total": 52,
- "asOf": "2026-12-31T22:56:49.946Z",
+ "total": 53,
+ "asOf": "2027-01-01T01:35:24.300Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-ba7efc7e2f",
+   "title": "华硕 TUF Gaming F14（2027）笔记本曝光：3K OLED 屏 +RTX 5060 显卡",
+   "summary": "IT之家 1 月 1 日消息，科技媒体 VideoCardz 昨日（2026 年 12 月 31 日）发布博文，分享了一组渲染图，展示了华硕 TUF Gaming F14（2027）笔记本， 搭载酷睿 Ultra 4000 系列处理器，并配备 GeForce RTX 5060 笔记本显卡，预估将会在 CES 2027 期间亮相。 屏幕方面，这款笔记本采用 3K OLED 面板，刷新率 120Hz，响应时间 0.2ms，支持完整 DCI-P3 色域，并通过 DisplayHDR True Black 1000 认证。IT之家附上相关图片如下： 作为对比，搭载 AMD 平台的现款 TUF Gaming A14 使用 2560×1600 分辨率的 IPS 级屏幕，刷新率为 165Hz。 配置方面，RTX 5060 在手动模式下的功耗上限仍为 115W。内存最高 32GB LPDDR5X-8533，高于 A14 的 LPDDR5X-7500。散热设计可承载 140W 总热量，A14 为 135W。USB-C 接口由 USB4 升级为 Thunderbolt，具体版本未注明。 机身重 1.48 公斤，厚 2.1 厘米，略重于也厚于 A",
+   "keyPoints": [],
+   "category": "显示",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2027-01-01T01:10:05.000Z",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "华硕 TUF Gaming F14（2027）笔记本曝光：3K OLED 屏 +RTX 5060 显卡",
+     "url": "https://www.ithome.com/1/050/690.htm",
+     "publishedAt": "2027-01-01T01:10:05.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显示",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
   {
    "id": "auto-406048c0cf",
    "title": "CES 2027 — 我们期待在今年展会上看到的9款最具未来感的科技产品",
