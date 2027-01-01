@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T11:05:02.077Z",
+ "asOf": "2027-01-01T15:08:24.259Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "groups": [
   {
@@ -1061,6 +1061,7 @@
    "heat": 91,
    "pickable": true,
    "relatedNews": [
+    "auto-f1af3a147d",
     "rog-zephyrus-ces-2027"
    ]
   },
@@ -1878,6 +1879,7 @@
    "heat": 100,
    "pickable": true,
    "relatedNews": [
+    "auto-f1af3a147d",
     "auto-72c32e803c",
     "gigabyte-aorus-master-dual",
     "intel-ces-2027-flagship"

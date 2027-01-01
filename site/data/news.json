@@ -1,9 +1,38 @@
 {
- "total": 56,
- "asOf": "2027-01-01T13:22:46.441Z",
+ "total": 57,
+ "asOf": "2027-01-01T15:08:24.259Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-f1af3a147d",
+   "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
+   "summary": "IT之家 1 月 1 日消息，外媒 Videocardz 刚刚曝光了华硕 (ASUS) 玩家国度 (ROG) 2027 款幻 Air (Zephyrus G) 轻薄游戏笔记本电脑的规格。 此次爆料涉及英特尔处理器的 16\" 机型、AMD 处理器的 14\" 机型，尚不清楚华硕是否会在 CES 2027 上发布其它版本。 ▲ 引自：VideoCardz 总的来看，2027 款幻 Air 的 机身参数并未发生变化 ，最薄处厚度、本体质量（14\" 款 1.5kg、16\" 款 1.85kg）与上代保持一致； 显示屏幕也延续了 2026 款的规格 。因此， 新版的升级主要体现在处理器更新上 。 ▲ 引自：VideoCardz 英特尔版 2027 款幻 16 Air 升级至第 4 代酷睿 Ultra 处理器 \"Nova Lake\" ，支持 64GB LPDDR5X-9600 内存。其至高支持英伟达 GeForce RTX 5090 笔记本电脑 GPU， 整机性能释放至高可达 185W ，较上代提升 25W；电源适配器也因此从 250W 提升至 300W。I/O 方面支持雷电 5 而不是前代的雷电 4。 ▲ 引自：VideoCardz AM",
+   "keyPoints": [],
+   "category": "显卡",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2027-01-01T14:17:06.000Z",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
+     "url": "https://www.ithome.com/1/050/831.htm",
+     "publishedAt": "2027-01-01T14:17:06.000Z"
+    }
+   ],
+   "relatedProducts": [
+    "intel-core-ultra-series-4-nova-lake",
+    "asus-rog-zephyrus-2027"
+   ],
+   "tags": [
+    "自动快讯",
+    "显卡",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
   {
    "id": "auto-72c32e803c",
    "title": "华硕、ROG 预热 CES 2027 新品阵容，神秘三风扇显卡在列",
