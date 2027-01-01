@@ -1,9 +1,35 @@
 {
- "total": 53,
- "asOf": "2027-01-01T01:35:24.300Z",
+ "total": 54,
+ "asOf": "2027-01-01T03:10:10.478Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-e5dbc2a0e2",
+   "title": "少见小尺寸双风扇设计：七彩虹 iGame GeForce RTX 5080 Mini 显卡曝光",
+   "summary": "IT之家 1 月 1 日消息，外媒 VideoCardz 北京时间今日曝光了七彩虹 (Colorful) 尚未发布的 iGame GeForce 5080 Mini 显卡。这一型号 采用紧凑的双风扇散热设计 ，厚度维持在双槽级别。 ▲ 图源：VideoCardz 七彩虹此前已在 \"Blackwell\" 世代推出过多款 iGame Mini 产品。这批显卡均为单风扇，至高基于 GeForce RTX 5070。 考虑到 GeForce RTX 5080 的显卡总功耗达到 360W，较 GeForce RTX 5070 的 250W 高出 44%， 非涡轮的单风扇很难满足 GeForce RTX 5080 的散热需求 ，转向双风扇几乎是一种必然。 ▲ 图源：VideoCardz IT之家获悉，目前仅有 NVIDIA FE、微星 EXPERT（大神）、PNY Slim 等个别系列的 GeForce RTX 5080 / 5070 Ti 采用双风扇散热， 七彩虹的这一新品将丰富高性能 SFF“小钢炮”装机的选择 。 从当前的时间点来看，iGame GeForce 5080 Mini 预计将在 CES 2027 正式公布，暂不清楚七彩",
+   "keyPoints": [],
+   "category": "显卡",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2027-01-01T01:46:23.000Z",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "少见小尺寸双风扇设计：七彩虹 iGame GeForce RTX 5080 Mini 显卡曝光",
+     "url": "https://www.ithome.com/1/050/699.htm",
+     "publishedAt": "2027-01-01T01:46:23.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "显卡",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
   {
    "id": "auto-ba7efc7e2f",
    "title": "华硕 TUF Gaming F14（2027）笔记本曝光：3K OLED 屏 +RTX 5060 显卡",
