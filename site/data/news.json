@@ -1,6 +1,6 @@
 {
- "total": 57,
- "asOf": "2027-01-01T17:03:37.493Z",
+ "total": 58,
+ "asOf": "2027-01-01T19:13:25.291Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
@@ -32,6 +32,34 @@
     "CES 2027"
    ],
    "translation": "original"
+  },
+  {
+   "id": "auto-7192379da8",
+   "title": "CES 2027 的亮点展望",
+   "originalTitle": "What to expect at CES 2027",
+   "originalSummary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
+   "summary": "本年度规模最大的科技展会将于下周拉开帷幕，行业主要参与者将齐聚拉斯维加斯。我们将亲临现场，捕捉最精彩的产品演示、最独特的新奇小玩意，以及最令人匪夷所思的失败之作。这是您能够抢先了解这些公司（大多）希望 […] 的技术的最佳场所。",
+   "keyPoints": [],
+   "category": "展会",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2027-01-01T13:00:00.000Z",
+   "sources": [
+    {
+     "name": "The Verge",
+     "title": "What to expect at CES 2027",
+     "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+     "publishedAt": "2027-01-01T13:00:00.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "展会",
+    "CES 2027"
+   ],
+   "translation": "machine"
   },
   {
    "id": "auto-72c32e803c",
