@@ -1,9 +1,35 @@
 {
  "total": 58,
- "asOf": "2027-01-02T05:07:01.688Z",
+ "asOf": "2027-01-02T07:25:00.768Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-daf97b5e61",
+   "title": "口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block",
+   "summary": "IT之家 1 月 2 日消息，开源软硬件制造商 Khadas 本周四宣布将在 CES 2027 首次正式展示 AI 氛围编程终端 VIM 5 Block，宣称 用户仅需口述就能借助这款设备和 AI 的力量开发出应用程序 。 VIM 5 Block 基于晶晨 (Amlogic) 去年 9 月发布的 6nm 边缘 AI 处理器 A123X 。该芯片集成 4 个 Arm Cortex A320 CPU 内核，提供算力分别为 4 TOPS 和 8 TOPS 的两颗 NPU，具备低功耗音频事件识别能力。 这款 AI 设备集成 4.7\" 触控屏、摄像头，可通过配套支架扩展 RJ-45 等 I/O 接口。其运行 Linux 发行版 Mudra OS， 用户可直接在本地试用 AI 生成的应用并进行后续的修改完善 。 除这一氛围编程终端设备外，Khadas 还介绍了同样基于晶晨 A123X 的单板计算机 VIM 5 Block。该开发板提供原生 4K60 HDMI 输入、MIPI CSI 摄像头接口，还有 40-Pin GPIO。",
+   "keyPoints": [],
+   "category": "芯片",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2027-01-02T04:53:11.000Z",
+   "sources": [
+    {
+     "name": "IT之家",
+     "title": "口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block",
+     "url": "https://www.ithome.com/1/050/936.htm",
+     "publishedAt": "2027-01-02T04:53:11.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "芯片",
+    "CES 2027"
+   ],
+   "translation": "original"
+  },
   {
    "id": "auto-d8c19d3cba",
    "title": "Mechrevo的下一款X3D游戏笔记本电脑可能搭载AMD未发布的锐龙7 9800HX3D",
@@ -1196,42 +1222,6 @@
     "RX 9070 XT",
     "行情"
    ]
-  },
-  {
-   "id": "auto-438d4c6e0f",
-   "title": "技嘉Aero Aion Slim游戏笔记本电脑加入2027年RTX Spark系列",
-   "originalTitle": "Gigabyte Aero Aion Slim Gaming Laptop Joins RTX Spark Lineup for 2027",
-   "originalSummary": "It was recently revealed that HP would be launching an NVIDIA RTX Spark gaming laptop at or around CES 2027, alongside the Lenovo Legion 7n , and now, according to a recent leak posted by @94G8LA on X , it seems as though Gigabyte will also be launching its first RTX Spark-powered gaming laptop at the 2027 electronics show. The Gigabyte Aero Aion appears to be a 16-inch gaming laptop with at least one NVIDIA RTX Spark configuration, as reported by VideoCardz . Not much else is known about the new gaming laptop othe",
-   "summary": "最近有消息称，惠普将在 2027 年国际消费类电子产品展览会（CES）前后推出一款搭载 NVIDIA RTX Spark 的游戏笔记本电脑，同时推出的还有联想 Legion 7n。现在，根据 @94G8LA 最近在 X 上发布的一条泄露消息，技嘉似乎也将在 2027 年的电子产品展会上推出其首款搭载 RTX Spark 的游戏笔记本电脑。据VideoCardz报道，技嘉Aero Aion似乎是一款16英寸的游戏笔记本电脑，至少有一个NVIDIA RTX Spark配置。除此之外，没有太多其他信息。",
-   "keyPoints": [],
-   "category": "整机",
-   "kind": "flash",
-   "auto": true,
-   "featured": false,
-   "publishedAt": "2026-12-22T23:25:31.000Z",
-   "sources": [
-    {
-     "name": "TechPowerUp News",
-     "title": "Gigabyte Aero Aion Slim Gaming Laptop Joins RTX Spark Lineup for 2027",
-     "url": "https://www.techpowerup.com/356054/gigabyte-aero-aion-slim-gaming-laptop-joins-rtx-spark-lineup-for-2027",
-     "publishedAt": "2026-12-22T23:25:31.000Z"
-    }
-   ],
-   "relatedProducts": [
-    "hp-elitebook-x-g3i",
-    "hp-elitebook-x-flip-g3i",
-    "hp-elitebook-x-g3a",
-    "hp-zbook-ultra-g3a-14",
-    "hp-elitepad-g2i-13",
-    "hp-hyperx-omen-16-2027",
-    "nvidia-rtx-spark"
-   ],
-   "tags": [
-    "自动快讯",
-    "整机",
-    "CES 2027"
-   ],
-   "translation": "machine"
   },
   {
    "id": "rog-oled-monitors-ces-2027",

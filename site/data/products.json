@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-02T01:27:14.407Z",
+ "asOf": "2027-01-02T07:25:00.768Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "groups": [
   {
@@ -244,7 +244,6 @@
    "heat": 98,
    "pickable": true,
    "relatedNews": [
-    "auto-438d4c6e0f",
     "hp-2027-ai-pc-family",
     "intel-ces-2027-flagship"
    ]
@@ -462,7 +461,6 @@
    "heat": 87,
    "pickable": true,
    "relatedNews": [
-    "auto-438d4c6e0f",
     "hp-2027-ai-pc-family"
    ]
   },
@@ -572,7 +570,6 @@
    "heat": 81,
    "pickable": true,
    "relatedNews": [
-    "auto-438d4c6e0f",
     "hp-2027-ai-pc-family"
    ]
   },
@@ -761,7 +758,6 @@
    "heat": 76,
    "pickable": true,
    "relatedNews": [
-    "auto-438d4c6e0f",
     "amd-ces-2027-keynote",
     "hp-2027-ai-pc-family"
    ]
@@ -876,7 +872,6 @@
    "heat": 75,
    "pickable": true,
    "relatedNews": [
-    "auto-438d4c6e0f",
     "hp-2027-ai-pc-family",
     "intel-ces-2027-flagship"
    ]
@@ -1344,9 +1339,7 @@
    "featured": 0,
    "heat": 68,
    "pickable": true,
-   "relatedNews": [
-    "auto-438d4c6e0f"
-   ]
+   "relatedNews": []
   },
   {
    "id": "show-lenovo-legion-go-gen2-intel",
@@ -2077,7 +2070,6 @@
    "heat": 85,
    "pickable": true,
    "relatedNews": [
-    "auto-438d4c6e0f",
     "rtx-spark-arm-pc"
    ]
   },
