@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T15:08:24.259Z",
+ "asOf": "2027-01-02T01:27:14.407Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "groups": [
   {
@@ -245,7 +245,6 @@
    "pickable": true,
    "relatedNews": [
     "auto-438d4c6e0f",
-    "auto-235ed30078",
     "hp-2027-ai-pc-family",
     "intel-ces-2027-flagship"
    ]
@@ -464,7 +463,6 @@
    "pickable": true,
    "relatedNews": [
     "auto-438d4c6e0f",
-    "auto-235ed30078",
     "hp-2027-ai-pc-family"
    ]
   },
@@ -575,7 +573,6 @@
    "pickable": true,
    "relatedNews": [
     "auto-438d4c6e0f",
-    "auto-235ed30078",
     "hp-2027-ai-pc-family"
    ]
   },
@@ -765,7 +762,6 @@
    "pickable": true,
    "relatedNews": [
     "auto-438d4c6e0f",
-    "auto-235ed30078",
     "amd-ces-2027-keynote",
     "hp-2027-ai-pc-family"
    ]
@@ -881,7 +877,6 @@
    "pickable": true,
    "relatedNews": [
     "auto-438d4c6e0f",
-    "auto-235ed30078",
     "hp-2027-ai-pc-family",
     "intel-ces-2027-flagship"
    ]
@@ -1350,8 +1345,7 @@
    "heat": 68,
    "pickable": true,
    "relatedNews": [
-    "auto-438d4c6e0f",
-    "auto-235ed30078"
+    "auto-438d4c6e0f"
    ]
   },
   {
@@ -2084,7 +2078,6 @@
    "pickable": true,
    "relatedNews": [
     "auto-438d4c6e0f",
-    "auto-235ed30078",
     "rtx-spark-arm-pc"
    ]
   },

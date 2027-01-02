@@ -1,9 +1,37 @@
 {
  "total": 58,
- "asOf": "2027-01-01T22:55:22.462Z",
+ "asOf": "2027-01-02T01:27:14.407Z",
  "dataCutoff": "2026-12-26T11:35:00+08:00",
  "updateNote": "编辑精选 + 每 2 小时自动抓取快讯。自动快讯为机器筛选与翻译，标题与摘要以原始来源为准。",
  "items": [
+  {
+   "id": "auto-d8c19d3cba",
+   "title": "Mechrevo的下一款X3D游戏笔记本电脑可能搭载AMD未发布的锐龙7 9800HX3D",
+   "originalTitle": "Mechrevo's Next X3D Gaming Laptop Could Feature AMD's Unreleased Ryzen 7 9800HX3D",
+   "originalSummary": "Continuing its recent run of CES 2027 teases , Mechrevo has hinted at a new Jiaolong 16 Pro gaming laptop, and this is the one getting AMD's 3D V-Cache. The poster went up on December 31, and it only says the laptop has AMD's \"latest X3D technology\" and is launching in January 2027. We don't know the name of the chip, but Videocardz speculates it could be the unreleased Ryzen 7 9800HX3D. That chip leaked in July with eight Zen 5 cores boosting up to 5.1 GHz, paired with 96 MB of L3 cache. That's the same core count",
+   "summary": "继最近一波CES 2027预告之后，机械革命又暗示将推出一款全新的蛟龙16 Pro游戏笔记本电脑，这款笔记本电脑将搭载AMD的3D V-Cache。这张海报于12月31日发布，上面只提到这款笔记本电脑搭载了AMD的“最新X3D技术”，并将于2027年1月上市。我们不知道这款芯片的名称，但Videocardz猜测它可能是尚未发布的Ryzen 7 9800HX3D。该芯片于7月曝光，搭载八个Zen 5核心，睿频可达5.1 GHz，并配备96 MB",
+   "keyPoints": [],
+   "category": "芯片",
+   "kind": "flash",
+   "auto": true,
+   "featured": false,
+   "publishedAt": "2027-01-01T23:58:14.000Z",
+   "sources": [
+    {
+     "name": "TechPowerUp News",
+     "title": "Mechrevo's Next X3D Gaming Laptop Could Feature AMD's Unreleased Ryzen 7 9800HX3D",
+     "url": "https://www.techpowerup.com/356318/mechrevos-next-x3d-gaming-laptop-could-feature-amds-unreleased-ryzen-7-9800hx3d",
+     "publishedAt": "2027-01-01T23:58:14.000Z"
+    }
+   ],
+   "relatedProducts": [],
+   "tags": [
+    "自动快讯",
+    "芯片",
+    "CES 2027"
+   ],
+   "translation": "machine"
+  },
   {
    "id": "auto-f1af3a147d",
    "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
@@ -1276,42 +1304,6 @@
     "Zephyrus",
     "游戏本"
    ]
-  },
-  {
-   "id": "auto-235ed30078",
-   "title": "惠普与联想一道加入搭载 RTX 显卡的电竞笔记本电脑行列，推出泄露的 HyperX Omen Transcend 14",
-   "originalTitle": "HP Joins Lenovo on RTX Spark Gaming Laptop Train with Leaked HyperX Omen Transcend 14",
-   "originalSummary": "Not long ago, news broke of a new NVIDIA RTX Spark-powered Lenovo Legion 7n gaming laptop , which would purportedly be the first full-fat gaming laptop to make use of the NVIDIA RTX Spark SoC, but it now seems as though HP also has an RTX Spark gaming laptop planned for an early 2027 launch at CES 2027, according to a post by 94G8LA on X . The new gaming laptop, the Transcend 14, will reportedly come from HP's HyperX Omen line-up. The leaked images show HP's own internal disassembly guide, showing off a relatively ",
-   "summary": "不久前，有消息称，一款搭载 NVIDIA RTX Spark 的全新联想拯救者 7n 游戏笔记本电脑即将面世，据称这将是首款采用 NVIDIA RTX Spark SoC 的全功能游戏笔记本电脑。但现在看来，根据 94G8LA 在 X 上的帖子，惠普也计划在 2027 年初的 CES 2027 上推出一款 RTX Spark 游戏笔记本电脑。据报道，这款名为Transcend 14的新款游戏笔记本电脑将出自惠普的HyperX Omen系列。泄露的图片显示了惠普自己的内部拆解图。",
-   "keyPoints": [],
-   "category": "整机",
-   "kind": "flash",
-   "auto": true,
-   "featured": false,
-   "publishedAt": "2026-12-22T05:13:28.000Z",
-   "sources": [
-    {
-     "name": "TechPowerUp News",
-     "title": "HP Joins Lenovo on RTX Spark Gaming Laptop Train with Leaked HyperX Omen Transcend 14",
-     "url": "https://www.techpowerup.com/356031/hp-joins-lenovo-on-rtx-spark-gaming-laptop-train-with-leaked-hyperx-omen-transcend-14",
-     "publishedAt": "2026-12-22T05:13:28.000Z"
-    }
-   ],
-   "relatedProducts": [
-    "hp-elitebook-x-g3i",
-    "hp-elitebook-x-flip-g3i",
-    "hp-elitebook-x-g3a",
-    "hp-zbook-ultra-g3a-14",
-    "hp-elitepad-g2i-13",
-    "hp-hyperx-omen-16-2027",
-    "nvidia-rtx-spark"
-   ],
-   "tags": [
-    "自动快讯",
-    "整机",
-    "CES 2027"
-   ],
-   "translation": "machine"
   },
   {
    "id": "rtx-spark-arm-pc",
